@@ -15,15 +15,17 @@
   <header class="bar"><a class="name" href="./"><img src="assets/logo-white.svg" alt="" width="30" height="30">Sarah Deak</a><nav aria-label="Main"><ul><li><a href="#work">Work</a></li><li><a href="#about">About</a></li><li><a href="#art">Art</a></li><li><a href="#contact">Contact</a></li></ul></nav></header>
 
   <main id="main">
-    <div class="hero">
-      <h1>
-        <span class="n1">Sarah</span>
-        <img class="sword" src="assets/sword-line.png" alt="">
-        <span class="n2">Deak</span>
-      </h1>
-      <p class="role">Product designer</p>
-      <p class="tag">I design the tools people use to get their jobs done, and I make complicated things feel simple.</p>
-      <a class="down" href="#work">See my work</a>
+    <div class="hero untangle">
+      <div class="copy">
+        <p class="name">Sarah Deak, product designer</p>
+        <h1>I make complicated things feel simple.</h1>
+        <p class="sub">I design the tools people use to get their jobs done: fewer steps, fewer mistakes, less frustration.</p>
+        <a class="down" href="#work">See my work</a>
+      </div>
+      <svg class="knotline" viewBox="0 0 1200 300" preserveAspectRatio="none" aria-hidden="true">
+        <path class="knot" d="M0 200 C 80 200, 140 190, 190 170 C 260 140, 300 60, 360 80 C 430 104, 330 230, 270 210 C 200 186, 300 90, 380 120 C 470 154, 420 260, 360 240 C 290 216, 390 100, 470 140 C 540 176, 500 250, 450 230 C 400 210, 470 130, 540 160 C 600 186, 640 200, 700 200"/>
+        <path class="line" d="M700 200 L 1200 200"/>
+      </svg>
     </div>
 
     <section id="work" class="work pad" aria-labelledby="work-title">
@@ -124,6 +126,23 @@
   </main>
   <script>
   {
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const knot = document.querySelector('.knotline .knot'), line = document.querySelector('.knotline .line');
+    if (knot && line) {
+      const kl = knot.getTotalLength(), ll = line.getTotalLength();
+      knot.style.strokeDasharray = kl; line.style.strokeDasharray = ll;
+      const run = () => {
+        if (reduce) { knot.style.strokeDashoffset = 0; line.style.strokeDashoffset = 0; knot.style.opacity = .35; return; }
+        knot.style.transition = 'none'; line.style.transition = 'none';
+        knot.style.strokeDashoffset = kl; line.style.strokeDashoffset = ll; knot.style.opacity = 1;
+        requestAnimationFrame(() => requestAnimationFrame(() => {
+          knot.style.transition = 'stroke-dashoffset 2.2s ease-in-out'; knot.style.strokeDashoffset = 0;
+          setTimeout(() => { line.style.transition = 'stroke-dashoffset 1.2s ease-out'; line.style.strokeDashoffset = 0; }, 2100);
+          setTimeout(() => { knot.style.transition = 'opacity .8s'; knot.style.opacity = .18; }, 3400);
+        }));
+      };
+      run(); if (!reduce) setInterval(run, 6500);
+    }
     const chips=[...document.querySelectorAll('.chip')], cards=[...document.querySelectorAll('.card')];
     chips.forEach(c=>c.addEventListener('click',()=>{
       const f=c.dataset.f;
