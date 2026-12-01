@@ -19,12 +19,11 @@
       <div class="copy">
         <p class="name">Sarah Deak, product designer</p>
         <h1>I design the tools people use to get their jobs done.</h1>
-        <p class="sub">And I make complicated things feel simple: fewer steps, fewer mistakes, less frustration.</p>
-        <a class="down" href="#work">See my work</a>
+        <p class="sub">And I make complicated things feel simple.</p>
       </div>
-      <svg class="knotline" viewBox="0 0 1200 300" preserveAspectRatio="none" aria-hidden="true">
-        <path class="knot" d="M0 200 C 80 200, 140 190, 190 170 C 260 140, 300 60, 360 80 C 430 104, 330 230, 270 210 C 200 186, 300 90, 380 120 C 470 154, 420 260, 360 240 C 290 216, 390 100, 470 140 C 540 176, 500 250, 450 230 C 400 210, 470 130, 540 160 C 600 186, 640 200, 700 200"/>
-        <path class="line" d="M700 200 L 1200 200"/>
+      <svg class="knotline" viewBox="0 60 600 300" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+        <path class="base" id="thread" d="M-60 300 L 0 300 C 60 300, 100 290, 140 260 C 200 210, 210 90, 280 100 C 360 112, 300 300, 230 270 C 160 240, 250 110, 340 150 C 430 190, 380 330, 320 310 C 250 288, 330 170, 420 210 C 480 238, 500 300, 560 300 L 1500 300"/>
+        <path class="glow" id="glow" d="M-60 300 L 0 300 C 60 300, 100 290, 140 260 C 200 210, 210 90, 280 100 C 360 112, 300 300, 230 270 C 160 240, 250 110, 340 150 C 430 190, 380 330, 320 310 C 250 288, 330 170, 420 210 C 480 238, 500 300, 560 300 L 1500 300"/>
       </svg>
     </div>
 
@@ -127,21 +126,12 @@
   <script>
   {
     const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const knot = document.querySelector('.knotline .knot'), line = document.querySelector('.knotline .line');
-    if (knot && line) {
-      const kl = knot.getTotalLength(), ll = line.getTotalLength();
-      knot.style.strokeDasharray = kl; line.style.strokeDasharray = ll;
-      const run = () => {
-        if (reduce) { knot.style.strokeDashoffset = 0; line.style.strokeDashoffset = 0; knot.style.opacity = .35; return; }
-        knot.style.transition = 'none'; line.style.transition = 'none';
-        knot.style.strokeDashoffset = kl; line.style.strokeDashoffset = ll; knot.style.opacity = 1;
-        requestAnimationFrame(() => requestAnimationFrame(() => {
-          knot.style.transition = 'stroke-dashoffset 2.2s ease-in-out'; knot.style.strokeDashoffset = 0;
-          setTimeout(() => { line.style.transition = 'stroke-dashoffset 1.2s ease-out'; line.style.strokeDashoffset = 0; }, 2100);
-          setTimeout(() => { knot.style.transition = 'opacity .8s'; knot.style.opacity = .18; }, 3400);
-        }));
-      };
-      run(); if (!reduce) setInterval(run, 6500);
+    const th = document.getElementById('thread');
+    const gl = document.getElementById('glow');
+    if (th && gl && !reduce) {
+      const L = th.getTotalLength(), seg = 300;
+      gl.style.strokeDasharray = seg + ' ' + L;
+      gl.animate([{ strokeDashoffset: seg }, { strokeDashoffset: -L }], { duration: 9000, iterations: Infinity });
     }
     const chips=[...document.querySelectorAll('.chip')], cards=[...document.querySelectorAll('.card')];
     chips.forEach(c=>c.addEventListener('click',()=>{
