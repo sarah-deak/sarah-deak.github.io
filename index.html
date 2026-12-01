@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sarah Deak, UX Designer</title>
-  <meta name="description" content="Sarah Deak designs the tools people use to get their jobs done.">
+  <title>Sarah Deak, Product Designer</title>
+  <meta name="description" content="Sarah Deak is a product designer who designs the tools people use to get their jobs done.">
   <link rel="icon" type="image/svg+xml" href="assets/logo-wine.svg">
   <link rel="alternate icon" type="image/png" href="assets/favicon.png">
   <link rel="preload" href="assets/fonts/hanken-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -16,48 +16,74 @@
 
   <main id="main">
     <div class="hero">
-      <div class="stack" aria-hidden="true">
-        <img class="s1" src="images/work/scribely/transcript.png" alt="">
-        <img class="s2" src="images/work/directory/results.png" alt="">
-        <img class="s3" src="images/work/boilertrack/create-event.png" alt="">
-      </div>
+      <img class="sword" src="assets/sword-line.png" alt="">
       <div class="inner">
         <p class="role">Product designer</p>
         <h1>Sarah<br>Deak</h1>
         <p>I design the tools people use to get their jobs done, and I make complicated things feel simple. Less frustration, fewer steps, fewer mistakes.</p>
-        <p class="now">Lead designer on enterprise products at Purdue IT, from discovery through launch.</p>
       </div>
+      <ul class="proof">
+        <li><b>24,200+</b><span>check-ins on BoilerTrack, which I led from scratch</span></li>
+        <li><b>2</b><span>design systems built and maintained</span></li>
+        <li><b>UXPA 2026</b><span>speaker on building UX from the ground up</span></li>
+      </ul>
     </div>
 
     <section id="work" class="work pad" aria-labelledby="work-title">
-      <h2 id="work-title" class="section-title">Selected work</h2>
-      <ul class="rows"><li><a href="work/boilertrack.html"><h3>BoilerTrack</h3><div><p class="what">Event check-in for the whole university, replacing a thirteen-year-old Excel process that had career fair lines long enough to worry the fire marshal.</p><p class="result">24,200+ check-ins across 353 events</p></div></a></li><li><a href="work/scribely.html"><h3>Scribely</h3><div><p class="what">Secure AI transcription for Purdue researchers. Recordings and transcripts never leave university-owned hardware.</p><p class="result">Designs final, in development</p></div></a></li><li><a href="work/origin.html"><h3>Origin</h3><div><p class="what">Purdue IT's shared design system, so teams stop rebuilding the same buttons, forms, and tables for every project.</p><p class="result">35+ components, built for WCAG 2.1</p></div></a></li><li><a href="work/directory.html"><h3>Purdue Directory</h3><div><p class="what">A redesign of the campus people search, built around finding a person fast, on desktop and on a phone.</p><p class="result">Usability review through hi-fi redesign</p></div></a></li><li><a href="work/codo-ai.html"><h3>CODO AI</h3><div><p class="what">An AI assistant that tells students whether they can switch majors, with illustrations I drew for it.</p><p class="result">Design and illustration</p></div></a></li><li><a href="work/video-express.html"><h3>Video Express</h3><div><p class="what">The tablet app, website, and in-studio guides for Purdue's self-service video studios.</p><p class="result">45% increase in task completion</p></div></a></li><li><a href="work/ux-practice.html"><h3>Building UX at Purdue IT</h3><div><p class="what">How our three-person team took an IT organization of 700+ people from no UX roles to a roadmap, a training program, and a seat in more project decisions.</p><p class="result">Presented at UXPA 2026</p></div></a></li><li><a href="work/vet-med.html"><h3>Vet Med visit summaries</h3><div><p class="what">A faster way for veterinary staff to write up a visit, using templates that suggest what to include.</p><p class="result">Workflow redesign</p></div></a></li></ul>
+      <div class="work-head">
+        <h2 id="work-title" class="section-title">Selected work</h2>
+        <div class="chips" role="group" aria-label="Filter projects"><button type="button" class="chip" data-f="all" aria-pressed="true">All</button><button type="button" class="chip" data-f="product" aria-pressed="false">Product</button><button type="button" class="chip" data-f="systems" aria-pressed="false">Systems</button><button type="button" class="chip" data-f="strategy" aria-pressed="false">Strategy</button><button type="button" class="chip" data-f="research" aria-pressed="false">Research</button><button type="button" class="chip" data-f="illustration" aria-pressed="false">Illustration</button><button type="button" class="chip" data-f="student" aria-pressed="false">Student</button></div>
+      </div>
+      <ul class="cards"><li class="card feature" data-tags="product"><a href="work/boilertrack.html"><div class="thumb"><img src="images/work/boilertrack/create-event.png" alt="" loading="lazy"></div><div class="card-body"><p class="label">Product design, lead</p><h3>BoilerTrack</h3><p class="hi">24,200+ check-ins, $120K saved</p><p class="one">Campus-wide event check-in, designed from scratch.</p></div></a></li><li class="card feature" data-tags="product"><a href="work/scribely.html"><div class="thumb"><img src="images/work/scribely/transcript.png" alt="" loading="lazy"></div><div class="card-body"><p class="label">Product design, lead</p><h3>Scribely</h3><p class="hi">Designs final, in development</p><p class="one">Secure AI transcription for researchers.</p></div></a></li><li class="card" data-tags="systems"><a href="work/origin.html"><div class="thumb"><img src="images/work/hhs/buttons.png" alt="" loading="lazy"></div><div class="card-body"><p class="label">Design systems</p><h3>Origin and HHS</h3><p class="hi">Two systems, 35+ components</p><p class="one">Design systems for .NET and Blazor apps.</p></div></a></li><li class="card" data-tags="strategy"><a href="work/ux-practice.html"><div class="thumb"><img src="images/work/uxpa/slide-05.jpg" alt="" loading="lazy"></div><div class="card-body"><p class="label">Strategy and leadership</p><h3>Building UX at Purdue IT</h3><p class="hi">Presented at UXPA 2026</p><p class="one">From zero UX roles to a roadmap.</p></div></a></li><li class="card" data-tags="product research"><a href="work/directory.html"><div class="thumb"><img src="images/work/directory/results.png" alt="" loading="lazy"></div><div class="card-body"><p class="label">Research and redesign</p><h3>Purdue Directory</h3><p class="hi">Search-first redesign</p><p class="one">Finding a person fast, on any screen.</p></div></a></li><li class="card" data-tags="product illustration"><a href="work/codo-ai.html"><div class="thumb"><img src="images/work/codo/landing-hero.png" alt="" loading="lazy"></div><div class="card-body"><p class="label">Product design, illustration</p><h3>CODO AI</h3><p class="hi">Design and illustration</p><p class="one">An AI assistant for changing majors.</p></div></a></li><li class="card" data-tags="product research illustration"><a href="work/video-express.html"><div class="thumb"><img src="images/work/../ve.png" alt="" loading="lazy"></div><div class="card-body"><p class="label">Redesign, lead</p><h3>Video Express</h3><p class="hi">45% more tasks completed</p><p class="one">Tablet app, website, and studio guides.</p></div></a></li><li class="card" data-tags="product"><a href="work/vet-med.html"><div class="thumb"><img src="images/work/vetmed/template-modal.png" alt="" loading="lazy"></div><div class="card-body"><p class="label">Workflow design</p><h3>Vet Med visit summaries</h3><p class="hi">Template-driven workflow</p><p class="one">Faster visit write-ups for vet staff.</p></div></a></li><li class="divider" data-tags="student"><h3>From school</h3></li><li class="card student" data-tags="student research"><a href="work/contextual-learning.html"><div class="thumb"><img src="images/work/college/contextual-phones.png" alt="" loading="lazy"></div><div class="card-body"><p class="label">Student work</p><h3>Contextual Learning</h3><p class="hi">Independent project, 2022</p><p class="one">Learning the history of places around you.</p></div></a></li><li class="card student" data-tags="student illustration"><a href="work/kidslovefun.html"><div class="thumb"><img src="images/work/college/storyboard-1.jpg" alt="" loading="lazy"></div><div class="card-body"><p class="label">Student work, team of 7</p><h3>KidsLoveFun</h3><p class="hi">Storyboards and story</p><p class="one">A parent app for a toothbrushing robot.</p></div></a></li></ul>
     </section>
 
     <section class="also pad" aria-labelledby="also-title">
       <h2 id="also-title">Also at Purdue IT</h2>
-      <dl><div><dt>Auri</dt><dd>Brand for Purdue's campus-wide chatbot, so every department's assistant shows up as one recognizable identity instead of many.</dd></div><div><dt>Research Security and Export Control</dt><dd>Compliance tool for research admins, investigators, and IT, organized around status and who needs to act. In progress.</dd></div><div><dt>OnePurdue portal</dt><dd>Lead designer on a more modern, user-centered redesign of the OneCampus portal, working directly with the developers.</dd></div><div><dt>Pitch</dt><dd>Redesign of the platform students and staff use to run case competitions.</dd></div><div><dt>Graduate application</dt><dd>Heuristic evaluation and workflow analysis of the OGSPS graduate application.</dd></div><div><dt>Purdue Libraries</dt><dd>Research and redesign of the Libraries website with campus stakeholders.</dd></div></dl>
+      <dl><div><dt>Research Security and Export Control</dt><dd>A compliance tool for research admins, investigators, and IT, built around status and who needs to act. In progress.</dd></div><div><dt>OnePurdue portal</dt><dd>Lead designer on a more user-centered redesign of the OneCampus portal, working directly with the developers.</dd></div><div><dt>Pitch</dt><dd>Redesign of the platform students and staff use to run case competitions.</dd></div></dl>
     </section>
 
     <section id="how" class="dark" aria-labelledby="how-title">
       <div class="grid pad">
         <div>
-          <h2 id="how-title" class="section-title" style="margin-bottom:1.5rem">How I work</h2>
-          <p class="lead">I own projects end to end, and a lot of that work happens outside Figma.</p>
-          <ul>
-            <li><b>Leading the design, start to finish</b><span>Discovery, workflows, prototypes, testing, developer handoff, and checking the build against the design. BoilerTrack and Scribely both went from first interviews to launch-ready with me as lead designer.</span></li>
-            <li><b>Working with product owners and stakeholders</b><span>Scoping, tradeoffs, and turning research into user stories and acceptance criteria the team can build from. I'm usually the one walking stakeholders through why a design works the way it does.</span></li>
-            <li><b>Systems, not one-off screens</b><span>Two design systems, Origin and HHS, so teams can build faster and more consistently.</span></li>
-            <li><b>Growing the practice</b><span>Workshops for IT staff (the last two had 41 and 54 people), UX Tips Monthly, a two-year maturity roadmap, and mentoring student designers.</span></li>
-            <li><b>Managing the work</b><span>An MBA in project management, which shows up in how I plan, prioritize, and keep projects moving.</span></li>
-          </ul>
+          <h2 id="how-title" class="section-title">How I work</h2>
+          <svg class="loop" viewBox="0 0 520 430" role="img" aria-labelledby="loop-t">
+  <title id="loop-t">My process: discover, define, design, test, build, and learn, in a loop, with product owners, developers, and users around it</title>
+  <g class="ink">
+    <path d="M260 70 C 360 66, 432 132, 430 214 C 428 300, 352 362, 258 360 C 162 358, 90 296, 92 212 C 94 130, 166 74, 256 72"/>
+    <path d="M248 64 L 262 72 L 249 82"/>
+    <path d="M428 222 L 431 236 L 441 225"/>
+    <path d="M270 364 L 256 360 L 268 350"/>
+    <path d="M90 204 L 92 190 L 81 200"/>
+  </g>
+  <g class="dot"><circle cx="260" cy="71" r="6"/><circle cx="398" cy="128" r="6"/><circle cx="410" cy="294" r="6"/><circle cx="258" cy="360" r="6"/><circle cx="110" cy="294" r="6"/><circle cx="118" cy="128" r="6"/></g>
+  <g class="lbl">
+    <text x="260" y="48" text-anchor="middle">Discover</text>
+    <text x="414" y="116">Define</text>
+    <text x="426" y="318">Design</text>
+    <text x="258" y="392" text-anchor="middle">Test</text>
+    <text x="96" y="318" text-anchor="end">Build</text>
+    <text x="104" y="116" text-anchor="end">Learn</text>
+  </g>
+  <g class="ink thin">
+    <circle cx="205" cy="190" r="15"/><path d="M180 240 C 182 214, 228 214, 230 240"/>
+    <circle cx="260" cy="176" r="15"/><path d="M235 226 C 237 200, 283 200, 285 226"/>
+    <circle cx="315" cy="190" r="15"/><path d="M290 240 C 292 214, 338 214, 340 240"/>
+  </g>
+  <g class="sm"><text x="205" y="266" text-anchor="middle">Product</text><text x="205" y="282" text-anchor="middle">owners</text><text x="260" y="252" text-anchor="middle">Users</text><text x="315" y="266" text-anchor="middle">Devs</text></g>
+</svg>
         </div>
-        <a class="talk" href="work/ux-practice.html">
-          <img src="images/work/uxpa/slide-01.jpg" alt="Title slide: UX from the Ground Up, A Roadmap from Gaps to Growth, Purdue IT UX Team, June 2026">
-          <p class="where">UXPA 2026, with the Purdue IT UX team</p>
-          <h3>UX From the Ground Up: A Roadmap from Gaps to Growth</h3>
-          <p>How we went from zero UX roles to a roadmap, and what it takes to get invited before decisions are made. Read the case study.</p>
-        </a>
+        <div>
+          <ul class="how">
+            <li><b>I own it end to end.</b> First interview to launch, then back to what we learned.</li>
+            <li><b>I work with product owners, not after them.</b> Scoping, tradeoffs, user stories, and acceptance criteria.</li>
+            <li><b>I build systems, not one-off screens.</b> Origin and HHS keep teams consistent and fast.</li>
+            <li><b>I grow the practice.</b> Workshops, mentoring, and a two-year UX roadmap.</li>
+          </ul>
+          <a class="talk" href="work/ux-practice.html">
+            <img src="images/work/uxpa/slide-01.jpg" alt="Title slide: UX from the Ground Up, A Roadmap from Gaps to Growth">
+            <span><b>UXPA 2026 talk</b> UX From the Ground Up: A Roadmap from Gaps to Growth</span>
+          </a>
+        </div>
       </div>
     </section>
 
@@ -65,14 +91,15 @@
       <img src="images/ux.JPG" alt="Sarah writing ideas on a whiteboard">
       <div class="copy">
         <h2 id="about-title">About</h2>
-        <p>I'm a product designer at Purdue IT, where I've been since 2022. I lead design on enterprise software used across the university: event check-in, research tools, compliance workflows, and the design systems underneath them.</p>
-        <p>I like the complicated parts. Roles and permissions, approval states, integrations, and the edge cases nobody mentions until launch week. I think in whole systems, and I care about the details on each screen too.</p>
-        <p>I don't think people should have to make up for a badly designed system. The fix is rarely a big reinvention. It's usually a lot of small, practical changes, and getting the right people to agree on them.</p>
-        <p>Outside of work it's video games, drawing, my dog, puppy, and cat, and short trips somewhere cooler than Indiana.</p>
+        <p>I'm a product designer at Purdue IT, where I lead design on software the whole university uses. I like the messy parts: permissions, approval states, and the edge case nobody mentions until launch week.</p>
+        <p>I don't think people should have to make up for a badly designed system. Usually the fix isn't a reinvention. It's a pile of small, practical changes, and getting everyone to agree on them.</p>
+        <p>I also draw. Storyboards, studio guides, the occasional dragon. When I'm not working, I'm probably playing a game I'll complain about and finish anyway, or hanging out with my dog, puppy, and cat.</p>
         <dl class="facts">
-          <dt>Education</dt><dd>MBA, Project Management, Purdue Global (2026). BS, UX Design, Purdue University, with a minor in psychology.</dd>
-          <dt>Skills</dt><dd>Product design, design systems, prototyping, usability testing, stakeholder facilitation</dd>
-          <dt>Also</dt><dd>WCAG 2.1 accessibility, ITIL 4 Foundation</dd>
+          <div><dt>Education</dt><dd>MBA, Project Management, Purdue Global, 2026<br>BS, UX Design, minor in psychology, Purdue, 2022</dd></div>
+          <div><dt>Design</dt><dd>Complex workflows, information architecture, prototyping, design systems, WCAG 2.1 AA</dd></div>
+          <div><dt>Research</dt><dd>Interviews, usability testing, heuristic evaluation, journey mapping, continuous discovery</dd></div>
+          <div><dt>With teams</dt><dd>Agile product teams, stakeholder facilitation, workshops, mentoring</dd></div>
+          <div><dt>Tools</dt><dd>Figma, Figma Make, Adobe Creative Suite, HTML, CSS, JavaScript</dd></div>
         </dl>
       </div>
     </section>
@@ -81,26 +108,42 @@
       <h2 id="vis-title" class="section-title">Illustration for Purdue</h2>
       <p class="vis-lead">Hand-drawn visuals I've made for Purdue IT projects, from studio guides to the art inside an AI tool.</p>
       <div class="vis-grid">
-        <figure class="wide"><img src="images/work/video-express/qrg-before-you-begin.png" alt="Video Express quick reference guide titled Before You Begin, with hand-drawn illustrations of a light switch, tablets, a login screen, and a monitor"><figcaption>Quick reference guide for the Video Express studios</figcaption></figure>
-        <figure><img src="images/work/codo/illustration-chat.png" alt="Hand-drawn illustration of a conversation between a student and a friendly robot about switching majors"><figcaption>How it works, illustrated for CODO AI</figcaption></figure>
-        <figure><img src="images/work/auri/mascot-lockup.png" alt="Auri, a small robot peeking over the Purdue P, next to the words Welcome to Auri"><figcaption>Auri, the brand for Purdue's campus-wide chatbot</figcaption></figure>
+        <figure class="wide"><img src="images/work/video-express/qrg-before-you-begin.png" alt="Video Express quick reference guide titled Before You Begin, with hand-drawn illustrations"><figcaption>Quick reference guide for the Video Express studios</figcaption></figure>
+        <figure><img src="images/work/codo/illustration-chat.png" alt="Hand-drawn conversation between a student and a friendly robot about switching majors"><figcaption>How it works, illustrated for CODO AI</figcaption></figure>
+        <figure><img src="images/work/auri/mascot-lockup.png" alt="Auri, a small robot peeking over the Purdue P"><figcaption>Auri, Purdue's campus-wide chatbot</figcaption></figure>
       </div>
     </section>
 
     <section id="art" class="art" aria-labelledby="art-title">
       <div class="pad">
-        <div class="head"><h2 id="art-title">Art</h2><p>Drawings and illustrations I make outside of work.</p></div>
-        <div class="wall"><figure><img src="graphics/dragon.PNG" alt="Dragon silhouette over a purple mountain inside a triangle"></figure><figure><img src="graphics/sword.PNG" alt="Ink drawing of an ornate sword" loading="lazy"></figure><figure><img src="graphics/forest.PNG" alt="Digital painting of a moonlit forest and lake" loading="lazy"></figure><figure><img src="graphics/characters.png" alt="Line drawings of a knight, a mounted knight, an archer, and a castle" loading="lazy"></figure><figure><img src="graphics/blue.png" alt="Geometric pinwheel pattern in blues" loading="lazy"></figure><figure><img src="graphics/house.PNG" alt="Flat illustration of a small blue house" loading="lazy"></figure><figure><img src="graphics/orange.png" alt="Geometric pinwheel pattern in orange and navy" loading="lazy"></figure><figure><img src="graphics/infographic.png" alt="Illustrated infographic about belief in the paranormal" loading="lazy"></figure></div>
+        <div class="head"><h2 id="art-title">Art</h2><p>Things I make outside of work.</p></div>
+        <figure class="film">
+          <video controls preload="none" poster="images/work/art/fox-poster.jpg">
+            <source src="images/work/art/fox-and-hedgehog.mp4" type="video/mp4">
+          </video>
+          <figcaption><b>Fox and Hedgehog.</b> A short animation I made, start to finish: characters, backgrounds, and motion.</figcaption>
+        </figure>
+        <div class="wall"><figure><img src="graphics/dragon.PNG" alt="Dragon silhouette over a purple mountain inside a triangle" loading="lazy"></figure><figure><img src="graphics/sword.PNG" alt="Ink drawing of an ornate sword" loading="lazy"></figure><figure><img src="graphics/forest.PNG" alt="Digital painting of a moonlit forest and lake" loading="lazy"></figure><figure><img src="graphics/characters.png" alt="Line drawings of a knight, a mounted knight, an archer, and a castle" loading="lazy"></figure><figure><img src="graphics/blue.png" alt="Geometric pinwheel pattern in blues" loading="lazy"></figure><figure><img src="graphics/house.PNG" alt="Flat illustration of a small blue house" loading="lazy"></figure><figure><img src="graphics/orange.png" alt="Geometric pinwheel pattern in orange and navy" loading="lazy"></figure><figure><img src="graphics/infographic.png" alt="Illustrated infographic about belief in the paranormal" loading="lazy"></figure></div>
       </div>
     </section>
 
     <section id="contact" class="contact pad" aria-labelledby="contact-title">
       <h2 id="contact-title" class="section-title" style="margin-bottom:1rem">Get in touch</h2>
-      <p>Hiring for a product or UX role, or want to talk shop? Email is best.</p>
+      <p>Hiring for a product design role, or want to talk shop? Email is best.</p>
       <a class="email" href="mailto:sarahedeak@gmail.com">sarahedeak@gmail.com</a>
       <ul class="links"><li><a href="https://www.linkedin.com/in/sarah-deak-31a407199/">LinkedIn</a></li><li><a href="https://github.com/sarah-deak">GitHub</a></li><li><a href="https://www.instagram.com/sarah.deak/">Instagram</a></li></ul>
       <small>Sarah Deak, Indianapolis</small>
     </section>
   </main>
+  <script>
+  {
+    const chips=[...document.querySelectorAll('.chip')], cards=[...document.querySelectorAll('.card, .divider')];
+    chips.forEach(c=>c.addEventListener('click',()=>{
+      const f=c.dataset.f;
+      chips.forEach(x=>x.setAttribute('aria-pressed', String(x===c)));
+      cards.forEach(k=>{ k.hidden = !(f==='all' || k.dataset.tags.split(' ').includes(f)); if(k.classList.contains('divider')) k.hidden = !(f==='all'||f==='student'); });
+    }));
+  }
+  </script>
 </body>
 </html>
