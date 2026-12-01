@@ -8,6 +8,8 @@
   <link rel="icon" type="image/svg+xml" href="assets/logo-wine.svg">
   <link rel="alternate icon" type="image/png" href="assets/favicon.png">
   <link rel="preload" href="assets/fonts/hanken-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/site.css">
 </head>
 <body>
@@ -15,29 +17,45 @@
   <header class="bar"><a class="name" href="./"><img src="assets/logo-white.svg" alt="" width="30" height="30">Sarah Deak</a><nav aria-label="Main"><ul><li><a href="#work">Work</a></li><li><a href="#about">About</a></li><li><a href="#art">Art</a></li><li><a href="#contact">Contact</a></li></ul></nav></header>
 
   <main id="main">
-    <div class="hero untangle">
-      <div class="copy">
-        <p class="name">Sarah Deak, product designer</p>
-        <h1>I design the tools people use to get their jobs done.</h1>
-        <p class="sub">And I make complicated things feel simple.</p>
-      </div>
-      <svg class="knotline" viewBox="0 60 600 300" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
-        <path class="base" id="thread" d="M-60 300 L 0 300 C 60 300, 100 290, 140 260 C 200 210, 210 90, 280 100 C 360 112, 300 300, 230 270 C 160 240, 250 110, 340 150 C 430 190, 380 330, 320 310 C 250 288, 330 170, 420 210 C 480 238, 500 300, 560 300 L 1500 300"/>
-        <path class="glow" id="glow" d="M-60 300 L 0 300 C 60 300, 100 290, 140 260 C 200 210, 210 90, 280 100 C 360 112, 300 300, 230 270 C 160 240, 250 110, 340 150 C 430 190, 380 330, 320 310 C 250 288, 330 170, 420 210 C 480 238, 500 300, 560 300 L 1500 300"/>
+    <div class="world" id="world">
+      <a class="skip-intro" href="#work">Skip the intro</a>
+      <div class="moon" aria-hidden="true"></div>
+      <div class="flies" id="flies" aria-hidden="true"></div>
+      <svg class="land" viewBox="0 0 1440 560" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 260 C 160 200, 300 240, 420 210 C 560 176, 700 230, 860 200 C 1020 170, 1180 220, 1440 190 L 1440 560 L 0 560 Z" fill="#5a1a3a" opacity=".7"/>
+        <g fill="#3a0f28"><path d="M90 300 L 130 150 L 170 300 Z"/><path d="M150 300 L 200 110 L 250 300 Z"/><path d="M1180 280 L 1220 140 L 1260 280 Z"/><path d="M1240 290 L 1300 100 L 1360 290 Z"/><path d="M1340 290 L 1380 170 L 1420 290 Z"/></g>
+        <path d="M0 360 C 200 320, 380 370, 560 340 C 760 306, 920 360, 1120 330 C 1260 310, 1360 330, 1440 320 L 1440 560 L 0 560 Z" fill="#2c0d22"/>
+        <g fill="#1c0716"><path d="M30 420 L 80 230 L 130 420 Z"/><path d="M100 430 L 160 200 L 220 430 Z"/><path d="M1300 420 L 1350 220 L 1400 420 Z"/></g>
+        <path d="M0 470 C 300 430, 600 480, 900 450 C 1140 428, 1300 456, 1440 450 L 1440 560 L 0 560 Z" fill="#1c0716"/>
       </svg>
+      <div class="knotwrap" id="knotwrap" hidden>
+        <svg class="knot" id="knot" viewBox="-20 30 760 160" aria-hidden="true"><path class="kbase" id="kpath"/><circle class="kend" id="kend" r="11"/></svg>
+        <label class="sr" for="kslide">Untangle the knot</label>
+        <input id="kslide" class="sr" type="range" min="0" max="100" value="0">
+      </div>
+      <button class="fox" id="fox" type="button" aria-label="Wake up the fox"><img src="assets/fox.png" alt=""></button>
+      <span class="zzz px" aria-hidden="true">z</span>
+      <div class="dlg" aria-live="polite">
+        <div class="who" id="who"><img src="assets/fox.png" alt=""></div>
+        <div>
+          <span class="speaker px" id="speaker">Fox</span>
+          <p class="line" id="line"></p>
+          <div class="choices" id="choices"></div>
+        </div>
+      </div>
     </div>
 
     <section id="work" class="work pad" aria-labelledby="work-title">
       <div class="work-head">
-        <h2 id="work-title" class="section-title">Selected work</h2>
+        <h2 id="work-title" class="section-title">Quest log <span class="aka">(selected work)</span></h2>
         <div class="chips" role="group" aria-label="Filter projects"><button type="button" class="chip" data-f="all" aria-pressed="true">All</button><button type="button" class="chip" data-f="product" aria-pressed="false">Product</button><button type="button" class="chip" data-f="research" aria-pressed="false">Research</button><button type="button" class="chip" data-f="strategy" aria-pressed="false">Strategy</button><button type="button" class="chip" data-f="systems" aria-pressed="false">Systems</button></div>
       </div>
-      <ul class="cards"><li class="card" data-tags="product research"><a href="work/boilertrack.html"><div class="thumb"><img src="images/work/boilertrack/create-event.png" alt="" loading="lazy"></div><h3>BoilerTrack</h3><p class="hi">24,200+ check-ins, $120K saved</p></a></li><li class="card" data-tags="product"><a href="work/scribely.html"><div class="thumb"><img src="images/work/scribely/transcript.png" alt="" loading="lazy"></div><h3>Scribely</h3><p class="hi">Secure AI transcription for researchers</p></a></li><li class="card" data-tags="product research"><a href="work/video-express.html"><div class="thumb"><img src="images/work/../ve.png" alt="" loading="lazy"></div><h3>Video Express</h3><p class="hi">45% more tasks completed</p></a></li><li class="card" data-tags="product research"><a href="work/directory.html"><div class="thumb"><img src="images/work/directory/results.png" alt="" loading="lazy"></div><h3>Purdue Directory</h3><p class="hi">Search-first people finder</p></a></li><li class="card" data-tags="strategy"><a href="work/ux-practice.html"><div class="thumb"><img src="images/work/uxpa/slide-05.jpg" alt="" loading="lazy"></div><h3>Building a UX practice</h3><p class="hi">From zero UX roles to a roadmap</p></a></li><li class="card" data-tags="systems"><a href="work/origin.html"><div class="thumb"><img src="images/work/hhs/buttons.png" alt="" loading="lazy"></div><h3>Design systems</h3><p class="hi">Two systems, 35+ components</p></a></li><li class="card" data-tags="product"><a href="work/vet-med.html"><div class="thumb"><img src="images/work/vetmed/template-modal.png" alt="" loading="lazy"></div><h3>Vet Med visit summaries</h3><p class="hi">Faster clinical write-ups</p></a></li><li class="card" data-tags="product"><a href="work/rsec.html"><div class="thumb"><img src="images/work/covers/rsec.svg" alt="" loading="lazy"></div><h3>Research Security and Export Control</h3><p class="hi">Compliance, organized around status</p></a></li></ul>
+      <ul class="cards"><li class="card" data-tags="product research"><a href="work/boilertrack.html"><div class="thumb"><img src="images/work/boilertrack/create-event.png" alt="" loading="lazy"></div><div class="qb"><p class="qs px"><span>Main quest</span><span class="st done">Complete</span></p><h3>BoilerTrack</h3><p class="hi"><b>Reward:</b> 24,200+ check-ins, $120K saved</p></div></a></li><li class="card" data-tags="product"><a href="work/scribely.html"><div class="thumb"><img src="images/work/scribely/transcript.png" alt="" loading="lazy"></div><div class="qb"><p class="qs px"><span>Main quest</span><span class="st">In progress</span></p><h3>Scribely</h3><p class="hi"><b>Reward:</b> Secure AI transcription for researchers</p></div></a></li><li class="card" data-tags="product research"><a href="work/video-express.html"><div class="thumb"><img src="images/work/../ve.png" alt="" loading="lazy"></div><div class="qb"><p class="qs px"><span>Main quest</span><span class="st done">Complete</span></p><h3>Video Express</h3><p class="hi"><b>Reward:</b> 45% more tasks completed</p></div></a></li><li class="card" data-tags="strategy"><a href="work/ux-practice.html"><div class="thumb"><img src="images/work/uxpa/slide-05.jpg" alt="" loading="lazy"></div><div class="qb"><p class="qs px"><span>Main quest</span><span class="st">Ongoing</span></p><h3>Building a UX practice</h3><p class="hi"><b>Reward:</b> From zero UX roles to a roadmap</p></div></a></li><li class="card" data-tags="systems"><a href="work/origin.html"><div class="thumb"><img src="images/work/hhs/buttons.png" alt="" loading="lazy"></div><div class="qb"><p class="qs px"><span>Main quest</span><span class="st">Ongoing</span></p><h3>Design systems</h3><p class="hi"><b>Reward:</b> Two systems, 35+ components</p></div></a></li><li class="card" data-tags="product research"><a href="work/directory.html"><div class="thumb"><img src="images/work/directory/results.png" alt="" loading="lazy"></div><div class="qb"><p class="qs px"><span>Side quest</span><span class="st done">Complete</span></p><h3>Purdue Directory</h3><p class="hi"><b>Reward:</b> Search-first people finder</p></div></a></li><li class="card" data-tags="product"><a href="work/vet-med.html"><div class="thumb"><img src="images/work/vetmed/template-modal.png" alt="" loading="lazy"></div><div class="qb"><p class="qs px"><span>Side quest</span><span class="st done">Complete</span></p><h3>Vet Med visit summaries</h3><p class="hi"><b>Reward:</b> Faster clinical write-ups</p></div></a></li><li class="card" data-tags="product"><a href="work/rsec.html"><div class="thumb"><img src="images/work/covers/rsec.svg" alt="" loading="lazy"></div><div class="qb"><p class="qs px"><span>Side quest</span><span class="st">In progress</span></p><h3>Research Security and Export Control</h3><p class="hi"><b>Reward:</b> Compliance, organized around status</p></div></a></li></ul>
     </section>
 
     <section class="school pad" aria-labelledby="school-title">
-      <h2 id="school-title">From school</h2>
-      <p>Two projects from my UX degree at Purdue that still say a lot about how I work.</p>
+      <h2 id="school-title">The tutorial levels</h2>
+      <p>Two projects from my UX degree that still say a lot about how I work.</p>
       <ul><li><a href="work/contextual-learning.html"><div class="thumb"><img src="images/work/college/contextual-phones.png" alt="" loading="lazy"></div><div><h3>Contextual Learning</h3><p>Independent project, 2022</p></div></a></li><li><a href="work/kidslovefun.html"><div class="thumb"><img src="images/work/college/storyboard-1.jpg" alt="" loading="lazy"></div><div><h3>KidsLoveFun</h3><p>Storyboards for a team of 7, 2021</p></div></a></li></ul>
     </section>
 
@@ -126,13 +144,77 @@
   <script>
   {
     const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const th = document.getElementById('thread');
-    const gl = document.getElementById('glow');
-    if (th && gl && !reduce) {
-      const L = th.getTotalLength(), seg = 300;
-      gl.style.strokeDasharray = seg + ' ' + L;
-      gl.animate([{ strokeDashoffset: seg }, { strokeDashoffset: -L }], { duration: 9000, iterations: Infinity });
+    const fl = document.getElementById('flies');
+    if (fl) fl.innerHTML = Array.from({length: 22}, () => `<i style="left:${(Math.random()*100).toFixed(1)}%;top:${(22+Math.random()*50).toFixed(1)}%;--dx:${(Math.random()*80-40).toFixed(0)}px;--dy:${(Math.random()*-60).toFixed(0)}px;animation-delay:${(-Math.random()*9).toFixed(1)}s;animation-duration:${(7+Math.random()*6).toFixed(1)}s"></i>`).join('');
+
+    // knot puzzle
+    const K = [[0,150],[60,148],[110,120],[140,70],[185,60],[205,105],[170,150],[130,120],[170,80],[230,70],[260,115],[225,160],[190,130],[235,90],[300,85],[330,130],[300,165],[270,135],[320,100],[400,120],[470,150],[540,150]];
+    const S = K.map((p,i) => [i*720/(K.length-1), 150]);
+    const kp = document.getElementById('kpath'), ke = document.getElementById('kend'), ks = document.getElementById('kslide'), kw = document.getElementById('knotwrap'), ksvg = document.getElementById('knot');
+    let solved = false;
+    function curve(P) {
+      let d = `M${P[0][0]} ${P[0][1]}`;
+      for (let i = 0; i < P.length-1; i++) {
+        const p0 = P[i-1] || P[i], p1 = P[i], p2 = P[i+1], p3 = P[i+2] || p2;
+        const c1 = [p1[0]+(p2[0]-p0[0])/6, p1[1]+(p2[1]-p0[1])/6], c2 = [p2[0]-(p3[0]-p1[0])/6, p2[1]-(p3[1]-p1[1])/6];
+        d += ` C${c1[0].toFixed(1)} ${c1[1].toFixed(1)}, ${c2[0].toFixed(1)} ${c2[1].toFixed(1)}, ${p2[0].toFixed(1)} ${p2[1].toFixed(1)}`;
+      }
+      return d;
     }
+    function setT(t) {
+      t = Math.max(0, Math.min(1, t));
+      const e = t < .5 ? 2*t*t : 1 - Math.pow(-2*t+2, 2)/2;
+      const P = K.map((p,i) => [p[0] + (S[i][0]-p[0])*e, p[1] + (S[i][1]-p[1])*e]);
+      kp.setAttribute('d', curve(P));
+      const last = P[P.length-1]; ke.setAttribute('cx', last[0] + 0); ke.setAttribute('cy', last[1]);
+      ks.value = Math.round(t*100);
+      if (t >= .98 && !solved) { solved = true; kw.classList.add('solved'); show('done'); }
+    }
+    if (kp) setT(0);
+    let drag = false, x0 = 0, t0 = 0;
+    ke && ke.addEventListener('pointerdown', e => { drag = true; x0 = e.clientX; t0 = ks.value/100; ke.setPointerCapture(e.pointerId); });
+    ke && ke.addEventListener('pointermove', e => { if (!drag) return; const w = ksvg.getBoundingClientRect().width; setT(t0 + (e.clientX - x0)/(w*.24)); });
+    ke && ke.addEventListener('pointerup', () => drag = false);
+    ks && ks.addEventListener('input', () => setT(ks.value/100));
+
+    // dialogue
+    const script = {
+      start: { who: 'Fox', text: 'Oh! A visitor. You must be here to see Sarah’s work.', choices: [['Who’s Sarah?', 'who'], ['Show me the work', 'quests']] },
+      who: { who: 'Sarah', text: 'Hi, I’m Sarah, a product designer. I design the tools people use to get their jobs done.', choices: [['What does that mean?', 'knot'], ['Show me the work', 'quests'], ['Let’s talk', 'talk']] },
+      knot: { who: 'Fox', text: 'It means she untangles things. Here, you try: drag the glowing end of that knot.', choices: [['Skip it, show me the work', 'quests']] },
+      done: { who: 'Fox', text: 'Look at that, messy to simple. That’s basically her whole job.', choices: [['Show me the work', 'quests'], ['Let’s talk', 'talk']] },
+      quests: { who: 'Fox', text: 'The quest log is just down the path. I’ll be here napping.', choices: [['Start over', 'start']] },
+      talk: { who: 'Sarah', text: 'I’d love to hear what you’re building. My email is sarahedeak@gmail.com.', choices: [['Send an email', 'mail'], ['Start over', 'start']] }
+    };
+    const lineEl = document.getElementById('line'), chEl = document.getElementById('choices'), spk = document.getElementById('speaker'), whoEl = document.getElementById('who');
+    let timer;
+    function show(key) {
+      const st = script[key]; if (!st || !lineEl) return;
+      spk.textContent = st.who;
+      whoEl.innerHTML = st.who === 'Fox' ? '<img src="assets/fox.png" alt="">' : '<img class="logo" src="assets/logo-wine.svg" alt="">';
+      chEl.innerHTML = ''; clearInterval(timer);
+      const done = () => {
+        lineEl.textContent = st.text;
+        const m = document.createElement('span'); m.className = 'more'; m.setAttribute('aria-hidden', 'true'); m.textContent = '▼'; lineEl.appendChild(m);
+        chEl.innerHTML = st.choices.map(([t,k]) => `<button type="button" data-k="${k}">${t}</button>`).join('');
+      };
+      if (reduce) return done();
+      let i = 0; lineEl.textContent = '';
+      timer = setInterval(() => { lineEl.textContent = st.text.slice(0, ++i); if (i >= st.text.length) { clearInterval(timer); done(); } }, 20);
+    }
+    chEl && chEl.addEventListener('click', e => {
+      const k = e.target.closest('button')?.dataset.k; if (!k) return;
+      if (k === 'mail') { location.href = 'mailto:sarahedeak@gmail.com'; return; }
+      if (k === 'quests') document.getElementById('work').scrollIntoView({behavior: reduce ? 'auto' : 'smooth'});
+      if (k === 'knot') { kw.hidden = false; }
+      if (k === 'start') { solved = false; kw.classList.remove('solved'); kw.hidden = true; setT(0); }
+      show(k);
+    });
+    lineEl && lineEl.addEventListener('click', () => { clearInterval(timer); });
+    const fox = document.getElementById('fox');
+    fox && fox.addEventListener('click', () => { document.getElementById('world').classList.add('awake'); show('start'); });
+    show('start');
+
     const chips=[...document.querySelectorAll('.chip')], cards=[...document.querySelectorAll('.card')];
     chips.forEach(c=>c.addEventListener('click',()=>{
       const f=c.dataset.f;
