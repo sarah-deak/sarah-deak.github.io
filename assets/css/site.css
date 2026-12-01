@@ -138,3 +138,13 @@ blockquote { margin: 1.2rem 0; font-family: var(--display); font-weight: 500; fo
 .case-next span { color: var(--blush); }
 .bar .name { display: inline-flex; align-items: center; gap: .6rem; }
 .bar .name img { width: 30px; height: 30px; }
+
+/* Illustration for Purdue */
+.visuals { padding-block: clamp(4rem, 9vw, 7rem); border-top: 1px solid var(--rule); }
+.vis-lead { color: var(--grey); max-width: 34em; margin: -1.5rem 0 2.5rem; }
+.vis-grid { display: grid; grid-template-columns: 2fr 1fr; grid-template-rows: auto auto; gap: 1.25rem; }
+.vis-grid .wide { grid-row: span 2; }
+.vis-grid figure { margin: 0; }
+.vis-grid img { border: 1px solid var(--rule); width: 100%; }
+.vis-grid figcaption { color: var(--grey); font-size: .95rem; margin-top: .5rem; }
+@media (max-width: 760px) { .vis-grid { grid-template-columns: 1fr; } .vis-grid .wide { grid-row: auto; } }
