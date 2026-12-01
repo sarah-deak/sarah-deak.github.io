@@ -387,3 +387,5 @@ a.talk:hover span { text-decoration: underline; }
 .school { background: #f6ece6; }
 .school a { border: 3px solid #2a1020; border-radius: 12px; box-shadow: 4px 4px 0 #2a1020; }
 @media (min-width: 1200px) { .cards { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.speaker.narr { background: #8a7580; }
+.fox img { width: 100%; height: auto; }
