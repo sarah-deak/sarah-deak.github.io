@@ -61,38 +61,26 @@
 
     <section id="about" class="cs pad" aria-labelledby="about-title">
       <h2 id="about-title" class="section-title">Character <span class="aka">(about me)</span></h2>
-      <div class="sheet3">
-        <div class="portrait">
-          <img src="images/ux.JPG" alt="Sarah writing ideas on a whiteboard">
-          <div class="plate"><b>Sarah Deak</b><span>Product designer, Indianapolis</span></div>
+      <div class="creator">
+        <div class="cc-bar px" aria-hidden="true">Character creator</div>
+        <div class="cc-opts">
+          <div class="opt" data-opt="class"><p class="ol px" id="ol-class">Class</p><div class="oc"><button type="button" class="arw prev" aria-label="Previous class">&#9664;</button><output class="val" aria-labelledby="ol-class"></output><button type="button" class="arw next" aria-label="Next class">&#9654;</button></div></div>
+          <div class="opt" data-opt="bg"><p class="ol px" id="ol-bg">Background</p><div class="oc"><button type="button" class="arw prev" aria-label="Previous background">&#9664;</button><output class="val" aria-labelledby="ol-bg"></output><button type="button" class="arw next" aria-label="Next background">&#9654;</button></div></div>
+          <div class="opt" data-opt="gear"><p class="ol px" id="ol-gear">Gear</p><div class="oc"><button type="button" class="arw prev" aria-label="Previous gear">&#9664;</button><output class="val" aria-labelledby="ol-gear"></output><button type="button" class="arw next" aria-label="Next gear">&#9654;</button></div></div>
+          <div class="opt" data-opt="pet"><p class="ol px" id="ol-pet">Companion</p><div class="oc"><button type="button" class="arw prev" aria-label="Previous companion">&#9664;</button><output class="val" aria-labelledby="ol-pet"></output><button type="button" class="arw next" aria-label="Next companion">&#9654;</button></div></div>
+          <p class="cc-info" id="ccInfo" aria-live="polite"></p>
         </div>
-        <div class="stats">
-          <div class="row">
-            <p class="lbl px">Class</p>
-            <p class="cls">I lead design on software people use every day to get their jobs done. I like the messy parts: permissions, approval states, and the edge case nobody mentions until launch week.</p>
+        <div class="cc-side">
+          <div class="stage">
+            <button type="button" class="rot l" id="rotL" aria-label="Turn character left">&#8634;</button>
+            <div class="model" id="model">
+              <svg class="ph" id="modelImg" viewBox="0 0 120 180" role="img" aria-label="Sarah, as a little game character"><g fill="#7a3352"><circle cx="60" cy="48" r="34"/><rect x="34" y="84" width="52" height="52" rx="14"/><rect x="40" y="132" width="16" height="34" rx="6"/><rect x="64" y="132" width="16" height="34" rx="6"/><rect x="20" y="90" width="14" height="36" rx="7"/><rect x="86" y="90" width="14" height="36" rx="7"/></g><text x="60" y="58" text-anchor="middle" font-family="Pixelify Sans, monospace" font-size="30" fill="#ecd0db">?</text></svg>
+            </div>
+            <button type="button" class="rot r" id="rotR" aria-label="Turn character right">&#8635;</button>
+            <span class="shadow" aria-hidden="true"></span>
           </div>
-          <div class="row">
-            <p class="lbl px">Traits</p>
-            <ul class="tr">
-              <li><b>Edge-case hunter.</b> Finds the state nobody planned for.</li>
-              <li><b>Speaks stakeholder.</b> Gets product owners, devs, and leadership to a decision.</li>
-              <li><b>Systems brain.</b> Patterns that keep products consistent.</li>
-              <li><b>Keeps it moving.</b> Scopes, plans, runs the workshop. (MBA.)</li>
-            </ul>
-          </div>
-          <div class="row">
-            <p class="lbl px">Backstory</p>
-            <ol class="path">
-              <li><b>2021</b> Student designer</li>
-              <li><b>2022</b> BS in UX, full time at Purdue IT</li>
-              <li><b>2026</b> MBA, project management</li>
-              <li class="now"><b>Next</b> Leading design on a product team</li>
-            </ol>
-          </div>
-          <div class="row">
-            <p class="lbl px">Inventory</p>
-            <ul class="slots"><li><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="20" height="20" rx="2"/><path d="M6 13h20M13 13v13"/></svg><span>Figma</span></li><li><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4v6M16 22v6M4 16h6M22 16h6M8 8l4 4M20 20l4 4M24 8l-4 4M8 24l4-4"/></svg><span>Figma Make</span></li><li><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 26c4 0 6-2 6-6l10-14 4 4-14 10"/><circle cx="9" cy="23" r="1"/></svg><span>Adobe CC</span></li><li><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 9l-7 7 7 7M21 9l7 7-7 7M18 6l-4 20"/></svg><span>Code</span></li><li><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6h20v13l-7 7H6z"/><path d="M26 19h-7v7"/></svg><span>Sticky notes</span></li><li><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="6" width="24" height="16" rx="1"/><path d="M10 27l4-5M22 27l-4-5M9 12h8M9 16h12"/></svg><span>Whiteboard</span></li><li class="sep" aria-hidden="true"></li><li><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 12l-3-5 1 8M24 12l3-5-1 8"/><ellipse cx="16" cy="17" rx="9" ry="8"/><circle cx="12.5" cy="16" r=".8" fill="currentColor"/><circle cx="19.5" cy="16" r=".8" fill="currentColor"/><path d="M14.5 20.5h3"/></svg><span>Dog</span></li><li><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 13c-4 0-4 8-1 8M23 13c4 0 4 8 1 8"/><ellipse cx="16" cy="18" rx="7" ry="7"/><circle cx="13.5" cy="17" r=".8" fill="currentColor"/><circle cx="18.5" cy="17" r=".8" fill="currentColor"/><path d="M15 21h2"/></svg><span>Puppy</span></li><li><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 14l1-8 5 5h4l5-5 1 8"/><ellipse cx="16" cy="19" rx="9" ry="7"/><circle cx="12.5" cy="18" r=".8" fill="currentColor"/><circle cx="19.5" cy="18" r=".8" fill="currentColor"/><path d="M4 20h5M23 20h5"/></svg><span>Cat</span></li></ul>
-          </div>
+          <p class="nm"><b>Sarah Deak</b>Product designer, Indianapolis</p>
+          <a class="play px" href="#contact">Recruit Sarah</a>
         </div>
       </div>
     </section>
@@ -170,6 +158,30 @@
     </section>
   </main>
   <script>
+  {
+    const O = {
+      class: [["Product designer","Leads design on software people use every day to get their jobs done."],["Researcher","Interviews, usability tests, and heuristic reviews. Finds the edge case before launch does."],["Systems builder","Patterns and components that keep a product consistent as it grows."],["Facilitator","Gets product owners, developers, and leadership to a decision."]],
+      bg: [["MBA, Project Management","Purdue Global, 2026. Scoping, planning, and keeping work moving."],["BS, UX Design","Purdue, 2022. Minor in psychology, certificate in collaborative leadership."],["Purdue IT","Product designer since 2021, now lead designer on enterprise tools."]],
+      gear: [["Figma","Wireframes to hi-fi, and the design systems behind them."],["Figma Make","Working prototypes, so teams react to something real."],["Sticky notes","Workshops, journey maps, and getting everyone in one room."],["Sketchbook","Storyboards, illustrations, and the occasional dragon."]],
+      pet: [["Dog","Senior office companion."],["Puppy","Newest party member."],["Cat","Supervises from the keyboard."]]
+    };
+    const info = document.getElementById('ccInfo');
+    document.querySelectorAll('.opt').forEach(row => {
+      const list = O[row.dataset.opt]; let i = 0; const out = row.querySelector('.val');
+      const set = (d, say) => { i = (i + d + list.length) % list.length; out.textContent = list[i][0]; if (say) info.textContent = list[i][1]; };
+      row.querySelector('.prev').addEventListener('click', () => set(-1, true));
+      row.querySelector('.next').addEventListener('click', () => set(1, true));
+      set(0, row.dataset.opt === 'class');
+    });
+    // Spin: swap in frames when the drawings exist, e.g. ['front','left','back','right'].map(f => 'assets/sarah-' + f + '.png')
+    const frames = window.SARAH_FRAMES || null; let f = 0; const model = document.getElementById('model');
+    const turn = d => {
+      if (frames) { f = (f + d + frames.length) % frames.length; document.getElementById('modelImg').src = frames[f]; }
+      else { model.classList.toggle('flip'); }
+    };
+    document.getElementById('rotL').addEventListener('click', () => turn(-1));
+    document.getElementById('rotR').addEventListener('click', () => turn(1));
+  }
   {
     const tabs = [...document.querySelectorAll('[role=tab]')];
     const pick = (t, focus) => { tabs.forEach(x => { const on = x === t; x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1; document.getElementById(x.getAttribute('aria-controls')).hidden = !on; }); if (focus) t.focus(); };
