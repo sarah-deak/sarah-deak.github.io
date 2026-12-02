@@ -795,3 +795,29 @@ a:focus-visible, button:focus-visible { outline-color: var(--ember); }
 @media (max-width: 420px) { .shelf { grid-template-columns: repeat(3, 1fr); } }
 .khit { fill: transparent; cursor: grab; }
 .knot { touch-action: none; }
+
+/* v22: scannable case studies: text and pictures side by side, pictures as thumbnails that open larger */
+.case-body > section { padding: 2.25rem 0; }
+.case-body .text.split { max-width: none; display: grid; grid-template-columns: minmax(0, 34em) minmax(240px, 1fr); gap: 2.5rem; align-items: start; }
+.split .prose > :last-child { margin-bottom: 0; }
+.shots { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.shots.one { grid-template-columns: 1fr; }
+.text .shots .full { margin: 0; }
+.shots .thumb-btn { display: block; position: relative; cursor: zoom-in; }
+.shots img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: top left; background: #fff; }
+.shots.one img { aspect-ratio: 16 / 10; }
+.shots .thumb-btn::after { content: "+"; position: absolute; right: .5rem; bottom: .5rem; width: 1.7rem; height: 1.7rem; border-radius: 50%; background: var(--wine); color: #fff; display: grid; place-items: center; font-weight: 700; opacity: .85; }
+.shots .thumb-btn:hover img, .shots .thumb-btn:focus-visible img { border-color: var(--ember); }
+.shots figcaption { font-size: .88rem; margin-top: .4rem; line-height: 1.35; }
+.case-body .wide-row figure.full { max-width: 860px; }
+.case-body .wide-row .thumb-btn { cursor: zoom-in; display: block; }
+@media (max-width: 1100px) {
+  .case-body .text.split { grid-template-columns: 1fr; gap: 1.5rem; }
+  .shots { grid-template-columns: repeat(3, 1fr); }
+  .shots.one { grid-template-columns: minmax(0, 520px); }
+}
+@media (max-width: 700px) {
+  .shots, .shots.one { display: grid; grid-auto-flow: column; grid-template-columns: none; grid-auto-columns: 78%; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: .5rem; }
+  .shots.one { grid-auto-columns: 100%; }
+  .shots .full { scroll-snap-align: start; }
+}
