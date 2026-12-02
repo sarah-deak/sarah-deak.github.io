@@ -787,3 +787,9 @@ a:focus-visible, button:focus-visible { outline-color: var(--ember); }
 .equip.g { width: 20%; right: 5%; bottom: 42%; }
 .equip.m { width: 17%; left: 7%; top: 7%; }
 .rot.l { left: auto; right: 3.4rem; } .rot.r { right: .6rem; } .rot { z-index: 3; }
+@media (max-width: 860px) {
+  .art-row { grid-template-columns: 1fr; }
+  .art .film { max-width: none; }
+  .shelf { grid-template-columns: repeat(4, 1fr); gap: .6rem; }
+}
+@media (max-width: 420px) { .shelf { grid-template-columns: repeat(3, 1fr); } }
