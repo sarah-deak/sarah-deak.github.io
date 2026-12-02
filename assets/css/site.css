@@ -556,3 +556,24 @@ a.talk:hover span { text-decoration: underline; }
 @media (max-width: 760px) { .tiles, .tiles.three, .row2 { grid-template-columns: 1fr; } .creator .slots { grid-template-columns: repeat(4, 1fr); } }
 .row2 > div:first-child .slots { grid-template-columns: repeat(4, 1fr); }
 .row2 > div:last-child .slots { grid-template-columns: repeat(3, 1fr); }
+
+/* v13: inspectable items */
+.cc-opts { gap: 1.1rem; }
+.cc-opts .cls { padding: .8rem 1rem; }
+.items { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
+.it { font: inherit; font-size: .95rem; cursor: pointer; background: #45142f; color: var(--blush); border: 2px solid #6b2448; border-radius: 6px; padding: .45rem .85rem; display: flex; align-items: center; gap: .45rem; }
+.it svg { width: 20px; height: 20px; color: #ffd39c; }
+.it:hover { border-color: #ffd39c; color: var(--white); }
+.it[aria-pressed="true"] { background: #ffd39c; color: #2a1020; border-color: #2a1020; box-shadow: 0 0 0 2px #ffd39c; }
+.it[aria-pressed="true"] svg { color: #2a1020; }
+.it:focus-visible { outline: 3px solid var(--white); outline-offset: 2px; }
+.row2 { grid-template-columns: auto auto; justify-content: start; gap: 2rem; }
+.cc-info { max-width: none; min-height: 0; margin: .2rem 0 0; display: flex; gap: .7rem; align-items: baseline; }
+.cc-info .hint { flex: none; background: var(--wine); color: var(--white); font-size: .8rem; padding: .05rem .5rem; border-radius: 3px; }
+.equip { position: absolute; right: 18%; bottom: 14%; width: 3rem; height: 3rem; border-radius: 50%; background: #fff7ef; border: 2px solid #2a1020; display: grid; place-items: center; opacity: 0; scale: .5; transition: opacity .2s, scale .2s; z-index: 1; }
+.equip svg { width: 60%; height: 60%; color: var(--wine); }
+.equip.on { opacity: 1; scale: 1; }
+.equip.on.pop { animation: pop .35s ease; }
+@keyframes pop { 40% { scale: 1.25; } }
+@media (max-width: 760px) { .row2 { grid-template-columns: 1fr; gap: 1.1rem; } }
+@media (prefers-reduced-motion: reduce) { .equip.on.pop { animation: none; } }
