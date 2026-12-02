@@ -442,3 +442,39 @@ a.talk:hover span { text-decoration: underline; }
 .how.perks li { margin: 0; border: 2px solid var(--blush); border-radius: 0; padding: 1.1rem 1.2rem; }
 #how .how.perks { gap: 1rem; }
 .save-dlg .links { margin: 0; } .save-dlg { padding-bottom: 1.6rem; }
+
+/* v9: expanded character sheet */
+.sheet2 { display: grid; grid-template-columns: minmax(220px, 300px) 1fr 1fr; grid-template-areas: "pic intro intro" "pic story story" "traits traits gear"; gap: clamp(1rem, 2vw, 1.5rem); margin-top: 2rem; }
+.sheet2 .portrait { grid-area: pic; align-self: start; }
+.sheet2 .intro { grid-area: intro; } .sheet2 .story { grid-area: story; } .sheet2 .traits { grid-area: traits; } .sheet2 .gear { grid-area: gear; }
+.box { border: 3px solid #2a1020; box-shadow: 4px 4px 0 #2a1020; background: var(--white); padding: clamp(1.1rem, 2.4vw, 1.8rem); }
+.box .lbl { display: inline-block; background: var(--wine); color: var(--white); font-size: .9rem; padding: .1rem .55rem; margin: 0 0 .9rem; border-radius: 3px; }
+.intro h3 { font-size: clamp(1.7rem, 3vw, 2.4rem); margin-bottom: .8rem; }
+.intro p:not(.lbl) { margin: 0 0 .8rem; max-width: 38em; }
+.path { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); position: relative; }
+.path::before { content: ""; position: absolute; left: 9px; right: 9px; top: 8px; border-top: 3px dashed #c9a6b5; }
+.path li { position: relative; padding: 1.8rem .8rem 0 0; font-size: .98rem; line-height: 1.4; }
+.path li::before { content: ""; position: absolute; left: 0; top: 0; width: 13px; height: 13px; border: 3px solid #2a1020; background: var(--blush); border-radius: 50%; }
+.path li.now::before { background: #f0a24a; box-shadow: 0 0 0 5px rgba(240,162,74,.3); }
+.path b { display: block; color: var(--wine); }
+.path span { color: var(--grey); }
+.traits ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 1.4rem; }
+.traits li { border-left: 4px solid var(--wine); padding-left: .8rem; }
+.traits b { display: block; } .traits span { color: var(--grey); font-size: 1rem; line-height: 1.45; display: block; }
+.slots { list-style: none; margin: 0 0 1.2rem; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; }
+.slots li { border: 2px solid #2a1020; background: #fff7ef; display: grid; justify-items: center; gap: .3rem; padding: .7rem .3rem .55rem; text-align: center; font-size: .85rem; line-height: 1.2; }
+.slots svg { width: 30px; height: 30px; color: var(--wine); }
+.slots li:hover { background: var(--blush); }
+.gear .note { margin: 0; color: var(--grey); font-size: 1rem; }
+@media (max-width: 1000px) { .sheet2 { grid-template-columns: 1fr 1fr; grid-template-areas: "pic intro" "story story" "traits traits" "gear gear"; } }
+@media (max-width: 680px) {
+  .sheet2 { grid-template-columns: 1fr; grid-template-areas: "pic" "intro" "story" "traits" "gear"; }
+  .sheet2 .portrait { max-width: 300px; }
+  .path { grid-template-columns: 1fr; } .path::before { top: 9px; bottom: 9px; left: 6px; right: auto; border-top: 0; border-left: 3px dashed #c9a6b5; }
+  .path li { padding: 0 0 1.1rem 2rem; } .traits ul { grid-template-columns: 1fr; }
+}
+.sheet2 .traits { display: flex; flex-direction: column; }
+.traits ul { flex: 1; grid-auto-rows: 1fr; }
+.traits li { border: 2px solid #2a1020; border-left-width: 6px; border-left-color: var(--wine); background: #fff7ef; padding: 1rem 1.1rem; display: flex; flex-direction: column; justify-content: center; }
+.traits b { font-size: 1.15rem; margin-bottom: .25rem; }
+.sheet2 .traits .lbl { align-self: flex-start; }
