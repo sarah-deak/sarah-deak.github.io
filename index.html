@@ -1,435 +1,278 @@
-<!DOCTYPE HTML>
-<html>
-	<head>
-		<title>s.deak - Home</title>
-		<link rel="icon" href="images/sdlogo.png">
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-	</head>
-	<body class="is-preload">
-		<!-- Header -->
-			<header id="header">
-				<nav class="inner">
-					<ul>
-						<li><a href="index.html#about" class="button tiny primary">about</a></li>
-						<li><a href="index.html#uxwork" class="button tiny primary">ux projects</a></li>
-						<li><a href="index.html#coding" class="button tiny primary">coding projects</a></li>
-						<li><a href="index.html#other" class="button tiny primary">graphics</a></li>
-						<li><a href="images/UX Resume- Sarah Deak FINAL.pdf" target="_blank" class="button tiny primary">resume</a></li>
-				</nav>
-				<div class="inner">
-					<p class="image avatar"><img src="images/profile-pic.jpg" alt="" /></p>
-					<h1 class="white">Hi there, I'm s.deak. <br> Whatever it is I do, I just like <br>to make people happy.</br></h1>				</div>
-				</div>
-			</header>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sarah Deak, Product Designer</title>
+  <meta name="description" content="Sarah Deak is a product designer who designs the tools people use to get their jobs done.">
+  <link rel="icon" type="image/svg+xml" href="assets/logo-wine.svg">
+  <link rel="alternate icon" type="image/png" href="assets/favicon.png">
+  <link rel="preload" href="assets/fonts/hanken-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar"><a class="name" href="./"><img src="assets/logo-white.svg" alt="" width="30" height="30">Sarah Deak</a><nav aria-label="Main"><ul><li><a href="#work">Work</a></li><li><a href="#about">About</a></li><li><a href="#art">Art</a></li><li><a href="#contact">Contact</a></li></ul></nav></header>
 
-		<!-- Main -->
-			<div id="main">
+  <main id="main">
+    <div class="world" id="world">
+      <a class="skip-intro" href="#work">Skip the intro</a>
+      <div class="moon" aria-hidden="true"></div>
+      <div class="flies" id="flies" aria-hidden="true"></div>
+      <svg class="land" viewBox="0 0 1440 560" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 260 C 160 200, 300 240, 420 210 C 560 176, 700 230, 860 200 C 1020 170, 1180 220, 1440 190 L 1440 560 L 0 560 Z" fill="#5a1a3a" opacity=".7"/>
+        <g fill="#3a0f28"><path d="M90 300 L 130 150 L 170 300 Z"/><path d="M150 300 L 200 110 L 250 300 Z"/><path d="M1180 280 L 1220 140 L 1260 280 Z"/><path d="M1240 290 L 1300 100 L 1360 290 Z"/><path d="M1340 290 L 1380 170 L 1420 290 Z"/></g>
+        <path d="M0 360 C 200 320, 380 370, 560 340 C 760 306, 920 360, 1120 330 C 1260 310, 1360 330, 1440 320 L 1440 560 L 0 560 Z" fill="#2c0d22"/>
+        <g fill="#1c0716"><path d="M30 420 L 80 230 L 130 420 Z"/><path d="M100 430 L 160 200 L 220 430 Z"/><path d="M1300 420 L 1350 220 L 1400 420 Z"/></g>
+        <path d="M0 470 C 300 430, 600 480, 900 450 C 1140 428, 1300 456, 1440 450 L 1440 560 L 0 560 Z" fill="#1c0716"/>
+      </svg>
+      <div class="knotwrap" id="knotwrap" hidden>
+        <svg class="knot" id="knot" viewBox="-20 30 760 160" aria-hidden="true"><path class="kbase" id="kpath"/><circle class="kend" id="kend" r="11"/></svg>
+        <label class="sr" for="kslide">Untangle the knot</label>
+        <input id="kslide" class="sr" type="range" min="0" max="100" value="0">
+      </div>
+      <button class="fox" id="fox" type="button" aria-label="Wake up the fox"><img id="foxImg" src="assets/fox-sleep.png" alt=""></button>
+      <span class="zzz px" aria-hidden="true">z</span>
+      <div class="dlg" aria-live="polite">
+        <div class="who" id="who"><img src="assets/fox-sleep.png" alt=""></div>
+        <div>
+          <span class="speaker px" id="speaker">Fox</span>
+          <p class="line" id="line"></p>
+          <div class="choices" id="choices"></div>
+        </div>
+      </div>
+    </div>
 
-				<!-- About Me -->
-					<section id="one">
-						<header id="about" class="major">
-							<h2><img src="images/sdlogo.png" alt="" display="inline-block" width="25" height="25"/>  about s.deak</h2>
-						</header>
-						<blockquote>“All we wanna know is where the stars came from, but do we ever stop to watch them shine?”– Jon Bellion</blockquote>
-						<p><span class="image left"><img src="images/ux.JPG" alt="" /></span> Hi there. I’m Sarah 👋 I guess this is where I’m supposed to talk about who I am, what I can do, and where I’m going. The thing is, I’m a little bit of everything, and I don’t know exactly where I’m going. </p>
-							<p>
-							I’m a <strong>researcher</strong>, interested in truly understanding why people make the choices and decisions that they do. I’m a<strong> developer</strong> (as much as it may sometimes frustrate me), creating seamlessly integrated interfaces. And I’m a <strong>designer</strong>, taking the things I’ve learned and applying them to create valuable, satisfying experiences.
-							</p>
-							<p>
-							Beyond that, I’m also a reader of psychological thrillers📚, a volunteer for the local dog shelters 🐶, and an avid explorer of new places 🚀. Ask me about my cat, or my plants! </p>
-							<p>
-							I’m looking for an opportunity to use my passion for indulging in people’s happiness at a company that values that way of thinking. If you think I might be a fit for your company, please reach out to me at sarahedeak@gmail.com or by using the email icon on the left side of my portfolio. 
-						</p>
-						<hr>
-						<ul class="actions fit">
-							<li><a href= "index.html#uxwork" class="button flex">See my UX work</a></li>
-							<li><a href="index.html#coding" class="button flex">See my code projects</a></li>
-							<li><a href="index.html#other" class="button flex">See my artwork</a></li>
-							<li><a href="images/Sarah Deak-- UX Resume.pdf" target="_blank" class="button flex">Resume</a></li>
-						</ul>
-					</section>
+    <section id="work" class="work pad" aria-labelledby="work-title">
+      <div class="work-head">
+        <h2 id="work-title" class="section-title">Quest log <span class="aka">(selected work)</span></h2>
+        <div class="chips" role="group" aria-label="Filter projects"><button type="button" class="chip" data-f="all" aria-pressed="true">All</button><button type="button" class="chip" data-f="product" aria-pressed="false">Product</button><button type="button" class="chip" data-f="research" aria-pressed="false">Research</button><button type="button" class="chip" data-f="strategy" aria-pressed="false">Strategy</button><button type="button" class="chip" data-f="systems" aria-pressed="false">Systems</button></div>
+      </div>
+      <ul class="cards"><li class="card" data-tags="product research"><a href="work/boilertrack.html"><div class="thumb"><img src="images/work/boilertrack/create-event.png" alt="" loading="lazy"></div><div class="qb"><p class="qs px"><span>Main quest</span><span class="st done">Complete</span></p><h3>BoilerTrack</h3><p class="hi"><b>Reward:</b> 24,200+ check-ins, $120K saved</p></div></a></li><li class="card" data-tags="product"><a href="work/scribely.html"><div class="thumb"><img src="images/work/scribely/transcript.png" alt="" loading="lazy"></div><div class="qb"><p class="qs px"><span>Main quest</span><span class="st">In progress</span></p><h3>Scribely</h3><p class="hi"><b>Reward:</b> Secure AI transcription for researchers</p></div></a></li><li class="card" data-tags="product"><a href="work/vet-med.html"><div class="thumb"><img src="images/work/vetmed/template-modal.png" alt="" loading="lazy"></div><div class="qb"><p class="qs px"><span>Main quest</span><span class="st done">Complete</span></p><h3>Vet Med visit summaries</h3><p class="hi"><b>Reward:</b> From 65 entry types to one suggested template</p></div></a></li><li class="card" data-tags="product research"><a href="work/video-express.html"><div class="thumb"><img src="images/work/../ve.png" alt="" loading="lazy"></div><div class="qb"><p class="qs px"><span>Main quest</span><span class="st done">Complete</span></p><h3>Video Express</h3><p class="hi"><b>Reward:</b> 45% more tasks completed</p></div></a></li><li class="card" data-tags="product"><a href="work/rsec.html"><div class="thumb"><img src="images/work/rsec/overview.png" alt="" loading="lazy"></div><div class="qb"><p class="qs px"><span>Main quest</span><span class="st">In progress</span></p><h3>Research Security and Export Control</h3><p class="hi"><b>Reward:</b> Compliance, organized around status</p></div></a></li><li class="card" data-tags="strategy"><a href="work/ux-practice.html"><div class="thumb"><img src="images/work/uxpa/slide-05.jpg" alt="" loading="lazy"></div><div class="qb"><p class="qs px"><span>Side quest</span><span class="st">Ongoing</span></p><h3>Building a UX practice</h3><p class="hi"><b>Reward:</b> From zero UX roles to a roadmap</p></div></a></li><li class="card" data-tags="systems"><a href="work/origin.html"><div class="thumb"><img src="images/work/hhs/buttons.png" alt="" loading="lazy"></div><div class="qb"><p class="qs px"><span>Side quest</span><span class="st">Ongoing</span></p><h3>Design systems</h3><p class="hi"><b>Reward:</b> Two systems, 35+ components</p></div></a></li><li class="card" data-tags="product research"><a href="work/directory.html"><div class="thumb"><img src="images/work/directory/results.png" alt="" loading="lazy"></div><div class="qb"><p class="qs px"><span>Side quest</span><span class="st done">Complete</span></p><h3>Purdue Directory</h3><p class="hi"><b>Reward:</b> Search-first people finder</p></div></a></li></ul>
+    </section>
 
-				<!-- UX Work -->
-					<div class="empty" id="uxwork"></div>
-					<h2>ux projects</h2>
-					
-					<div class="row">
-						<article class="col-6 col-12-xsmall work-item">
-							<a href="capstone.html" class="image fit thumb"><img src="images/Group 29.png" alt="" /></a>
-							<h3>Contextual Learning</h3>
-							<p>Uncover opportunities in existing research to leverage technology for on-the-go learning and designed a digital tool that fosters a connection between people and places. </p>
-						</article>
-						<!-- <article class="col-6 col-12-xsmall work-item">
-							<a href="cerner.html" class="image fit thumb"><img src="images/cernerframes.png" alt="" /></a>
-							<h3>Sponsored by Cerner</h3>
-							<p>As a project lead of a team of 7, define the MVP of a patient portal and locate opportunities for improving the experience of Cerner's portal.</p>
-						</article> -->
-						<article class="col-6 col-12-xsmall work-item">
-							<a href="figma.html" class="image fit thumb"><img src="images/originlogin.png" alt="" /></a>
-							<h3>Working with Design Systems</h3>
-							<p>Creating, maintaining, and coding a design system (in bootstrap.js) including minor assets as well as login and error pages</p>
-						</article>
-						<article class="col-6 col-12-xsmall work-item">
-							<a href="videoexpress.html" class="image fit thumb"><img src="images/ve.png" alt="" /></a>
-							<h3>Video Express Tablet - Redesign Case Study</h3>
-							<p>Redesign of the Video Express software, a service used by Krannert at Purdue University that allows professors & students to record high-quality, professional videos in the green-screen studios on campus.</p>
-						</article>
-						<article class="col-6 col-12-xsmall work-item">
-							<a href="veweb.html" class="image fit thumb"><img src="images/veweb.png" alt="" /></a>
-							<h3>Video Express Website - Redesign Case Study</h3>
-							<p>Redesign of the Video Express website through user interviews and UX best practices.</p>
-						</article>
-						
-						<!-- <article class="col-6 col-12-xsmall work-item">
-							<a href="cerner.html" class="image fit thumb"><img src="images/cerner.png" alt="" /></a>
-							<h3>Cerner *in progress*</h3>
-							<p>Design our own version of a client-side patient portal for 2-way communication with their healthcare providers, addressing pain points and opportunities uncovered through primary research.</p>
-						</article> -->
-						<!-- <article class="col-6 col-12-xsmall work-item">
-							<a href="pitch.html" class="image fit thumb"><img src="images/pitch1.png" alt="" /></a>
-							<h3>Pitch - Redesign Case Study *in progress*</h3>
-							<p>Redesign of the Pitch website, a service used by Krannert at Purdue University that enables students to participate in business competitions, which are usually company sponsored projects.</p>
-						</article> -->
-						<!-- <article class="col-6 col-12-xsmall work-item">
-							<a href="KLF.html" class="image fit thumb"><img src="images/projects/kidslovefun.png" alt="" /></a>
-							<h3>KidsLoveFun</h3>
-							<p>Design an application that pairs with a toothbrushing robot, while taking into heavy consideration the needs of parents using the app. For me, a heavy focus on <strong>UX storytelling.</strong></p>
-						</article> 
-<<<<<<< HEAD
-=======-->
-						
-						<article class="col-6 col-12-xsmall work-item">
-							<a href="critdesign.html" class="image fit thumb"><img src="images/projects/gunball.png" alt="" /></a>
-							<h3>Critical Design</h3>
-							<p>Explore a social issue by using <strong>critical designs</strong> and design fictions.</p>
-						</article><!--
->>>>>>> 19128d4f4f8fc55ae461f8b4e98bd52516e1b064-->
-						<!-- <article class="col-6 col-12-xsmall work-item">
-							<a href="fountain.html" class="image fit thumb"><img src="images/projects/fountain-cover-cropped.jpg" alt="" /></a>
-							<h3>Fountain</h3>
-							<p>Create a delivery website template emphasizing a restaurant’s individual brand and personality through product and delivery services.</p>
-						</article> -->
-						<article class="col-6 col-12-xsmall work-item">
-							<a href="fakeout.html" class="image fit thumb"><img src="images/projects/fitbit.jpeg" alt="" /></a>
-							<h3>A Reflection On Growth</h3>
-							<p><strong>Modify the mental model</strong> of the workforce about what activities are beneficial, rewarding these behaviors over the behavior of cheating pedometer steps.</p>
-						</article>
-					</div>
-					<div class="empty" id="coding"></div>
-					<h2>coding projects</h2>
-					<div class="row">
-						<article class="col-6 col-12-xsmall work-item">
-							<a href="apiwebsite.html" class="image fit thumb"><img src="images/projects/wordcloud.png" alt="" /></a>
-							<h3>Word-Cloud Generator</h3>
-							<p>My second coding project, I used <strong>javascript and two APIs</strong> to create a <strong>responsive website</strong> that generates a word-cloud from a song title input.</p>
-						</article>
-						<article class="col-6 col-12-xsmall work-item">
-							<a href="fablepets.html" class="image fit thumb"><img src="images/projects/fablepets2.png" alt="" /></a>
-							<h3>Website Recreation</h3>
-							<p>A recreation of the home page of a website written in raw <strong>HTML and CSS</strong> using <strong>responsive design</strong>. My first coding project.</p>
-						</article>
-						<article class="col-6 col-12-xsmall work-item">
-							<a href="iot.html" class="image fit thumb"><img src="images/projects/iotdevice.png" alt="" /></a>
-							<h3>IOT</h3>
-							<p>Create an Internet of Things device using <strong>Arduino</strong> that allows for a more <strong>embodied experience</strong> as a driver.</p>
-						</article>
-						
-						<!-- <article class="col-6 col-12-xsmall work-item">
-							<a href="embodiment.html" class="image fit thumb"><img src="images/projects/shopping.jpg" alt="" /></a>
-							<h3>Embodied Shopping</h3>
-							<p>Make the in-store shopping experience more <strong>embodied</strong> for children aged 7-8.</p>
-						</article> -->
-					</div>
-                <!-- Other projects -->
-					<section id="two">
-						<section id="other">
-						 <div class="empty"></div>
-					 </section>
-						<h2>other projects</h2>
-						<div class="row">
-							<article class="col-8 col-12-xsmall work-item">
-								<h3>animation</h3>
-								<p>I created a short animation using Adobe Illustrator and After Effects.</p>
-							</article>
-							<article class="col-4 col-12-xsmall work-item">
-							</article>
-							<video class="col-12 col-12-xsmall work-item" controls>
-									<source src="images/finalproject.mp4" type="video/mp4">
-									<source src="images/finalproject.ogg" type="video/ogg">
-									Your browser does not support HTML video.
-							</video>
-							<hr class="col-12 col-12-xsmall work-item">
-							<article class="col-10 col-12-xsmall work-item">
-								<h3>computer graphics & digital art</h3>
-								<p>Made using various programs including Procreate, Processing, Illustrator, and Photoshop.</p>
-							</article>
-							<article class="col-2 col-12-xsmall work-item">
-							</article>
+    <section class="school pad" aria-labelledby="school-title">
+      <h2 id="school-title">The tutorial levels</h2>
+      <p>Two projects from my UX degree that still say a lot about how I work.</p>
+      <ul><li><a href="work/contextual-learning.html"><div class="thumb"><img src="images/work/college/contextual-phones.png" alt="" loading="lazy"></div><div><h3>Contextual Learning</h3><p>Independent project, 2022</p></div></a></li><li><a href="work/kidslovefun.html"><div class="thumb"><img src="images/work/college/storyboard-1.jpg" alt="" loading="lazy"></div><div><h3>KidsLoveFun</h3><p>Storyboards for a team of 7, 2021</p></div></a></li></ul>
+    </section>
 
-							<article class="col-4 col-12-xsmall work-item left-scrunchy">
-								<a href="graphics/building.png" class="image fit thumb"><img src="graphics/building.png" alt="" /></a>
-								<h3 class="hidden">Photo Recreation using Adobe Illustrator & Photoshop</h3>
-							</article>
-							<article class="col-4 col-12-xsmall work-item scrunchy">
-								<a href="graphics/forest.PNG" class="image fit thumb"><img src="graphics/forest.PNG" alt="" /></a>
-								<h3 class="hidden"> Digital drawing created using Apple IPad & Procreate</h3>
-							</article>
-							<article class="col-4 col-12-xsmall work-item scrunchy">
-								<a href="graphics/background.png" class="image fit thumb"><img src="graphics/background.png" alt="" /></a>
-								<h3 class="hidden">Animation Background made with Adobe Illustrator</h3>
-							</article>
+    <section id="about" class="cs pad" aria-labelledby="about-title">
+      <h2 id="about-title" class="section-title">Character <span class="aka">(about me)</span></h2>
+      <div class="creator">
+        <div class="cc-bar"><p class="p1"><span class="px">Player 1</span><span class="namefield px" aria-label="Name: Sarah">SARAH<i aria-hidden="true"></i></span></p><button type="button" class="readtog" id="readTog" aria-pressed="false">View as text</button></div>
+        <div class="cc-opts" id="ccPlay">
+          <div class="opt" data-opt="class"><p class="ol px" id="ol-class">Class</p><div class="oc"><button type="button" class="arw prev" aria-label="Previous class">&#9664;</button><output class="val" aria-labelledby="ol-class"></output><button type="button" class="arw next" aria-label="Next class">&#9654;</button></div><p class="od" aria-live="polite"></p></div>
+          <div class="opt" data-opt="gear"><p class="ol px" id="ol-gear">Gear</p><div class="oc"><button type="button" class="arw prev" aria-label="Previous gear">&#9664;</button><output class="val" aria-labelledby="ol-gear"></output><button type="button" class="arw next" aria-label="Next gear">&#9654;</button></div><p class="od" aria-live="polite"></p></div>
+          <div class="opt" data-opt="game"><p class="ol px" id="ol-game">Favorite game</p><div class="oc"><button type="button" class="arw prev" aria-label="Previous favorite game">&#9664;</button><output class="val" aria-labelledby="ol-game"></output><button type="button" class="arw next" aria-label="Next favorite game">&#9654;</button></div><p class="od" aria-live="polite"></p></div>
+          <div class="opt" data-opt="pet"><p class="ol px" id="ol-pet">Companion</p><div class="oc"><button type="button" class="arw prev" aria-label="Previous companion">&#9664;</button><output class="val" aria-labelledby="ol-pet"></output><button type="button" class="arw next" aria-label="Next companion">&#9654;</button></div><p class="od" aria-live="polite"></p></div>
+        </div>
+        <div class="cc-read" id="ccRead" hidden>
+          <p>I'm a product designer. I make complicated tools simple, so the people using them spend less time fighting the system. I like the messy parts: permissions, approval states, and the edge case nobody mentions until launch week.</p>
+          <dl>
+            <div><dt>How I work</dt><dd>I own it end to end, from the first interview to launch, and bring product owners, developers, and leadership along the whole way</dd></div>
+            <div><dt>Background</dt><dd>MBA in Project Management, 2026. BS in UX Design, 2022. 4+ years designing enterprise tools at Purdue IT</dd></div>
+            <div><dt>Tools</dt><dd>Figma, Figma Make, a sketchbook, and a lot of coffee</dd></div>
+            <div><dt>Off duty</dt><dd>Zelda, Hollow Knight, Stardew Valley, and hanging out with Pepperoni, Rayla, and Mipha</dd></div>
+          </dl>
+        </div>
+        <div class="cc-side">
+          <div class="stage">
+            <button type="button" class="rot l" id="rotL" aria-label="Turn character left">&#8634;</button>
+            <div class="model" id="model">
+              <img id="modelImg" src="assets/chibi/yarn-front.png" alt="Sarah as a little game character, holding a tangled ball of yarn" width="420" height="620">
+            </div>
+            <button type="button" class="rot r" id="rotR" aria-label="Turn character right">&#8635;</button>
+            <span class="shadow" aria-hidden="true"></span>
+            <span class="equip g" id="eqGear" aria-hidden="true"></span>
+            <span class="equip p" id="eqPet" aria-hidden="true"></span>
+            <span class="equip m" id="eqGame" aria-hidden="true"></span>
+          </div>
+          <p class="nm"><b>Sarah Deak</b>Product designer</p>
+          <a class="play px" href="#contact">Recruit Sarah</a>
+        </div>
+      </div>
+    </section>
 
-							<article class="col-3 col-12-xsmall work-item left-scrunchy">
-								<a href="graphics/sword.PNG" class="image fit thumb"><img src="graphics/sword.PNG" alt="" /></a>
-								<h3 class="hidden">digital drawing created using Apple IPad & Procreate</h3>
-							</article>
-							<article class="col-3 col-12-xsmall work-item scrunchy">
-								<a href="graphics/infographic.png" class="image fit thumb"><img src="graphics/infographic.png" alt="" /></a>
-								<h3 class="hidden">Infographic created using Adobe Illustrator</h3>
-							</article>
-						
+    <section id="art" class="art" aria-labelledby="art-title">
+      <div class="pad">
+        <div class="head"><h2 id="art-title" class="section-title">Cutscenes <span class="aka">(art)</span></h2><p>Things I make outside of work.</p></div>
+        <div class="art-row">
+        <figure class="film">
+          <video controls preload="none" poster="images/work/art/fox-poster.jpg">
+            <source src="images/work/art/fox-and-hedgehog.mp4" type="video/mp4">
+          </video>
+          <figcaption><b>Up to Snow Good.</b> A short animation I made start to finish: characters, backgrounds, and motion. Featuring a familiar fox.</figcaption>
+        </figure>
+        <ul class="shelf" aria-label="Art, select to view larger"><li><a class="thumb-btn" href="graphics/large/building.jpg" data-alt="3D render of an ornate stone building with a clock tower"><img src="graphics/thumbs/building.jpg" alt="3D render of an ornate stone building with a clock tower" loading="lazy"></a></li><li><a class="thumb-btn" href="graphics/large/link.jpg" data-alt="Vector illustration of Link as a blocky, Android-style figure with a sword and shield"><img src="graphics/thumbs/link.jpg" alt="Vector illustration of Link as a blocky, Android-style figure with a sword and shield" loading="lazy"></a></li><li><a class="thumb-btn" href="graphics/large/forest.jpg" data-alt="Digital painting of a moonlit forest and lake"><img src="graphics/thumbs/forest.jpg" alt="Digital painting of a moonlit forest and lake" loading="lazy"></a></li><li><a class="thumb-btn" href="graphics/large/sword.jpg" data-alt="Ink drawing of an ornate sword"><img src="graphics/thumbs/sword.jpg" alt="Ink drawing of an ornate sword" loading="lazy"></a></li><li><a class="thumb-btn" href="graphics/large/characters.jpg" data-alt="Line drawings of a knight, a mounted knight, an archer, and a castle"><img src="graphics/thumbs/characters.jpg" alt="Line drawings of a knight, a mounted knight, an archer, and a castle" loading="lazy"></a></li><li><a class="thumb-btn" href="graphics/large/blue.jpg" data-alt="Geometric pinwheel pattern in blues"><img src="graphics/thumbs/blue.jpg" alt="Geometric pinwheel pattern in blues" loading="lazy"></a></li><li><a class="thumb-btn" href="graphics/large/infographic.jpg" data-alt="Illustrated infographic about belief in the paranormal"><img src="graphics/thumbs/infographic.jpg" alt="Illustrated infographic about belief in the paranormal" loading="lazy"></a></li></ul>
+        <dialog class="lightbox" id="lightbox"><img alt=""><button type="button" class="lb-close" aria-label="Close">&times;</button></dialog>
+        <script src="assets/lightbox.js" defer></script>
+        </div>
+      </div>
+    </section>
 
-							<article class="col-3 col-12-xsmall work-item scrunchy">
-								<a href="graphics/dragon.PNG" class="image fit thumb"><img src="graphics/dragon.PNG" alt="" /></a>
-								<h3 class="hidden">Digital drawing created using Apple IPad & Procreate</h3>
-							</article>
-							<article class="col-3 col-12-xsmall work-item scrunchy">
-								<a href="graphics/mask.PNG" class="image fit thumb"><img src="graphics/mask.PNG" alt="" /></a>
-								<h3 class="hidden">Digital drawing inspired by the Legend of Zelda series</h3>
-							</article>
-							<article class="col-3 col-12-xsmall work-item left-scrunchy">
-								<a href="graphics/link.png" class="image fit thumb"><img src="graphics/link.png" alt="" /></a>
-								<h3 class="hidden">Android Link Character created using Adobe Illustrator</h3>
-							</article>
-							<article class="col-3 col-12-xsmall work-item scrunchy">
-								<a href="graphics/characters.png" class="image fit thumb"><img src="graphics/characters.png" alt="" /></a>
-								<h3 class="hidden">Drawings done for a video game. Created using Procreate.</h3>
-							</article>
+    <section id="contact" class="contact save pad" aria-labelledby="contact-title">
+      <div class="camp" aria-hidden="true">
+        <img class="sleepfox" src="assets/fox-sleep.png" alt="">
+        <svg class="fire" viewBox="0 0 80 90"><path class="f1" d="M40 6 C 52 30, 70 40, 62 66 C 58 80, 22 80, 18 66 C 12 46, 30 40, 40 6 Z" fill="#f0a24a"/><path class="f2" d="M40 34 C 48 48, 54 56, 50 70 C 46 78, 34 78, 30 70 C 28 58, 36 52, 40 34 Z" fill="#ffe08a"/><path d="M8 82 L 72 74 M 10 74 L 70 84" stroke="#7a4a2a" stroke-width="7" stroke-linecap="round"/></svg>
+      </div>
+      <div class="dlg save-dlg">
+        <span class="speaker px">Save point</span>
+        <h2 id="contact-title">Want to team up?</h2>
+        <p>Hiring for a product design role, or want to talk shop? Email is best.</p>
+        <a class="email" href="mailto:sarahedeak@gmail.com">sarahedeak@gmail.com</a>
+        <ul class="links"><li><a href="https://www.linkedin.com/in/sarah-deak-31a407199/">LinkedIn</a></li><li><a href="https://github.com/sarah-deak">GitHub</a></li><li><a href="https://www.instagram.com/sarah.deak/">Instagram</a></li></ul>
+      </div>
+      <small>Sarah Deak</small>
+    </section>
+  </main>
+  <script>
+  {
+    const reduceCC = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const O = {
+      class: [["The untangler","I take complicated tools and make them simple, so people stop fighting the system.","yarn"],["The translator","I turn what users, developers, and leadership each need into one plan everyone agrees on.","headset"],["The builder","I build the systems, patterns, and practices that make good design repeatable.","hat"]],
+      gear: [["Figma","Where my work happens: wireframes to hi-fi.","figma"],["Figma Make","My quick prototypes, so teams react to something working.","figma-make"],["Sketchbook","My storyboards, doodles, and the occasional dragon.","sketchbook"],["Books","Fantasy and horror. I'm usually reading more than one.","books"],["Coffee","Espresso. Not optional for me.","coffee"]],
+      game: [["Zelda","My favorite, and the reason this site has a quest log.","sword"],["Hollow Knight","Beautiful, brutal, and I finished it anyway.","needle"],["Stardew Valley","My cozy game.","sprout"]],
+      pet: [["Pepperoni","My studious dog. Sits in on every design review.","pepperoni"],["Rayla","My playful dog. Thinks every meeting is playtime.","rayla"],["Mipha","My troublesome cat. Walks across my keyboard on purpose.","mipha"]]
+    };
+    Object.values(O).flat().forEach(it => { const im = new Image(); im.src = it[2] && O.class.some(c => c[2] === it[2]) ? `assets/chibi/${it[2]}-front.png` : `assets/items/${it[2]}.png`; });
+    ['yarn','headset','hat'].forEach(c => ['q','side','back'].forEach(v => { const im = new Image(); im.src = `assets/chibi/${c}-${v}.png`; }));
+    const eq = { gear: document.getElementById('eqGear'), pet: document.getElementById('eqPet'), game: document.getElementById('eqGame') };
+    let outfit = 'yarn';
+    const VIEWS = [['front',1],['q',1],['side',1],['back',1],['side',-1],['q',-1]];
+    let f = 0, spinT; const mImg = document.getElementById('modelImg');
+    const equip = (el, key, pop) => { el.innerHTML = `<img src="assets/items/${key}.png" alt="">`; if (pop) { el.classList.remove('pop'); void el.offsetWidth; el.classList.add('pop'); } };
+    document.querySelectorAll('.opt').forEach(row => {
+      const k = row.dataset.opt, list = O[k]; let i = 0; const out = row.querySelector('.val'), desc = row.querySelector('.od');
+      const set = (d, say) => { i = (i + d + list.length) % list.length; const it = list[i]; out.textContent = it[0]; desc.textContent = it[1]; if (k === 'class') { outfit = it[2]; draw(); } else equip(eq[k], it[2], say); };
+      row.querySelector('.prev').addEventListener('click', () => set(-1, true));
+      row.querySelector('.next').addEventListener('click', () => set(1, true));
+      set(0, false);
+    });
+    const tog = document.getElementById('readTog'), play = document.getElementById('ccPlay'), read = document.getElementById('ccRead'), cr = document.querySelector('.creator');
+    tog.addEventListener('click', () => { const on = tog.getAttribute('aria-pressed') !== 'true'; tog.setAttribute('aria-pressed', on); tog.textContent = on ? 'Back to the game' : 'View as text'; play.hidden = on; read.hidden = !on; cr.classList.toggle('reading', on); });
+    // Spin through the views; the mirrored ones finish the turn
+    function draw() { const [v, d] = VIEWS[f]; mImg.src = `assets/chibi/${outfit}-${v}.png`; mImg.style.transform = d < 0 ? 'scaleX(-1)' : ''; }
+    const turn = d => { f = (f + d + VIEWS.length) % VIEWS.length; draw(); };
+    document.getElementById('rotL').addEventListener('click', () => turn(-1));
+    document.getElementById('rotR').addEventListener('click', () => turn(1));
+    draw();
+  }
+  {
+    const tabs = [...document.querySelectorAll('[role=tab]')];
+    const pick = (t, focus) => { tabs.forEach(x => { const on = x === t; x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1; document.getElementById(x.getAttribute('aria-controls')).hidden = !on; }); if (focus) t.focus(); };
+    tabs.forEach((t, i) => { t.addEventListener('click', () => pick(t)); t.addEventListener('keydown', e => { const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (d) { e.preventDefault(); pick(tabs[(i + d + tabs.length) % tabs.length], true); } }); });
+  }
+  {
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const fl = document.getElementById('flies');
+    if (fl) fl.innerHTML = Array.from({length: 22}, () => `<i style="left:${(Math.random()*100).toFixed(1)}%;top:${(22+Math.random()*50).toFixed(1)}%;--dx:${(Math.random()*80-40).toFixed(0)}px;--dy:${(Math.random()*-60).toFixed(0)}px;animation-delay:${(-Math.random()*9).toFixed(1)}s;animation-duration:${(7+Math.random()*6).toFixed(1)}s"></i>`).join('');
 
-							<article class="col-4 col-12-xsmall work-item scrunchy">
-								<a href="graphics/blue.png" class="image fit thumb"><img src="graphics/blue.png" alt="" /></a>
-								<h3 class="hidden">Processing Abstract Design created using Processing</h3>
-							</article>
-							
-							<article class="col-4 col-12-xsmall work-item left-scrunchy">
-								<a href="graphics/house.PNG" class="image fit thumb"><img src="graphics/house.PNG" alt="" /></a>
-								<h3 class="hidden">A to-scale 2D digital recreation of a house. This was done for a short freelance job.</h3>
-							</article>
+    // knot puzzle
+    const K = [[0,150],[60,148],[110,120],[140,70],[185,60],[205,105],[170,150],[130,120],[170,80],[230,70],[260,115],[225,160],[190,130],[235,90],[300,85],[330,130],[300,165],[270,135],[320,100],[400,120],[470,150],[540,150]];
+    const S = K.map((p,i) => [i*720/(K.length-1), 150]);
+    const kp = document.getElementById('kpath'), ke = document.getElementById('kend'), ks = document.getElementById('kslide'), kw = document.getElementById('knotwrap'), ksvg = document.getElementById('knot');
+    let solved = false;
+    function curve(P) {
+      let d = `M${P[0][0]} ${P[0][1]}`;
+      for (let i = 0; i < P.length-1; i++) {
+        const p0 = P[i-1] || P[i], p1 = P[i], p2 = P[i+1], p3 = P[i+2] || p2;
+        const c1 = [p1[0]+(p2[0]-p0[0])/6, p1[1]+(p2[1]-p0[1])/6], c2 = [p2[0]-(p3[0]-p1[0])/6, p2[1]-(p3[1]-p1[1])/6];
+        d += ` C${c1[0].toFixed(1)} ${c1[1].toFixed(1)}, ${c2[0].toFixed(1)} ${c2[1].toFixed(1)}, ${p2[0].toFixed(1)} ${p2[1].toFixed(1)}`;
+      }
+      return d;
+    }
+    function setT(t) {
+      t = Math.max(0, Math.min(1, t));
+      const e = t < .5 ? 2*t*t : 1 - Math.pow(-2*t+2, 2)/2;
+      const P = K.map((p,i) => [p[0] + (S[i][0]-p[0])*e, p[1] + (S[i][1]-p[1])*e]);
+      kp.setAttribute('d', curve(P));
+      const last = P[P.length-1]; ke.setAttribute('cx', last[0] + 0); ke.setAttribute('cy', last[1]);
+      ks.value = Math.round(t*100);
+      if (t >= .98 && !solved) { solved = true; kw.classList.add('solved'); show('done'); }
+    }
+    if (kp) setT(0);
+    let drag = false, x0 = 0, t0 = 0;
+    ke && ke.addEventListener('pointerdown', e => { drag = true; x0 = e.clientX; t0 = ks.value/100; ke.setPointerCapture(e.pointerId); });
+    ke && ke.addEventListener('pointermove', e => { if (!drag) return; const w = ksvg.getBoundingClientRect().width; setT(t0 + (e.clientX - x0)/(w*.24)); });
+    ke && ke.addEventListener('pointerup', () => drag = false);
+    ks && ks.addEventListener('input', () => setT(ks.value/100));
 
-							<article class="col-12 col-12-xsmall work-item">
-								<a href="graphics/text.png" class="image fit thumb"><img src="graphics/text.png" alt="" /></a>
-								<h3 class="hidden">Custom title text drawn using procreate.</h3>
-							</article>
-						</div>
-					</section>
+    // fox states
+    const world = document.getElementById('world'), foxImg = document.getElementById('foxImg');
+    let awake = false;
+    function wake() {
+      if (awake) return; awake = true; world.classList.add('awake');
+      foxImg.src = 'assets/fox-wake.png'; setTimeout(() => { if (awake) foxImg.src = 'assets/fox-awake.png'; }, 160);
+    }
+    function sleep() {
+      if (!awake) return; awake = false;
+      world.classList.remove('standing');
+      foxImg.src = 'assets/fox-wake.png'; setTimeout(() => { if (!awake) { foxImg.src = 'assets/fox-sleep.png'; world.classList.remove('awake'); } }, 220);
+    }
 
-					<div>
-						<style>
-						* {box-sizing: border-box}
-						.mySlides {display: none}
-						img {vertical-align: middle;}
+    // dialogue: the fox does the talking
+    const script = {
+      asleep: { who: '', text: 'A fox is napping by the path. Maybe he knows something.', choices: [['Wake him up', 'wake'], ['Skip to the work', 'skip']] },
+      start: { who: 'Fox', text: 'Oh! A visitor. You’re here to see Sarah’s work, right?', choices: [['Who’s Sarah?', 'who'], ['Show me the work', 'quests']] },
+      who: { who: 'Fox', text: 'Sarah’s a product designer. She designs the tools people use to get their jobs done.', choices: [['What does that mean?', 'knot'], ['Show me the work', 'quests'], ['How do I reach her?', 'talk']] },
+      knot: { who: 'Fox', text: 'It means she untangles things. Here, you try: drag the glowing end of that knot.', choices: [['Skip it, show me the work', 'quests']] },
+      done: { who: 'Fox', text: 'Look at that, messy to simple. That’s basically her whole job.', choices: [['Show me the work', 'quests'], ['How do I reach her?', 'talk']] },
+      quests: { who: 'Fox', text: 'Her quest log is just down the path. Follow me!', choices: [], after: 'scroll', pose: 'stand' },
+      talk: { who: 'Fox', text: 'Her email is sarahedeak@gmail.com. She’d love to hear what you’re building.', choices: [['Send an email', 'mail'], ['Show me the work', 'quests']] }
+    };
+    const lineEl = document.getElementById('line'), chEl = document.getElementById('choices'), spk = document.getElementById('speaker'), whoEl = document.getElementById('who');
+    let timer, afterT, finish = null;
+    function show(key) {
+      const st = script[key]; if (!st || !lineEl) return;
+      clearInterval(timer); clearTimeout(afterT);
+      spk.textContent = st.who || ''; spk.classList.toggle('narr', !st.who); lineEl.closest('.dlg').classList.toggle('narrator', !st.who);
+      whoEl.innerHTML = `<img src="assets/${st.who ? 'fox-awake' : 'fox-sleep'}.png" alt="">`;
+      chEl.innerHTML = '';
+      if (st.pose === 'stand') { foxImg.src = 'assets/fox-stand.png'; world.classList.add('standing'); }
+      const done = () => {
+        lineEl.textContent = st.text;
+        if (st.choices.length) { const m = document.createElement('span'); m.className = 'more'; m.setAttribute('aria-hidden', 'true'); m.textContent = '▼'; lineEl.appendChild(m); }
+        shownAt = performance.now();
+        chEl.innerHTML = st.choices.map(([t,k]) => `<button type="button" data-k="${k}">${t}</button>`).join('');
+        if (st.after === 'scroll') afterT = setTimeout(() => {
+          document.getElementById('work').scrollIntoView({behavior: reduce ? 'auto' : 'smooth'});
+          setTimeout(() => { sleep(); reset(); }, 900);
+        }, 1300);
+      };
+      finish = () => { clearInterval(timer); finish = null; done(); };
+      if (reduce) return finish();
+      let i = 0; lineEl.textContent = '';
+      timer = setInterval(() => { lineEl.textContent = st.text.slice(0, ++i); if (i >= st.text.length) finish && finish(); }, 20);
+    }
+    function reset() { solved = false; kw.classList.remove('solved'); kw.hidden = true; setT(0); show('asleep'); }
+    chEl && chEl.addEventListener('click', e => {
+      const k = e.target.closest('button')?.dataset.k; if (!k) return;
+      if (performance.now() - shownAt < 450 && e.detail > 0) return; // ignore the follow-through of the click that revealed the choices
+      if (k === 'mail') { location.href = 'mailto:sarahedeak@gmail.com'; return; }
+      if (k === 'skip') { document.getElementById('work').scrollIntoView({behavior: reduce ? 'auto' : 'smooth'}); return; }
+      if (k === 'wake') { wake(); show('start'); return; }
+      if (k === 'knot') kw.hidden = false;
+      show(k);
+    });
+    let shownAt = 0;
+    lineEl && lineEl.closest('.dlg').addEventListener('click', e => { if (e.target.closest('#choices button')) return; if (finish) finish(); });
+    document.getElementById('fox').addEventListener('click', () => { if (!awake) { wake(); show('start'); } else if (finish) finish(); });
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver(es => es.forEach(en => { if (!en.isIntersecting && awake) { sleep(); reset(); } }), { threshold: 0.15 });
+      io.observe(world);
+    }
+    show('asleep');
 
-						/* Slideshow container */
-						.slideshow-container {
-						max-width: 1000px;
-						position: relative;
-						margin: auto;
-						}
-
-						/* Next & previous buttons */
-						.prev, .next {
-						cursor: pointer;
-						position: absolute;
-						top: 50%;
-						width: auto;
-						padding: 16px;
-						margin-top: -22px;
-						background-color: rgba(0,0,0,0.8);
-						color: plum;
-						font-weight: bold;
-						font-size: 18px;
-						transition: 0.6s ease;
-						border-radius: 0 3px 3px 0;
-						user-select: none;
-						}
-
-						/* Position the "next button" to the right */
-						.next {
-						right: 0;
-						border-radius: 3px 0 0 3px;
-						}
-
-						/* On hover, add a black background color with a little bit see-through */
-						.prev:hover, .next:hover {
-						background-color: whitesmoke;
-						}
-
-						/* Number text (1/3 etc) */
-						.numbertext {
-						color: black;
-						font-size: 12px;
-						padding: 8px 12px;
-						position: absolute;
-						top: 0;
-						}
-
-						/* The dots/bullets/indicators */
-						.dot {
-						cursor: pointer;
-						height: 15px;
-						width: 15px;
-						margin: 0 2px;
-						background-color: #bbb;
-						border-radius: 50%;
-						display: inline-block;
-						transition: background-color 0.6s ease;
-						}
-
-						.active, .dot:hover {
-						background-color: #717171;
-						}
-
-						/* Fading animation */
-						.fade {
-						-webkit-animation-name: fade;
-						-webkit-animation-duration: 1.5s;
-						animation-name: fade;
-						animation-duration: 1.5s;
-						}
-
-						@-webkit-keyframes fade {
-						from {opacity: .4} 
-						to {opacity: 1}
-						}
-
-						@keyframes fade {
-						from {opacity: .4} 
-						to {opacity: 1}
-						}
-
-						/* On smaller screens, decrease text size */
-						@media only screen and (max-width: 300px) {
-						.prev, .next,.text {font-size: 11px}
-						}
-						</style>
-						<div class="slideshow-container">
-
-						<div class="mySlides fade">
-						<div class="numbertext">1 / 8</div>
-						<img src="images/storyboard/Slide1.jpg" style="width:100%">
-						</div>
-
-						<div class="mySlides fade">
-						<div class="numbertext">2 / 8</div>
-						<img src="images/storyboard/Slide2.jpg" style="width:100%">
-						</div>
-
-						<div class="mySlides fade">
-						<div class="numbertext">3 / 8</div>
-						<img src="images/storyboard/Slide3.jpg" style="width:100%">
-						</div>
-
-						<div class="mySlides fade">
-						<div class="numbertext">4 / 8</div>
-						<img src="images/storyboard/Slide4.jpg" style="width:100%">
-						</div>
-
-						<div class="mySlides fade">
-						<div class="numbertext">5 / 8</div>
-						<img src="images/storyboard/Slide5.jpg" style="width:100%">
-						</div>
-
-						<div class="mySlides fade">
-						<div class="numbertext">6 / 8</div>
-						<img src="images/storyboard/Slide6.jpg" style="width:100%">
-						</div>
-
-						<div class="mySlides fade">
-						<div class="numbertext">7 / 8</div>
-						<img src="images/storyboard/Slide7.jpg" style="width:100%">
-						</div>
-
-						<div class="mySlides fade">
-						<div class="numbertext">8 / 8</div>
-						<img src="images/storyboard/Slide8.jpg" style="width:100%">
-						</div>
-
-
-
-						<a class="prev" onclick="plusSlides(-1)">&#10094;</a>
-						<a class="next" onclick="plusSlides(1)">&#10095;</a>
-
-						</div>
-						<br>
-
-						<div style="text-align:center">
-						<span class="dot" onclick="currentSlide(1)"></span> 
-						<span class="dot" onclick="currentSlide(2)"></span> 
-						<span class="dot" onclick="currentSlide(3)"></span> 
-						<span class="dot" onclick="currentSlide(4)"></span> 
-						<span class="dot" onclick="currentSlide(5)"></span> 
-						<span class="dot" onclick="currentSlide(6)"></span> 
-						<span class="dot" onclick="currentSlide(7)"></span> 
-						<span class="dot" onclick="currentSlide(8)"></span> 
-						</div>
-
-						<script>
-						var slideIndex = 1;
-						showSlides(slideIndex);
-
-						function plusSlides(n) {
-						showSlides(slideIndex += n);
-						}
-
-						function currentSlide(n) {
-						showSlides(slideIndex = n);
-						}
-
-						function showSlides(n) {
-						var i;
-						var slides = document.getElementsByClassName("mySlides");
-						var dots = document.getElementsByClassName("dot");
-						if (n > slides.length) {slideIndex = 1}    
-						if (n < 1) {slideIndex = slides.length}
-						for (i = 0; i < slides.length; i++) {
-							slides[i].style.display = "none";  
-						}
-						for (i = 0; i < dots.length; i++) {
-							dots[i].className = dots[i].className.replace(" active", "");
-						}
-						slides[slideIndex-1].style.display = "block";  
-						dots[slideIndex-1].className += " active";
-						}
-						</script>
-					</div>
-
-			</div>
-
-		<!-- Footer -->
-			<footer id="footer">
-				<div class="inner">
-					<ul class="icons">
-						<li><a href="https://www.instagram.com/sarah.deak/" target="_blank" class="icon brands fa-instagram white"><span class="label">Instagram</span></a></li>
-						<li><a href="https://www.linkedin.com/in/sarah-deak-31a407199/" target="_blank" class="icon brands fa-linkedin white"><span class="label">LinkedIn</span></a></li>
-						<li><a href="https://github.com/sarah-deak" target="_blank" class="icon brands fa-github white"><span class="label">GitHub</span></a></li>
-						<li><a href="mailto:sarahedeak@gmail.com" class="icon solid fa-envelope white"><span class="label">Email</span></a></li>
-					</ul>
-					<ul class="copyright white">
-						<li>s.deak | created by sarah deak</li>
-					</ul>
-				</div>
-			</footer>
-
-
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.poptrox.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-
-	</body>
+    const chips=[...document.querySelectorAll('.chip')], cards=[...document.querySelectorAll('.card')];
+    chips.forEach(c=>c.addEventListener('click',()=>{
+      const f=c.dataset.f;
+      chips.forEach(x=>x.setAttribute('aria-pressed', String(x===c)));
+      cards.forEach(k=>{ k.hidden = !(f==='all' || k.dataset.tags.split(' ').includes(f)); });
+    }));
+  }
+  </script>
+</body>
 </html>
