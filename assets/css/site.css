@@ -767,3 +767,8 @@ a:focus-visible, button:focus-visible { outline-color: var(--ember); }
 .dlg.narrator { grid-template-columns: 1fr; }
 .dlg.narrator .line { margin-top: 0; }
 .world:not(.awake) .fox { cursor: pointer; }
+.p1 { margin: 0; display: flex; align-items: center; gap: .7rem; color: var(--blush); font-size: 1rem; }
+.namefield { background: #fff7ef; color: #2a1020; border: 2px solid #2a1020; outline: 2px solid #6b2448; border-radius: 4px; padding: .15rem .7rem; letter-spacing: .12em; font-size: 1.15rem; display: inline-flex; align-items: center; }
+.namefield i { display: inline-block; width: .55em; height: 2px; margin-left: .15em; background: var(--ember-deep); align-self: flex-end; margin-bottom: .3em; animation: blink 1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .namefield i { animation: none; } }
