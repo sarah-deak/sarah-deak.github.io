@@ -62,13 +62,22 @@
     <section id="about" class="cs pad" aria-labelledby="about-title">
       <h2 id="about-title" class="section-title">Character <span class="aka">(about me)</span></h2>
       <div class="creator">
-        <div class="cc-bar px" aria-hidden="true">Character creator</div>
-        <div class="cc-opts">
-          <p class="cls"><b>Class: Product designer.</b> I lead design on software people use every day to get their jobs done.</p>
-          <div class="grp "><p class="ol px">Skills</p><ul class="items"><li><button type="button" class="it" aria-pressed="false" data-d="Interviews, usability tests, and heuristic reviews. I find the edge case before launch does."><span>Research</span></button></li><li><button type="button" class="it" aria-pressed="false" data-d="Patterns and components that keep a product consistent as it grows."><span>Systems</span></button></li><li><button type="button" class="it" aria-pressed="false" data-d="I get product owners, developers, and leadership to a decision, then keep them there."><span>Facilitation</span></button></li><li><button type="button" class="it" aria-pressed="false" data-d="Scoping, roadmaps, and acceptance criteria. The MBA helps."><span>Planning</span></button></li></ul></div>
-          <div class="grp "><p class="ol px">Background</p><ul class="items"><li><button type="button" class="it" aria-pressed="false" data-d="Project Management, Purdue Global, 2026."><span>MBA</span></button></li><li><button type="button" class="it" aria-pressed="false" data-d="Purdue, 2022. Minor in psychology, certificate in collaborative leadership."><span>BS, UX Design</span></button></li><li><button type="button" class="it" aria-pressed="false" data-d="Product designer since 2021, now lead designer on enterprise tools."><span>Purdue IT</span></button></li></ul></div>
-          <div class="row2"><div class="grp "><p class="ol px">Gear</p><ul class="items"><li><button type="button" class="it ico" aria-pressed="false" data-d="Wireframes to hi-fi, and the design systems behind them."><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="20" height="20" rx="2"/><path d="M6 13h20M13 13v13"/></svg><span>Figma</span></button></li><li><button type="button" class="it ico" aria-pressed="false" data-d="Working prototypes, so teams react to something real."><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4v6M16 22v6M4 16h6M22 16h6M8 8l4 4M20 20l4 4M24 8l-4 4M8 24l4-4"/></svg><span>Figma Make</span></button></li><li><button type="button" class="it ico" aria-pressed="false" data-d="Workshops, journey maps, and getting everyone in one room."><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6h20v13l-7 7H6z"/><path d="M26 19h-7v7"/></svg><span>Sticky notes</span></button></li><li><button type="button" class="it ico" aria-pressed="false" data-d="Storyboards, illustrations, and the occasional dragon."><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="4" width="18" height="24" rx="2"/><path d="M11 4v24M15 12l6 6M15 18l2-2"/></svg><span>Sketchbook</span></button></li></ul></div><div class="grp "><p class="ol px">Party</p><ul class="items"><li><button type="button" class="it ico" aria-pressed="false" data-d="Senior office companion."><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 12l-3-5 1 8M24 12l3-5-1 8"/><ellipse cx="16" cy="17" rx="9" ry="8"/><circle cx="12.5" cy="16" r=".8" fill="currentColor"/><circle cx="19.5" cy="16" r=".8" fill="currentColor"/><path d="M14.5 20.5h3"/></svg><span>Dog</span></button></li><li><button type="button" class="it ico" aria-pressed="false" data-d="Newest party member."><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 13c-4 0-4 8-1 8M23 13c4 0 4 8 1 8"/><ellipse cx="16" cy="18" rx="7" ry="7"/><circle cx="13.5" cy="17" r=".8" fill="currentColor"/><circle cx="18.5" cy="17" r=".8" fill="currentColor"/><path d="M15 21h2"/></svg><span>Puppy</span></button></li><li><button type="button" class="it ico" aria-pressed="false" data-d="Supervises from the keyboard."><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 14l1-8 5 5h4l5-5 1 8"/><ellipse cx="16" cy="19" rx="9" ry="7"/><circle cx="12.5" cy="18" r=".8" fill="currentColor"/><circle cx="19.5" cy="18" r=".8" fill="currentColor"/><path d="M4 20h5M23 20h5"/></svg><span>Cat</span></button></li></ul></div></div>
-          <p class="cc-info" id="ccInfo" aria-live="polite"><span class="px hint">Inspect</span> <span id="ccText">Pick anything above to inspect it.</span></p>
+        <div class="cc-bar"><span class="px" aria-hidden="true">Character creator</span><button type="button" class="readtog" id="readTog" aria-pressed="false">Just read it</button></div>
+        <div class="cc-opts" id="ccPlay">
+          <div class="opt" data-opt="class"><p class="ol px" id="ol-class">Class</p><div class="oc"><button type="button" class="arw prev" aria-label="Previous class">&#9664;</button><output class="val" aria-labelledby="ol-class"></output><button type="button" class="arw next" aria-label="Next class">&#9654;</button></div></div>
+          <div class="opt" data-opt="bg"><p class="ol px" id="ol-bg">Background</p><div class="oc"><button type="button" class="arw prev" aria-label="Previous background">&#9664;</button><output class="val" aria-labelledby="ol-bg"></output><button type="button" class="arw next" aria-label="Next background">&#9654;</button></div></div>
+          <div class="opt" data-opt="gear"><p class="ol px" id="ol-gear">Gear</p><div class="oc"><button type="button" class="arw prev" aria-label="Previous gear">&#9664;</button><output class="val" aria-labelledby="ol-gear"></output><button type="button" class="arw next" aria-label="Next gear">&#9654;</button></div></div>
+          <div class="opt" data-opt="pet"><p class="ol px" id="ol-pet">Companion</p><div class="oc"><button type="button" class="arw prev" aria-label="Previous companion">&#9664;</button><output class="val" aria-labelledby="ol-pet"></output><button type="button" class="arw next" aria-label="Next companion">&#9654;</button></div></div>
+          <p class="cc-info" id="ccInfo" aria-live="polite"></p>
+        </div>
+        <div class="cc-read" id="ccRead" hidden>
+          <p>I'm a product designer. I lead design on software people use every day to get their jobs done, and I like the messy parts: permissions, approval states, and the edge case nobody mentions until launch week.</p>
+          <dl>
+            <div><dt>Skills</dt><dd>Research, design systems, facilitation, and planning</dd></div>
+            <div><dt>Background</dt><dd>MBA in Project Management, Purdue Global, 2026. BS in UX Design, Purdue, 2022. Product designer at Purdue IT since 2021</dd></div>
+            <div><dt>Tools</dt><dd>Figma, Figma Make, sticky notes, and a sketchbook</dd></div>
+            <div><dt>Off duty</dt><dd>Drawing, animating, games, and a dog, a puppy, and a cat</dd></div>
+          </dl>
         </div>
         <div class="cc-side">
           <div class="stage">
@@ -78,7 +87,8 @@
             </div>
             <button type="button" class="rot r" id="rotR" aria-label="Turn character right">&#8635;</button>
             <span class="shadow" aria-hidden="true"></span>
-            <span class="equip" id="equip" aria-hidden="true"></span>
+            <span class="equip g" id="eqGear" aria-hidden="true"></span>
+            <span class="equip p" id="eqPet" aria-hidden="true"></span>
           </div>
           <p class="nm"><b>Sarah Deak</b>Product designer, Indianapolis</p>
           <a class="play px" href="#contact">Recruit Sarah</a>
@@ -160,13 +170,23 @@
   </main>
   <script>
   {
-    const items = [...document.querySelectorAll('.it')], txt = document.getElementById('ccText'), hint = document.querySelector('#ccInfo .hint'), eq = document.getElementById('equip');
-    items.forEach(b => b.addEventListener('click', () => {
-      items.forEach(x => x.setAttribute('aria-pressed', x === b));
-      hint.textContent = b.textContent.trim(); txt.textContent = b.dataset.d;
-      const svg = b.querySelector('svg'); eq.innerHTML = svg ? svg.outerHTML : ''; eq.classList.toggle('on', !!svg);
-      eq.classList.remove('pop'); void eq.offsetWidth; eq.classList.add('pop');
-    }));
+    const O = {
+      class: [["Product designer","Leads design on software people use every day to get their jobs done."],["Researcher","Interviews, usability tests, and heuristic reviews. Finds the edge case before launch does."],["Systems builder","Patterns and components that keep a product consistent as it grows."],["Facilitator","Gets product owners, developers, and leadership to a decision."]],
+      bg: [["MBA, Project Management","Purdue Global, 2026. Scoping, planning, and keeping work moving."],["BS, UX Design","Purdue, 2022. Minor in psychology, certificate in collaborative leadership."],["Purdue IT","Product designer since 2021, now lead designer on enterprise tools."]],
+      gear: [["Figma","Wireframes to hi-fi, and the design systems behind them.",'<svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="20" height="20" rx="2"/><path d="M6 13h20M13 13v13"/></svg>'],["Figma Make","Working prototypes, so teams react to something real.",'<svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4v6M16 22v6M4 16h6M22 16h6M8 8l4 4M20 20l4 4M24 8l-4 4M8 24l4-4"/></svg>'],["Sticky notes","Workshops, journey maps, and getting everyone in one room.",'<svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6h20v13l-7 7H6z"/><path d="M26 19h-7v7"/></svg>'],["Sketchbook","Storyboards, illustrations, and the occasional dragon.",'<svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="4" width="18" height="24" rx="2"/><path d="M11 4v24M15 12l6 6M15 18l2-2"/></svg>']],
+      pet: [["Dog","Senior office companion.",'<svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 12l-3-5 1 8M24 12l3-5-1 8"/><ellipse cx="16" cy="17" rx="9" ry="8"/><circle cx="12.5" cy="16" r=".8" fill="currentColor"/><circle cx="19.5" cy="16" r=".8" fill="currentColor"/><path d="M14.5 20.5h3"/></svg>'],["Puppy","Newest party member.",'<svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 13c-4 0-4 8-1 8M23 13c4 0 4 8 1 8"/><ellipse cx="16" cy="18" rx="7" ry="7"/><circle cx="13.5" cy="17" r=".8" fill="currentColor"/><circle cx="18.5" cy="17" r=".8" fill="currentColor"/><path d="M15 21h2"/></svg>'],["Cat","Supervises from the keyboard.",'<svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 14l1-8 5 5h4l5-5 1 8"/><ellipse cx="16" cy="19" rx="9" ry="7"/><circle cx="12.5" cy="18" r=".8" fill="currentColor"/><circle cx="19.5" cy="18" r=".8" fill="currentColor"/><path d="M4 20h5M23 20h5"/></svg>']]
+    };
+    const info = document.getElementById('ccInfo'), eqG = document.getElementById('eqGear'), eqP = document.getElementById('eqPet');
+    const equip = (el, svg) => { el.innerHTML = svg; el.classList.remove('pop'); void el.offsetWidth; el.classList.add('pop'); };
+    document.querySelectorAll('.opt').forEach(row => {
+      const k = row.dataset.opt, list = O[k]; let i = 0; const out = row.querySelector('.val');
+      const set = (d, say) => { i = (i + d + list.length) % list.length; const it = list[i]; out.textContent = it[0]; if (say) info.textContent = it[1]; if (it[2]) equip(k === 'gear' ? eqG : eqP, it[2]); };
+      row.querySelector('.prev').addEventListener('click', () => set(-1, true));
+      row.querySelector('.next').addEventListener('click', () => set(1, true));
+      set(0, k === 'class');
+    });
+    const tog = document.getElementById('readTog'), play = document.getElementById('ccPlay'), read = document.getElementById('ccRead'), cr = document.querySelector('.creator');
+    tog.addEventListener('click', () => { const on = tog.getAttribute('aria-pressed') !== 'true'; tog.setAttribute('aria-pressed', on); tog.textContent = on ? 'Back to the creator' : 'Just read it'; play.hidden = on; read.hidden = !on; cr.classList.toggle('reading', on); });
     // Spin: swap in frames when the drawings exist, e.g. ['front','left','back','right'].map(f => 'assets/sarah-' + f + '.png')
     const frames = window.SARAH_FRAMES || null; let f = 0; const model = document.getElementById('model');
     const turn = d => {
