@@ -1042,3 +1042,23 @@ a, button, input, label, summary, select { touch-action: manipulation; }
 }
 .gal.g1 { grid-template-columns: minmax(0, 680px); }
 .case-body .wide-row figure.full { max-width: 760px; }
+
+/* v28: small, contained images tied to their text */
+.gal { display: grid; gap: 1rem; margin-top: 1.1rem; }
+.gal .thumb-btn { aspect-ratio: 4 / 3; background: #f7f1f4; border: 1px solid #e6d9df; border-radius: 8px; padding: .4rem; }
+.gal .thumb-btn img { width: 100%; height: 100%; object-fit: contain; }
+.gal figcaption { font-size: .85rem; margin-top: .4rem; line-height: 1.35; }
+.gal.strip { grid-template-columns: repeat(auto-fill, minmax(190px, 230px)); }
+.fx { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 2rem; align-items: start; }
+.fx .pd { grid-template-columns: 1fr; gap: .75rem; }
+.fx .gal { margin-top: 0; }
+.gal.side .main .thumb-btn { aspect-ratio: 16 / 11; }
+.gal.side .more { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .6rem; margin-top: .75rem; }
+.gal.side .more figcaption { font-size: .78rem; }
+.gal.side .more .thumb-btn { padding: .25rem; }
+.gal.side .more .thumb-btn::after, .gal.side .more .thumb-btn::before { display: none; }
+.case-body .wide-row figure.full { max-width: 620px; }
+@media (max-width: 900px) { .fx { grid-template-columns: minmax(0, 1fr); } .fx .pd { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 700px) { .fx .pd { grid-template-columns: 1fr; } .gal.strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.gal.side.pair { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+.gal.side.pair .thumb-btn { aspect-ratio: 4 / 3; }
