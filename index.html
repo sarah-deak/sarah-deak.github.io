@@ -64,19 +64,18 @@
       <div class="creator">
         <div class="cc-bar"><span class="px" aria-hidden="true">Character creator</span><button type="button" class="readtog" id="readTog" aria-pressed="false">Just read it</button></div>
         <div class="cc-opts" id="ccPlay">
-          <div class="opt" data-opt="class"><p class="ol px" id="ol-class">Class</p><div class="oc"><button type="button" class="arw prev" aria-label="Previous class">&#9664;</button><output class="val" aria-labelledby="ol-class"></output><button type="button" class="arw next" aria-label="Next class">&#9654;</button></div></div>
-          <div class="opt" data-opt="bg"><p class="ol px" id="ol-bg">Background</p><div class="oc"><button type="button" class="arw prev" aria-label="Previous background">&#9664;</button><output class="val" aria-labelledby="ol-bg"></output><button type="button" class="arw next" aria-label="Next background">&#9654;</button></div></div>
-          <div class="opt" data-opt="gear"><p class="ol px" id="ol-gear">Gear</p><div class="oc"><button type="button" class="arw prev" aria-label="Previous gear">&#9664;</button><output class="val" aria-labelledby="ol-gear"></output><button type="button" class="arw next" aria-label="Next gear">&#9654;</button></div></div>
-          <div class="opt" data-opt="pet"><p class="ol px" id="ol-pet">Companion</p><div class="oc"><button type="button" class="arw prev" aria-label="Previous companion">&#9664;</button><output class="val" aria-labelledby="ol-pet"></output><button type="button" class="arw next" aria-label="Next companion">&#9654;</button></div></div>
-          <p class="cc-info" id="ccInfo" aria-live="polite"></p>
+          <div class="opt" data-opt="class"><p class="ol px" id="ol-class">Class</p><div class="oc"><button type="button" class="arw prev" aria-label="Previous class">&#9664;</button><output class="val" aria-labelledby="ol-class"></output><button type="button" class="arw next" aria-label="Next class">&#9654;</button></div><p class="od" aria-live="polite"></p></div>
+          <div class="opt" data-opt="gear"><p class="ol px" id="ol-gear">Gear</p><div class="oc"><button type="button" class="arw prev" aria-label="Previous gear">&#9664;</button><output class="val" aria-labelledby="ol-gear"></output><button type="button" class="arw next" aria-label="Next gear">&#9654;</button></div><p class="od" aria-live="polite"></p></div>
+          <div class="opt" data-opt="game"><p class="ol px" id="ol-game">Favorite game</p><div class="oc"><button type="button" class="arw prev" aria-label="Previous favorite game">&#9664;</button><output class="val" aria-labelledby="ol-game"></output><button type="button" class="arw next" aria-label="Next favorite game">&#9654;</button></div><p class="od" aria-live="polite"></p></div>
+          <div class="opt" data-opt="pet"><p class="ol px" id="ol-pet">Companion</p><div class="oc"><button type="button" class="arw prev" aria-label="Previous companion">&#9664;</button><output class="val" aria-labelledby="ol-pet"></output><button type="button" class="arw next" aria-label="Next companion">&#9654;</button></div><p class="od" aria-live="polite"></p></div>
         </div>
         <div class="cc-read" id="ccRead" hidden>
-          <p>I'm a product designer. I lead design on software people use every day to get their jobs done, and I like the messy parts: permissions, approval states, and the edge case nobody mentions until launch week.</p>
+          <p>I'm a product designer. I make complicated tools simple, so the people using them spend less time fighting the system. I like the messy parts: permissions, approval states, and the edge case nobody mentions until launch week.</p>
           <dl>
-            <div><dt>Roles</dt><dd>Senior or lead product designer, design lead, design systems</dd></div>
-            <div><dt>Background</dt><dd>MBA in Project Management, Purdue Global, 2026. BS in UX Design, Purdue, 2022. 4+ years at Purdue IT. ITIL 4 Foundation</dd></div>
-            <div><dt>Tools</dt><dd>Figma, Figma Make, workshops and sticky notes, HTML, CSS, and JavaScript</dd></div>
-            <div><dt>Off duty</dt><dd>Drawing, animating, games, and a dog, a puppy, and a cat</dd></div>
+            <div><dt>How I work</dt><dd>I own it end to end, from the first interview to launch, and bring product owners, developers, and leadership along the whole way</dd></div>
+            <div><dt>Background</dt><dd>MBA in Project Management, 2026. BS in UX Design, 2022. 4+ years designing enterprise tools at Purdue IT</dd></div>
+            <div><dt>Tools</dt><dd>Figma, Figma Make, a sketchbook, and a lot of coffee</dd></div>
+            <div><dt>Off duty</dt><dd>Zelda, Hollow Knight, Stardew Valley, and hanging out with Pepperoni, Rayla, and Mipha</dd></div>
           </dl>
         </div>
         <div class="cc-side">
@@ -89,6 +88,7 @@
             <span class="shadow" aria-hidden="true"></span>
             <span class="equip g" id="eqGear" aria-hidden="true"></span>
             <span class="equip p" id="eqPet" aria-hidden="true"></span>
+            <span class="equip m" id="eqGame" aria-hidden="true"></span>
           </div>
           <p class="nm"><b>Sarah Deak</b>Product designer, Indianapolis</p>
           <a class="play px" href="#contact">Recruit Sarah</a>
@@ -96,60 +96,20 @@
       </div>
     </section>
 
-    <section id="how" class="dark" aria-labelledby="how-title">
-      <div class="pad">
-        <h2 id="how-title" class="section-title">Playstyle <span class="aka">(how I work)</span></h2>
-        <svg class="doodle" viewBox="0 0 660 330" role="img" aria-labelledby="dd-t">
-  <title id="dd-t">A winding path through discover, define, design, test, build, and learn, looping back to the start</title>
-  <defs><filter id="wob"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="1" seed="3"/><feDisplacementMap in="SourceGraphic" scale="1.8"/></filter></defs>
-  <g class="ink" filter="url(#wob)">
-    <path d="M40 196 C 70 150, 120 128, 166 140 C 214 152, 222 214, 272 212 C 324 210, 330 146, 382 140 C 434 134, 444 210, 494 212 C 548 214, 560 150, 612 146"/>
-    
-    <path class="dash" d="M612 262 C 520 304, 200 306, 52 266"/>
-    <path d="M66 258 L 50 266 L 64 276"/>
-    <!-- discover: magnifier -->
-    <circle cx="48" cy="118" r="17"/><path d="M60 131 L 76 148"/><path d="M41 112 C 44 106, 50 104, 54 106" class="soft"/>
-    <!-- define: sticky note -->
-    <path d="M143 52 L 189 50 L 191 84 L 178 97 L 145 98 Z"/><path d="M178 97 L 179 85 L 191 84"/><path d="M152 64 L 180 63 M 152 75 L 174 74" class="soft"/>
-    <!-- design: pencil -->
-    <path d="M256 190 L 290 156 L 299 165 L 265 199 L 253 202 Z"/><path d="M284 162 L 293 171"/>
-    <!-- test: person + bubble -->
-    <circle cx="372" cy="64" r="11"/><path d="M354 104 C 356 84, 388 84, 390 104"/><path d="M398 42 C 398 30, 436 28, 438 40 C 440 52, 420 54, 410 54 L 402 62 L 404 52 C 398 50, 398 46, 398 42 Z"/><path d="M410 41 L 426 41" class="soft"/>
-    <!-- build: brackets -->
-    <path d="M482 160 L 470 174 L 482 188"/><path d="M508 160 L 520 174 L 508 188"/><path d="M499 156 L 491 192" class="soft"/>
-    <!-- learn: lightbulb -->
-    <path d="M598 88 C 578 76, 582 42, 610 40 C 638 38, 646 74, 624 88 L 622 100 L 600 100 Z"/><path d="M602 108 L 620 108"/><path d="M606 116 L 616 116"/><path d="M584 30 L 576 22 M 610 24 L 610 14 M 636 30 L 644 22" class="soft"/>
-  </g>
-  <g class="dot"><circle cx="40" cy="196" r="6"/><circle cx="166" cy="140" r="6"/><circle cx="272" cy="212" r="6"/><circle cx="382" cy="140" r="6"/><circle cx="494" cy="212" r="6"/><circle cx="612" cy="146" r="6"/></g>
-  <g class="lbl">
-    <text x="40" y="226" text-anchor="middle">Discover</text>
-    <text x="166" y="122" text-anchor="middle">Define</text>
-    <text x="272" y="242" text-anchor="middle">Design</text>
-    <text x="382" y="128" text-anchor="middle">Test</text>
-    <text x="494" y="242" text-anchor="middle">Build</text>
-    <text x="612" y="176" text-anchor="middle">Learn</text>
-  </g>
-  <text class="note" x="330" y="326" text-anchor="middle">then back to the start, with what we learned</text>
-</svg>
-        <ul class="how perks">
-          <li><b>I own it end to end.</b> First interview to launch, then back to what we learned.</li>
-          <li><b>I work alongside product owners.</b> Scoping, tradeoffs, user stories, and acceptance criteria.</li>
-          <li><b>I think in systems.</b> Patterns and components that keep a product consistent as it grows.</li>
-          <li><b>I bring people along.</b> Workshops, mentoring, and helping teams see where UX fits.</li>
-        </ul>
-      </div>
-    </section>
-
     <section id="art" class="art" aria-labelledby="art-title">
       <div class="pad">
         <div class="head"><h2 id="art-title" class="section-title">Cutscenes <span class="aka">(art)</span></h2><p>Things I make outside of work.</p></div>
+        <div class="art-row">
         <figure class="film">
           <video controls preload="none" poster="images/work/art/fox-poster.jpg">
             <source src="images/work/art/fox-and-hedgehog.mp4" type="video/mp4">
           </video>
           <figcaption><b>Up to Snow Good.</b> A short animation I made start to finish: characters, backgrounds, and motion. Yes, that's where the fox is from.</figcaption>
         </figure>
-        <div class="wall"><figure><img src="graphics/dragon.PNG" alt="Dragon silhouette over a purple mountain inside a triangle" loading="lazy"></figure><figure><img src="graphics/sword.PNG" alt="Ink drawing of an ornate sword" loading="lazy"></figure><figure><img src="graphics/forest.PNG" alt="Digital painting of a moonlit forest and lake" loading="lazy"></figure><figure><img src="graphics/characters.png" alt="Line drawings of a knight, a mounted knight, an archer, and a castle" loading="lazy"></figure><figure><img src="graphics/blue.png" alt="Geometric pinwheel pattern in blues" loading="lazy"></figure><figure><img src="graphics/house.PNG" alt="Flat illustration of a small blue house" loading="lazy"></figure><figure><img src="graphics/orange.png" alt="Geometric pinwheel pattern in orange and navy" loading="lazy"></figure><figure><img src="graphics/infographic.png" alt="Illustrated infographic about belief in the paranormal" loading="lazy"></figure></div>
+        <ul class="shelf" aria-label="Art, select to view larger"><li><a class="thumb-btn" href="graphics/large/building.jpg" data-alt="3D render of an ornate stone building with a clock tower"><img src="graphics/thumbs/building.jpg" alt="3D render of an ornate stone building with a clock tower" loading="lazy"></a></li><li><a class="thumb-btn" href="graphics/large/link.jpg" data-alt="Vector illustration of Link as a blocky, Android-style figure with a sword and shield"><img src="graphics/thumbs/link.jpg" alt="Vector illustration of Link as a blocky, Android-style figure with a sword and shield" loading="lazy"></a></li><li><a class="thumb-btn" href="graphics/large/forest.jpg" data-alt="Digital painting of a moonlit forest and lake"><img src="graphics/thumbs/forest.jpg" alt="Digital painting of a moonlit forest and lake" loading="lazy"></a></li><li><a class="thumb-btn" href="graphics/large/sword.jpg" data-alt="Ink drawing of an ornate sword"><img src="graphics/thumbs/sword.jpg" alt="Ink drawing of an ornate sword" loading="lazy"></a></li><li><a class="thumb-btn" href="graphics/large/characters.jpg" data-alt="Line drawings of a knight, a mounted knight, an archer, and a castle"><img src="graphics/thumbs/characters.jpg" alt="Line drawings of a knight, a mounted knight, an archer, and a castle" loading="lazy"></a></li><li><a class="thumb-btn" href="graphics/large/blue.jpg" data-alt="Geometric pinwheel pattern in blues"><img src="graphics/thumbs/blue.jpg" alt="Geometric pinwheel pattern in blues" loading="lazy"></a></li><li><a class="thumb-btn" href="graphics/large/infographic.jpg" data-alt="Illustrated infographic about belief in the paranormal"><img src="graphics/thumbs/infographic.jpg" alt="Illustrated infographic about belief in the paranormal" loading="lazy"></a></li></ul>
+        <dialog class="lightbox" id="lightbox"><img alt=""><button type="button" class="lb-close" aria-label="Close">&times;</button></dialog>
+        <script src="assets/lightbox.js" defer></script>
+        </div>
       </div>
     </section>
 
@@ -171,19 +131,19 @@
   <script>
   {
     const O = {
-      class: [["Senior product designer","4+ years leading design on enterprise products, from the first interview to launch and back."],["Lead product designer","Lead designer on products like BoilerTrack and Scribely, working directly with product owners and developers."],["Design lead","Built a UX practice from scratch: roadmap, workshops, and mentoring student designers."],["Design systems designer","Built a design system from the ground up, 35+ components for teams to share."]],
-      bg: [["MBA, Project Management","Purdue Global, 2026. Strategy, planning, and making the business case for design."],["BS, UX Design","Purdue, 2022. Minor in psychology."],["4+ years at Purdue IT","Enterprise tools for staff, faculty, and students. BoilerTrack alone saved $120K."],["Certifications","ITIL 4 Foundation, and a certificate in collaborative leadership."]],
-      gear: [["Figma","Wireframes, hi-fi, prototypes, and the design systems behind them.",'<svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="20" height="20" rx="2"/><path d="M6 13h20M13 13v13"/></svg>'],["Figma Make","AI prototyping, so teams react to something working instead of static screens.",'<svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4v6M16 22v6M4 16h6M22 16h6M8 8l4 4M20 20l4 4M24 8l-4 4M8 24l4-4"/></svg>'],["Sticky notes","Workshops, journey maps, and getting stakeholders to agree.",'<svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6h20v13l-7 7H6z"/><path d="M26 19h-7v7"/></svg>'],["Code","HTML, CSS, and JavaScript. Enough to prototype and talk shop with developers.",'<svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 9l-7 7 7 7M21 9l7 7-7 7M18 6l-4 20"/></svg>']],
-      pet: [["Dog","Senior office companion.",'<svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 12l-3-5 1 8M24 12l3-5-1 8"/><ellipse cx="16" cy="17" rx="9" ry="8"/><circle cx="12.5" cy="16" r=".8" fill="currentColor"/><circle cx="19.5" cy="16" r=".8" fill="currentColor"/><path d="M14.5 20.5h3"/></svg>'],["Puppy","Newest party member.",'<svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 13c-4 0-4 8-1 8M23 13c4 0 4 8 1 8"/><ellipse cx="16" cy="18" rx="7" ry="7"/><circle cx="13.5" cy="17" r=".8" fill="currentColor"/><circle cx="18.5" cy="17" r=".8" fill="currentColor"/><path d="M15 21h2"/></svg>'],["Cat","Supervises from the keyboard.",'<svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 14l1-8 5 5h4l5-5 1 8"/><ellipse cx="16" cy="19" rx="9" ry="7"/><circle cx="12.5" cy="18" r=".8" fill="currentColor"/><circle cx="19.5" cy="18" r=".8" fill="currentColor"/><path d="M4 20h5M23 20h5"/></svg>']]
+      class: [["The untangler","Takes complicated tools and makes them simple, so people stop fighting the system."],["The translator","Turns what users, developers, and leadership each need into one plan everyone agrees on."],["The builder","Builds the systems, patterns, and practices that make good design repeatable."]],
+      gear: [["Figma","Where the work happens: wireframes to hi-fi.",'<svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="20" height="20" rx="2"/><path d="M6 13h20M13 13v13"/></svg>'],["Figma Make","Quick prototypes, so teams react to something working.",'<svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4v6M16 22v6M4 16h6M22 16h6M8 8l4 4M20 20l4 4M24 8l-4 4M8 24l4-4"/></svg>'],["Sketchbook","Storyboards, doodles, and the occasional dragon.",'<svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="4" width="18" height="24" rx="2"/><path d="M11 4v24M15 12l6 6M15 18l2-2"/></svg>'],["Books","Fantasy and horror, usually more than one at a time.",'<svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 7c4-1 8 0 11 2 3-2 7-3 11-2v18c-4-1-8 0-11 2-3-2-7-3-11-2z"/><path d="M16 9v18"/></svg>'],["Coffee","Espresso. Not optional.",'<svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12h16v8a6 6 0 0 1-6 6h-4a6 6 0 0 1-6-6z"/><path d="M22 14h2a3 3 0 0 1 0 6h-2M11 4c-1 2 1 3 0 5M16 4c-1 2 1 3 0 5"/></svg>']],
+      game: [["Zelda","The reason this site has a quest log.",'<svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M24 4l4 4-14 14-4-4zM10 18l-4 4M8 20l4 4M5 23l4 4"/></svg>'],["Hollow Knight","Beautiful, brutal, and finished anyway.",'<svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6c0 6 2 8 2 8s-4 2-4 8a10 10 0 0 0 20 0c0-6-4-8-4-8s2-2 2-8"/><ellipse cx="12" cy="21" rx="2" ry="3" fill="currentColor"/><ellipse cx="20" cy="21" rx="2" ry="3" fill="currentColor"/></svg>'],["Stardew Valley","The cozy one.",'<svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 28V14M16 16c0-6-6-8-10-7 0 5 4 8 10 7M16 14c0-5 5-8 10-7 0 5-4 8-10 7"/></svg>']],
+      pet: [["Pepperoni","The dog. Senior office companion.",'<svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 12l-3-5 1 8M24 12l3-5-1 8"/><ellipse cx="16" cy="17" rx="9" ry="8"/><circle cx="12.5" cy="16" r=".8" fill="currentColor"/><circle cx="19.5" cy="16" r=".8" fill="currentColor"/><path d="M14.5 20.5h3"/></svg>'],["Rayla","The puppy. Newest party member.",'<svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 13c-4 0-4 8-1 8M23 13c4 0 4 8 1 8"/><ellipse cx="16" cy="18" rx="7" ry="7"/><circle cx="13.5" cy="17" r=".8" fill="currentColor"/><circle cx="18.5" cy="17" r=".8" fill="currentColor"/><path d="M15 21h2"/></svg>'],["Mipha","The cat. Supervises from the keyboard.",'<svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 14l1-8 5 5h4l5-5 1 8"/><ellipse cx="16" cy="19" rx="9" ry="7"/><circle cx="12.5" cy="18" r=".8" fill="currentColor"/><circle cx="19.5" cy="18" r=".8" fill="currentColor"/><path d="M4 20h5M23 20h5"/></svg>']]
     };
-    const info = document.getElementById('ccInfo'), eqG = document.getElementById('eqGear'), eqP = document.getElementById('eqPet');
+    const eq = { gear: document.getElementById('eqGear'), pet: document.getElementById('eqPet'), game: document.getElementById('eqGame') };
     const equip = (el, svg) => { el.innerHTML = svg; el.classList.remove('pop'); void el.offsetWidth; el.classList.add('pop'); };
     document.querySelectorAll('.opt').forEach(row => {
-      const k = row.dataset.opt, list = O[k]; let i = 0; const out = row.querySelector('.val');
-      const set = (d, say) => { i = (i + d + list.length) % list.length; const it = list[i]; out.textContent = it[0]; if (say) info.textContent = it[1]; if (it[2]) equip(k === 'gear' ? eqG : eqP, it[2]); };
+      const k = row.dataset.opt, list = O[k]; let i = 0; const out = row.querySelector('.val'), desc = row.querySelector('.od');
+      const set = (d, say) => { i = (i + d + list.length) % list.length; const it = list[i]; out.textContent = it[0]; desc.textContent = it[1]; if (it[2] && say) equip(eq[k], it[2]); else if (it[2]) eq[k].innerHTML = it[2]; };
       row.querySelector('.prev').addEventListener('click', () => set(-1, true));
       row.querySelector('.next').addEventListener('click', () => set(1, true));
-      set(0, k === 'class');
+      set(0, false);
     });
     const tog = document.getElementById('readTog'), play = document.getElementById('ccPlay'), read = document.getElementById('ccRead'), cr = document.querySelector('.creator');
     tog.addEventListener('click', () => { const on = tog.getAttribute('aria-pressed') !== 'true'; tog.setAttribute('aria-pressed', on); tog.textContent = on ? 'Back to the creator' : 'Just read it'; play.hidden = on; read.hidden = !on; cr.classList.toggle('reading', on); });
