@@ -478,3 +478,33 @@ a.talk:hover span { text-decoration: underline; }
 .traits li { border: 2px solid #2a1020; border-left-width: 6px; border-left-color: var(--wine); background: #fff7ef; padding: 1rem 1.1rem; display: flex; flex-direction: column; justify-content: center; }
 .traits b { font-size: 1.15rem; margin-bottom: .25rem; }
 .sheet2 .traits .lbl { align-self: flex-start; }
+
+/* v10: condensed character sheet */
+.sheet3 { display: grid; grid-template-columns: minmax(200px, 260px) 1fr; gap: clamp(1rem, 2.5vw, 2rem); margin-top: 2rem; align-items: start; }
+.sheet3 .plate span { font-size: .95rem; }
+.stats { border: 3px solid #2a1020; box-shadow: 4px 4px 0 #2a1020; background: var(--white); }
+.stats .row { display: grid; grid-template-columns: 7.5rem 1fr; gap: 1rem; align-items: start; padding: 1.1rem clamp(1rem, 2.4vw, 1.6rem); }
+.stats .row + .row { border-top: 2px dashed #e2c9d3; }
+.stats .lbl { margin: .15rem 0 0; justify-self: start; display: inline-block; background: var(--wine); color: var(--white); font-size: .85rem; padding: .1rem .5rem; border-radius: 3px; }
+.stats .cls { margin: 0; max-width: 40em; }
+.tr { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: .45rem 1.4rem; font-size: 1rem; line-height: 1.4; color: var(--grey); }
+.tr b { color: #2a1020; }
+.stats .path { grid-template-columns: repeat(4, 1fr); }
+.stats .path li { padding: 1.5rem .6rem 0 0; font-size: .95rem; color: var(--grey); }
+.stats .path b { display: block; color: var(--wine); }
+.stats .slots { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0; }
+.stats .slots li { width: 4.6rem; padding: .45rem .2rem .35rem; font-size: .72rem; gap: .2rem; }
+.stats .slots svg { width: 22px; height: 22px; }
+.stats .slots li.sep { width: 0; padding: 0; border: 0; border-left: 2px dashed #c9a6b5; background: none; margin: 0 .3rem; }
+@media (max-width: 760px) {
+  .sheet3 { grid-template-columns: 1fr; } .sheet3 .portrait { max-width: 260px; }
+  .stats .row { grid-template-columns: 1fr; gap: .5rem; } .tr { grid-template-columns: 1fr; }
+  .stats .path { grid-template-columns: 1fr 1fr; row-gap: .8rem; } .stats .path::before { display: none; }
+}
+.stats .row { grid-template-columns: 6.5rem 1fr; }
+@media (max-width: 760px) {
+  .stats .row { grid-template-columns: 1fr; gap: .6rem; }
+  .sheet3 .portrait { max-width: 200px; }
+  .stats .slots li { width: calc((100% - 1.2rem) / 4); }
+  .stats .slots li.sep { display: none; }
+}
