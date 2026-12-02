@@ -793,3 +793,5 @@ a:focus-visible, button:focus-visible { outline-color: var(--ember); }
   .shelf { grid-template-columns: repeat(4, 1fr); gap: .6rem; }
 }
 @media (max-width: 420px) { .shelf { grid-template-columns: repeat(3, 1fr); } }
+.khit { fill: transparent; cursor: grab; }
+.knot { touch-action: none; }
