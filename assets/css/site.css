@@ -772,3 +772,18 @@ a:focus-visible, button:focus-visible { outline-color: var(--ember); }
 .namefield i { display: inline-block; width: .55em; height: 2px; margin-left: .15em; background: var(--ember-deep); align-self: flex-end; margin-bottom: .3em; animation: blink 1s steps(1) infinite; }
 @keyframes blink { 50% { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .namefield i { animation: none; } }
+
+/* v21: real chibi + item art */
+.model { width: 62%; animation: none; }
+.model img { width: 100%; height: auto; display: block; filter: drop-shadow(0 6px 0 rgba(0,0,0,.25)); }
+.equip, .equip:empty { background: none; border: 0; border-radius: 0; opacity: 1; scale: 1; width: auto; height: auto; display: block; }
+.equip img { display: block; width: 100%; height: auto; filter: drop-shadow(0 3px 0 rgba(0,0,0,.3)); }
+.equip.g { width: 22%; right: 6%; bottom: 34%; left: auto; top: auto; translate: none; }
+.equip.m { width: 18%; left: 8%; top: 8%; right: auto; bottom: auto; translate: none; }
+.equip.p { width: 34%; left: 2%; bottom: 4%; right: auto; top: auto; z-index: 2; }
+.stage .shadow { bottom: 6%; }
+.rot { top: auto; bottom: .6rem; translate: none; }
+.equip.p { width: 28%; left: 4%; bottom: 9%; }
+.equip.g { width: 20%; right: 5%; bottom: 42%; }
+.equip.m { width: 17%; left: 7%; top: 7%; }
+.rot.l { left: auto; right: 3.4rem; } .rot.r { right: .6rem; } .rot { z-index: 3; }
