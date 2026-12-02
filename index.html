@@ -235,6 +235,7 @@
       const done = () => {
         lineEl.textContent = st.text;
         if (st.choices.length) { const m = document.createElement('span'); m.className = 'more'; m.setAttribute('aria-hidden', 'true'); m.textContent = '▼'; lineEl.appendChild(m); }
+        shownAt = performance.now();
         chEl.innerHTML = st.choices.map(([t,k]) => `<button type="button" data-k="${k}">${t}</button>`).join('');
         if (st.after === 'scroll') afterT = setTimeout(() => {
           document.getElementById('work').scrollIntoView({behavior: reduce ? 'auto' : 'smooth'});
@@ -249,13 +250,15 @@
     function reset() { solved = false; kw.classList.remove('solved'); kw.hidden = true; setT(0); show('asleep'); }
     chEl && chEl.addEventListener('click', e => {
       const k = e.target.closest('button')?.dataset.k; if (!k) return;
+      if (performance.now() - shownAt < 450 && e.detail > 0) return; // ignore the follow-through of the click that revealed the choices
       if (k === 'mail') { location.href = 'mailto:sarahedeak@gmail.com'; return; }
       if (k === 'skip') { document.getElementById('work').scrollIntoView({behavior: reduce ? 'auto' : 'smooth'}); return; }
       if (k === 'wake') { wake(); show('start'); return; }
       if (k === 'knot') kw.hidden = false;
       show(k);
     });
-    lineEl && lineEl.addEventListener('click', () => { if (finish) finish(); });
+    let shownAt = 0;
+    lineEl && lineEl.closest('.dlg').addEventListener('click', e => { if (e.target.closest('#choices button')) return; if (finish) finish(); });
     document.getElementById('fox').addEventListener('click', () => { if (!awake) { wake(); show('start'); } else if (finish) finish(); });
     if ('IntersectionObserver' in window) {
       const io = new IntersectionObserver(es => es.forEach(en => { if (!en.isIntersecting && awake) { sleep(); reset(); } }), { threshold: 0.15 });
