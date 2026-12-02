@@ -1062,3 +1062,16 @@ a, button, input, label, summary, select { touch-action: manipulation; }
 @media (max-width: 700px) { .fx .pd { grid-template-columns: 1fr; } .gal.strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .gal.side.pair { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
 .gal.side.pair .thumb-btn { aspect-ratio: 4 / 3; }
+
+/* v29: why it works, approach, skills used */
+.why { margin: .75rem 0 0; padding: .85rem 1.1rem; border-left: 4px solid #2a1020; background: #fff; border-radius: 0 8px 8px 0; box-shadow: 0 0 0 1px #eadde3 inset; }
+.why b { display: block; font-size: .8rem; color: var(--wine); margin-bottom: .2rem; }
+.why p { margin: 0; font-size: .98rem; line-height: 1.5; color: #2a1020; }
+.princ { list-style: none; counter-reset: pr; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; }
+.princ li { counter-increment: pr; margin: 0; padding: 1.1rem 1.2rem; background: #2c0d22; color: #fff; border-radius: 10px; border: 2px solid #2a1020; box-shadow: 4px 4px 0 #2a1020; }
+.princ b { display: block; font-family: var(--display); font-size: 1.25rem; letter-spacing: -.01em; color: var(--ember); margin-bottom: .35rem; }
+.princ span { display: block; font-size: .95rem; line-height: 1.5; color: var(--blush); }
+.used { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .75rem; margin-top: 1.1rem; }
+.used > span { font-size: .85rem; font-weight: 700; color: #5a4a52; }
+.used .tagrow { margin: 0; }
+.princ { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
