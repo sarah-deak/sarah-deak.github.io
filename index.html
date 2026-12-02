@@ -29,7 +29,7 @@
         <path d="M0 470 C 300 430, 600 480, 900 450 C 1140 428, 1300 456, 1440 450 L 1440 560 L 0 560 Z" fill="#1c0716"/>
       </svg>
       <div class="knotwrap" id="knotwrap" hidden>
-        <svg class="knot" id="knot" viewBox="-20 30 760 160" aria-hidden="true"><path class="kbase" id="kpath"/><circle class="kend" id="kend" r="11"/></svg>
+        <svg class="knot" id="knot" viewBox="-20 30 760 160" aria-hidden="true"><path class="kbase" id="kpath"/><circle class="kend" id="kend" r="11"/><circle class="khit" id="khit" r="44"/></svg>
         <label class="sr" for="kslide">Untangle the knot</label>
         <input id="kslide" class="sr" type="range" min="0" max="100" value="0">
       </div>
@@ -173,7 +173,7 @@
     // knot puzzle
     const K = [[0,150],[60,148],[110,120],[140,70],[185,60],[205,105],[170,150],[130,120],[170,80],[230,70],[260,115],[225,160],[190,130],[235,90],[300,85],[330,130],[300,165],[270,135],[320,100],[400,120],[470,150],[540,150]];
     const S = K.map((p,i) => [i*720/(K.length-1), 150]);
-    const kp = document.getElementById('kpath'), ke = document.getElementById('kend'), ks = document.getElementById('kslide'), kw = document.getElementById('knotwrap'), ksvg = document.getElementById('knot');
+    const kh = document.getElementById('khit'), kp = document.getElementById('kpath'), ke = document.getElementById('kend'), ks = document.getElementById('kslide'), kw = document.getElementById('knotwrap'), ksvg = document.getElementById('knot');
     let solved = false;
     function curve(P) {
       let d = `M${P[0][0]} ${P[0][1]}`;
@@ -189,15 +189,20 @@
       const e = t < .5 ? 2*t*t : 1 - Math.pow(-2*t+2, 2)/2;
       const P = K.map((p,i) => [p[0] + (S[i][0]-p[0])*e, p[1] + (S[i][1]-p[1])*e]);
       kp.setAttribute('d', curve(P));
-      const last = P[P.length-1]; ke.setAttribute('cx', last[0] + 0); ke.setAttribute('cy', last[1]);
+      const last = P[P.length-1]; ke.setAttribute('cx', last[0]); ke.setAttribute('cy', last[1]); kh.setAttribute('cx', last[0]); kh.setAttribute('cy', last[1]);
       ks.value = Math.round(t*100);
       if (t >= .98 && !solved) { solved = true; kw.classList.add('solved'); show('done'); }
     }
     if (kp) setT(0);
     let drag = false, x0 = 0, t0 = 0;
-    ke && ke.addEventListener('pointerdown', e => { drag = true; x0 = e.clientX; t0 = ks.value/100; ke.setPointerCapture(e.pointerId); });
-    ke && ke.addEventListener('pointermove', e => { if (!drag) return; const w = ksvg.getBoundingClientRect().width; setT(t0 + (e.clientX - x0)/(w*.24)); });
-    ke && ke.addEventListener('pointerup', () => drag = false);
+    // Grab the glowing end (big invisible hit area), or on touch screens, anywhere on the knot
+    const grab = e => { if (e.pointerType !== 'touch' && e.target !== kh && e.target !== ke) return; drag = true; x0 = e.clientX; t0 = ks.value/100; ksvg.setPointerCapture(e.pointerId); e.preventDefault(); };
+    ksvg && ksvg.addEventListener('pointerdown', grab);
+    ksvg && ksvg.addEventListener('pointermove', e => { if (!drag) return; const w = ksvg.getBoundingClientRect().width; setT(t0 + (e.clientX - x0)/(w*.24)); });
+    ['pointerup','pointercancel'].forEach(ev => ksvg && ksvg.addEventListener(ev, () => drag = false));
+    // keep the visible end easy to see when the knot is drawn small
+    const sizeEnd = () => { const sc = ksvg.getBoundingClientRect().width / 760; if (sc) { ke.setAttribute('r', Math.max(11, 10 / sc)); kh.setAttribute('r', Math.max(44, 30 / sc)); } };
+    addEventListener('resize', sizeEnd); new MutationObserver(sizeEnd).observe(kw, { attributes: true, attributeFilter: ['hidden'] });
     ks && ks.addEventListener('input', () => setT(ks.value/100));
 
     // fox states
