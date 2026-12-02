@@ -224,7 +224,7 @@
     function show(key) {
       const st = script[key]; if (!st || !lineEl) return;
       clearInterval(timer); clearTimeout(afterT);
-      spk.textContent = st.who || '…'; spk.classList.toggle('narr', !st.who);
+      spk.textContent = st.who || ''; spk.classList.toggle('narr', !st.who); lineEl.closest('.dlg').classList.toggle('narrator', !st.who);
       whoEl.innerHTML = `<img src="assets/${st.who ? 'fox-awake' : 'fox-sleep'}.png" alt="">`;
       chEl.innerHTML = '';
       if (st.pose === 'stand') { foxImg.src = 'assets/fox-stand.png'; world.classList.add('standing'); }
@@ -252,7 +252,7 @@
       show(k);
     });
     lineEl && lineEl.addEventListener('click', () => { if (finish) finish(); });
-    document.getElementById('fox').addEventListener('click', () => { if (!awake) { wake(); show('start'); } });
+    document.getElementById('fox').addEventListener('click', () => { if (!awake) { wake(); show('start'); } else if (finish) finish(); });
     if ('IntersectionObserver' in window) {
       const io = new IntersectionObserver(es => es.forEach(en => { if (!en.isIntersecting && awake) { sleep(); reset(); } }), { threshold: 0.15 });
       io.observe(world);

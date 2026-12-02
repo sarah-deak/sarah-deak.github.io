@@ -763,3 +763,7 @@ a:focus-visible, button:focus-visible { outline-color: var(--ember); }
 .art .film { max-width: 600px; }
 @media (min-width: 861px) { .shelf { grid-template-columns: repeat(4, minmax(0, 160px)); gap: .8rem; } }
 @media (min-width: 861px) and (max-width: 1200px) { .shelf { grid-template-columns: repeat(3, minmax(0, 150px)); } }
+.dlg.narrator .who, .dlg.narrator .speaker { display: none; }
+.dlg.narrator { grid-template-columns: 1fr; }
+.dlg.narrator .line { margin-top: 0; }
+.world:not(.awake) .fox { cursor: pointer; }
