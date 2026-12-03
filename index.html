@@ -91,7 +91,7 @@
           <div class="stage">
             <button type="button" class="rot l" id="rotL" aria-label="Turn character left">&#8634;</button>
             <div class="model" id="model">
-              <img id="modelImg" src="assets/chars/yarn-front.png" alt="Sarah as a little game character, holding a tangled ball of yarn" width="420" height="620">
+              <span class="stk" id="modelStk"><img id="modelImg" src="assets/chars/yarn-front.png" alt="Sarah as a little game character, holding a tangled ball of yarn" width="420" height="620"><span class="flap" style="-webkit-mask-image:url('assets/chars/yarn-front.png');mask-image:url('assets/chars/yarn-front.png')"></span></span>
             </div>
             <button type="button" class="rot r" id="rotR" aria-label="Turn character right">&#8635;</button>
             <span class="shadow" aria-hidden="true"></span>
@@ -161,7 +161,7 @@
     const eq = { gear: document.getElementById('eqGear'), pet: document.getElementById('eqPet'), game: document.getElementById('eqGame') };
     let outfit = 'yarn';
     const VIEWS = [['front',1],['q',1],['back',1],['side',1]];
-    let f = 0, spinT; const mImg = document.getElementById('modelImg');
+    let f = 0, spinT; const mImg = document.getElementById('modelImg'); const mStk = document.getElementById('modelStk'), mFlap = mStk.querySelector('.flap');
     const lbx = document.getElementById('lightbox');
     const closer = (src, alt) => { if (!lbx || !lbx.showModal) return; const li = lbx.querySelector('img'); li.style.width = ''; li.onload = () => { li.style.width = Math.min(li.naturalWidth * 1.15, innerWidth * .7, 560) + 'px'; }; li.src = src; li.alt = alt; lbx.classList.add('sticker'); lbx.showModal(); };
     document.querySelectorAll('.equip').forEach(b => b.addEventListener('click', () => { const im = b.querySelector('img'); if (im) closer(im.src, (b.getAttribute('aria-label') || '').replace(/^See the | up close$/g, '')); }));
@@ -172,7 +172,7 @@
     const pts = {};
     const ptsOf = im => { if (pts[im.src]) return pts[im.src]; const out = []; try { const c = document.createElement('canvas'); const w = c.width = im.naturalWidth, h = c.height = im.naturalHeight; const x = c.getContext('2d'); x.drawImage(im, 0, 0); const d = x.getImageData(0, 0, w, h).data; for (let yy = 0; yy < h; yy += 3) for (let xx = 0; xx < w; xx += 3) if (d[(yy * w + xx) * 4 + 3] > 40) out.push([xx / w, yy / h]); } catch (e) {} return (pts[im.src] = out); };
     // Fold from the sticker's real bottom-right edge, deep enough to turn back about 7% of the art
-    const fit = stk => { const im = stk.querySelector('img'); const w = im.offsetWidth, h = im.offsetHeight; if (!w || !im.naturalWidth) return; const v = ptsOf(im).map(([a, b]) => a * w + b * h).sort((a, b) => a - b); const smax = v.length ? v[v.length - 1] + 2 : w + h; const sp = v.length ? v[Math.floor(v.length * .93)] : smax - w * .25; const depth = Math.max(Math.min(w, h) * .21, Math.min(smax - sp, Math.min(w, h) * .4)); stk.style.setProperty('--W', w + 'px'); stk.style.setProperty('--H', h + 'px'); stk.style.setProperty('--smax', Math.round(smax) + 'px'); stk.style.setProperty('--peel', Math.round(depth) + 'px'); };
+    const fit = stk => { const ch = stk.id === 'modelStk'; const im = stk.querySelector('img'); const w = im.offsetWidth, h = im.offsetHeight; if (!w || !im.naturalWidth) return; const v = ptsOf(im).map(([a, b]) => a * w + b * h).sort((a, b) => a - b); const smax = v.length ? v[v.length - 1] + 2 : w + h; const sp = v.length ? v[Math.floor(v.length * (ch ? .985 : .93))] : smax - w * .25; const depth = ch ? Math.max(Math.min(w, h) * .06, Math.min(smax - sp, Math.min(w, h) * .14)) : Math.max(Math.min(w, h) * .21, Math.min(smax - sp, Math.min(w, h) * .4)); stk.style.setProperty('--W', w + 'px'); stk.style.setProperty('--H', h + 'px'); stk.style.setProperty('--smax', Math.round(smax) + 'px'); stk.style.setProperty('--peel', Math.round(depth) + 'px'); };
     const ro = 'ResizeObserver' in window ? new ResizeObserver(es => es.forEach(e => fit(e.target))) : null;
     const equip = (el, key, pop) => { const nm = Object.values(O).flat().find(it => it[2] === key); el.setAttribute('aria-label', 'See the ' + (nm ? nm[0] : 'sticker') + ' sticker up close'); el.style.setProperty('--tilt', (Math.random() * 10 - 5).toFixed(1) + 'deg'); const src = `assets/stickers/${key}.png`; el.innerHTML = `<span class="stk${pop ? ' slap' : ''}"><img src="${src}" alt=""><span class="flap" style="-webkit-mask-image:url('${src}');mask-image:url('${src}')"></span></span>`; const stk = el.firstChild; stk.querySelector('img').addEventListener('load', () => fit(stk)); ro && ro.observe(stk); };
     document.querySelectorAll('.opt').forEach(row => {
@@ -185,7 +185,8 @@
     const tog = document.getElementById('readTog'), play = document.getElementById('ccPlay'), read = document.getElementById('ccRead'), cr = document.querySelector('.creator');
     tog.addEventListener('click', () => { const on = tog.getAttribute('aria-pressed') !== 'true'; tog.setAttribute('aria-pressed', on); tog.textContent = on ? 'Back to the game' : 'View as text'; play.hidden = on; read.hidden = !on; cr.classList.toggle('reading', on); });
     // Spin through the views; the mirrored ones finish the turn
-    function draw() { const [v, d] = VIEWS[f]; mImg.src = `assets/chars/${outfit}-${v}.png`; mImg.style.transform = d < 0 ? 'scaleX(-1)' : ''; }
+    mImg.addEventListener('load', () => fit(mStk)); ro && ro.observe(mStk); if (mImg.complete) fit(mStk);
+    function draw() { const [v] = VIEWS[f]; const src = `assets/chars/${outfit}-${v}.png`; mImg.src = src; mFlap.style.webkitMaskImage = mFlap.style.maskImage = `url('${src}')`; }
     const turn = d => { f = (f + d + VIEWS.length) % VIEWS.length; draw(); };
     document.getElementById('rotL').addEventListener('click', () => turn(-1));
     document.getElementById('rotR').addEventListener('click', () => turn(1));
