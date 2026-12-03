@@ -1119,3 +1119,19 @@ a, button, input, label, summary, select { touch-action: manipulation; }
 .lightbox.sticker img { width: min(70vw, 520px); max-height: 80vh; object-fit: contain; filter: drop-shadow(0 16px 18px rgba(0,0,0,.45)); }
 .lightbox.sticker .lb-close { top: -1rem; right: -1rem; }
 .equip:not(:empty) { animation: none; }
+
+/* v33: sizes, sharper close-ups, peel instead of lift */
+.equip.g { width: 22%; right: 3%; bottom: 42%; }
+.equip.p { width: 47%; left: -3%; bottom: 3%; }
+.lightbox.sticker img { width: auto; max-width: min(70vw, 560px); }
+.equip img { transform-origin: 12% 88%; transition: transform .25s ease, filter .25s ease; }
+.equip:hover img, .equip:focus-visible img { translate: none; scale: none; transform: perspective(420px) rotate3d(1, -1, 0, 22deg); filter: drop-shadow(5px -4px 6px rgba(0,0,0,.35)); }
+.model img { transform-origin: 15% 92%; transition: transform .25s ease, filter .25s ease; }
+.model:hover img { translate: none; transform: perspective(900px) rotate3d(1, -1, 0, 10deg); filter: drop-shadow(6px -2px 8px rgba(0,0,0,.35)); }
+@media (prefers-reduced-motion: reduce) { .equip:hover img, .equip:focus-visible img, .model:hover img { transform: none; } }
+@media (min-width: 861px) {
+  .creator { grid-template-columns: minmax(0, 1fr) minmax(340px, 460px); }
+  .cc-side .stage { max-height: 520px; }
+}
+@media (max-width: 860px) { .cc-side .stage { max-width: 320px; } }
+.equip.p, .equip.g, .equip.m { height: auto; line-height: 0; }
