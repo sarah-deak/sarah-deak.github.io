@@ -1365,3 +1365,7 @@ a, button, input, label, summary, select { touch-action: manipulation; }
 @media (min-width: 861px) and (max-width: 1240px) { .cc-opts { padding-right: 2rem; } .creator { grid-template-columns: 0 minmax(360px, 1fr) minmax(0, 1fr) 0; } }
 @media (min-width: 861px) { .cc-opts .od { min-height: 0; } .cc-opts { gap: 1.7rem; } }
 .cc-side .stage { box-shadow: 6px 6px 0 #160410; border-color: #160410; }
+
+/* v47: pair sits toward the left; descriptions centered under their selectors */
+@media (min-width: 1241px) { .creator { grid-template-columns: minmax(0, .3fr) minmax(380px, 540px) minmax(0, 36rem) minmax(0, 1fr); } }
+.cc-opts .od { text-align: center; margin: .45rem auto 0; max-width: 26rem; }
