@@ -1375,3 +1375,4 @@ a, button, input, label, summary, select { touch-action: manipulation; }
   .cc-side { grid-column: 1 / 3; padding-left: 1.5rem; justify-content: center; justify-items: center; }
   .cc-side > * { max-width: 540px; }
 }
+@media (min-width: 861px) { .cc-opts { align-self: center; padding-top: 0; padding-bottom: 0; } }
