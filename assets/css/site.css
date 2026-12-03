@@ -1096,3 +1096,9 @@ a, button, input, label, summary, select { touch-action: manipulation; }
 .needs .tagrow { padding-left: 0; margin: .65rem 0 0; }
 .needs h3 { margin: 0; line-height: 1.2; }
 .needs + .quotes { margin-top: 1.75rem; }
+.card .what { font-size: .84rem; line-height: 1.4; }
+.card.main .what { color: rgba(242, 214, 222, .72); }
+.card.side .what { color: #8a7480; }
+.card.bonus .what { color: rgba(246, 217, 200, .75); }
+.card.side .thumb { background: #ecd6de; }
+.card.side .what { color: #6f5a66; }
