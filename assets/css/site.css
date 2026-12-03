@@ -1296,3 +1296,12 @@ a, button, input, label, summary, select { touch-action: manipulation; }
   .cc-opts .opt { max-width: none; }
 }
 @media (min-width: 861px) { .creator { grid-template-columns: minmax(400px, 1fr) minmax(0, 1fr); } }
+
+/* v42: list headings sit above their bullets; on mobile the name + toggle row sits right above the controls */
+.cc-read .cc-list > div { grid-template-columns: minmax(0, 1fr); gap: .35rem; margin-bottom: 1.1rem; }
+.cc-read .cc-list dd ul { padding-left: 1.1rem; }
+@media (max-width: 860px) {
+  .cc-side { grid-row: 1; }
+  .cc-bar { grid-row: 2; background: transparent; padding: 1.4rem clamp(1.25rem, 3vw, 2.25rem) 0; }
+  .cc-opts, .cc-read { grid-row: 3; padding-top: 1.25rem; }
+}
