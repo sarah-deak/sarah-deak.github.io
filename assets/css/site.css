@@ -1266,3 +1266,12 @@ a, button, input, label, summary, select { touch-action: manipulation; }
   .cc-bar { padding-left: clamp(2.5rem, 12vw, 12rem); padding-right: 2rem; }
   .cc-opts, .cc-read { padding-left: clamp(2.5rem, 12vw, 12rem); padding-right: 2rem; }
 }
+
+/* v39: name and plain-text toggle share a row that stays put */
+.cc-bar { display: flex; align-items: flex-end; gap: 1.25rem; flex-wrap: wrap; text-align: left; }
+.cc-bar .p1row { width: auto; max-width: none; }
+.cc-bar .p1row .ol { margin: 0 0 .45rem; font-size: 1rem; color: var(--blush); }
+.cc-bar .readtog { position: static; margin: 0 0 .2rem; }
+@media (max-width: 860px) { .cc-bar { justify-content: space-between; align-items: flex-end; padding: .9rem 1rem; } }
+.cc-bar .p1row .ol { padding: 0; text-align: left; }
+@media (min-width: 861px) { .creator { grid-template-rows: auto 1fr; } }
