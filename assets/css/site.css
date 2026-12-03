@@ -1091,3 +1091,4 @@ a, button, input, label, summary, select { touch-action: manipulation; }
 .cc-read .cc-list dd ul { margin: 0; padding-left: 1rem; }
 @media (max-width: 620px) { .cc-read .cc-list > div { grid-template-columns: minmax(0, 1fr); gap: .3rem; } }
 .cc-read .cc-list > div { grid-template-columns: 7rem minmax(0, 1fr); }
+.card.side a { background: #f6ecf0; }
