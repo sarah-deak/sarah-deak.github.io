@@ -1092,3 +1092,17 @@ a, button, input, label, summary, select { touch-action: manipulation; }
 @media (max-width: 620px) { .cc-read .cc-list > div { grid-template-columns: minmax(0, 1fr); gap: .3rem; } }
 .cc-read .cc-list > div { grid-template-columns: 7rem minmax(0, 1fr); }
 .card.side a { background: #f6ecf0; }
+
+/* v31: everything in the creator behaves like a sticker */
+.equip { pointer-events: auto; }
+.equip img { rotate: var(--tilt, 0deg); transition: translate .2s ease, scale .2s ease, filter .2s ease; filter: drop-shadow(0 2px 0 rgba(0,0,0,.25)); }
+.equip:hover img { translate: 0 -6px; scale: 1.07; filter: drop-shadow(0 12px 10px rgba(0,0,0,.35)); }
+.equip img.slap { animation: slap .5s cubic-bezier(.2, .9, .3, 1.25); }
+@keyframes slap { 0% { scale: 1.6; opacity: 0; translate: 0 -14px; } 55% { scale: .93; opacity: 1; translate: 0 0; } 100% { scale: 1; } }
+.model img { transition: translate .2s ease, filter .2s ease; }
+.model:hover img { translate: 0 -4px; filter: drop-shadow(0 12px 10px rgba(0,0,0,.35)); }
+@media (prefers-reduced-motion: reduce) {
+  .equip img, .model img { transition: none; }
+  .equip img.slap { animation: none; }
+  .equip:hover img, .model:hover img { translate: none; scale: none; }
+}

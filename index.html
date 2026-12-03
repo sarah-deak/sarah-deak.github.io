@@ -156,13 +156,13 @@
   {
     const reduceCC = matchMedia('(prefers-reduced-motion: reduce)').matches;
     const O = {"class": [["The untangler", "I take complicated tools and make them simple, so people stop fighting the system.", "yarn"], ["The translator", "I turn what users, developers, and leadership each need into one plan everyone agrees on.", "headset"], ["The builder", "I build the systems, patterns, and practices that make good design repeatable.", "hat"]], "gear": [["Figma", "Where my work happens: wireframes to hi-fi.", "figma"], ["Figma Make", "My quick prototypes, so teams react to something working.", "figma-make"], ["Sketchbook", "My storyboards, doodles, and the occasional dragon.", "sketchbook"], ["Books", "Fantasy and horror. I'm usually reading more than one.", "books"], ["Coffee", "Espresso. Not optional for me.", "coffee"]], "game": [["Zelda", "My favorite, and the reason this site has a quest log.", "sword"], ["Hollow Knight", "Beautiful, brutal, and I finished it anyway.", "needle"], ["Stardew Valley", "My cozy game.", "sprout"]], "pet": [["Pepperoni", "My studious dog. Sits in on every design review.", "pepperoni"], ["Rayla", "My playful dog. Thinks every meeting is playtime.", "rayla"], ["Mipha", "My troublesome cat. Walks across my keyboard on purpose.", "mipha"]]};
-    Object.values(O).flat().forEach(it => { const im = new Image(); im.src = it[2] && O.class.some(c => c[2] === it[2]) ? `assets/chars/${it[2]}-front.png` : `assets/items/${it[2]}.png`; });
+    Object.values(O).flat().forEach(it => { const im = new Image(); im.src = it[2] && O.class.some(c => c[2] === it[2]) ? `assets/chars/${it[2]}-front.png` : `assets/stickers/${it[2]}.png`; });
     ['yarn','headset','hat'].forEach(c => ['q','side','back'].forEach(v => { const im = new Image(); im.src = `assets/chars/${c}-${v}.png`; }));
     const eq = { gear: document.getElementById('eqGear'), pet: document.getElementById('eqPet'), game: document.getElementById('eqGame') };
     let outfit = 'yarn';
     const VIEWS = [['front',1],['q',1],['back',1],['side',1]];
     let f = 0, spinT; const mImg = document.getElementById('modelImg');
-    const equip = (el, key, pop) => { el.innerHTML = `<img src="assets/items/${key}.png" alt="">`; if (pop) { el.classList.remove('pop'); void el.offsetWidth; el.classList.add('pop'); } };
+    const equip = (el, key, pop) => { el.style.setProperty('--tilt', (Math.random() * 10 - 5).toFixed(1) + 'deg'); el.innerHTML = `<img src="assets/stickers/${key}.png" alt=""${pop ? ' class="slap"' : ''}>`; };
     document.querySelectorAll('.opt').forEach(row => {
       const k = row.dataset.opt, list = O[k]; let i = 0; const out = row.querySelector('.val'), desc = row.querySelector('.od');
       const set = (d, say) => { i = (i + d + list.length) % list.length; const it = list[i]; out.textContent = it[0]; desc.textContent = it[1]; if (k === 'class') { outfit = it[2]; draw(); } else equip(eq[k], it[2], say); };
