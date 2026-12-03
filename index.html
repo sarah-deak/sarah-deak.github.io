@@ -163,7 +163,7 @@
     const VIEWS = [['front',1],['q',1],['back',1],['side',1]];
     let f = 0, spinT; const mImg = document.getElementById('modelImg');
     const lbx = document.getElementById('lightbox');
-    const closer = (src, alt) => { if (!lbx || !lbx.showModal) return; const li = lbx.querySelector('img'); li.src = src; li.alt = alt; lbx.classList.add('sticker'); lbx.showModal(); };
+    const closer = (src, alt) => { if (!lbx || !lbx.showModal) return; const li = lbx.querySelector('img'); li.style.width = ''; li.onload = () => { li.style.width = Math.min(li.naturalWidth * 1.15, innerWidth * .7, 560) + 'px'; }; li.src = src; li.alt = alt; lbx.classList.add('sticker'); lbx.showModal(); };
     document.querySelectorAll('.equip').forEach(b => b.addEventListener('click', () => { const im = b.querySelector('img'); if (im) closer(im.src, (b.getAttribute('aria-label') || '').replace(/^See the | up close$/g, '')); }));
     mImg.setAttribute('tabindex', '0'); mImg.setAttribute('role', 'button');
     const openMe = () => closer(mImg.src, mImg.alt);
