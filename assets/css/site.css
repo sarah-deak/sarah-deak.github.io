@@ -1275,3 +1275,13 @@ a, button, input, label, summary, select { touch-action: manipulation; }
 @media (max-width: 860px) { .cc-bar { justify-content: space-between; align-items: flex-end; padding: .9rem 1rem; } }
 .cc-bar .p1row .ol { padding: 0; text-align: left; }
 @media (min-width: 861px) { .creator { grid-template-rows: auto 1fr; } }
+
+/* v40: round turn buttons with curved arrows; stickers centered on their spots */
+.stage .rot { width: 2.5rem; height: 2.5rem; bottom: .9rem; border-radius: 50%; box-shadow: 0 3px 0 #2a1020; }
+.stage .rot.l { right: calc(.9rem + 2.5rem + .5rem); border-radius: 50%; }
+.stage .rot.r { right: .9rem; border-radius: 50%; }
+.stage .rot svg { display: block; }
+.equip.g, .equip.m { right: auto; bottom: auto; translate: -50% -50%; }
+.equip.g { left: 85.5%; top: 46%; }
+.equip.m { left: 15%; top: 21%; }
+.equip.g[data-k="books"] { width: 24%; }
