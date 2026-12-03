@@ -1102,3 +1102,12 @@ a, button, input, label, summary, select { touch-action: manipulation; }
 .card.bonus .what { color: rgba(246, 217, 200, .75); }
 .card.side .thumb { background: #ecd6de; }
 .card.side .what { color: #6f5a66; }
+.cc-read 
+.cc-read .cc-list dd ul { margin: .2rem 0 0; padding-left: 1.1rem; }
+.cc-read .cc-list li { margin-bottom: .25rem; line-height: 1.45; }
+.cc-read .cc-list-h { color: var(--ember); font-size: 1rem; margin: 2rem 0 .9rem; }
+.cc-read .cc-list > div { display: grid; grid-template-columns: 8rem minmax(0, 1fr); gap: 1rem; margin-bottom: .9rem; }
+.cc-read .cc-list dd { margin: 0; }
+.cc-read .cc-list dd ul { margin: 0; padding-left: 1rem; }
+@media (max-width: 620px) { .cc-read .cc-list > div { grid-template-columns: minmax(0, 1fr); gap: .3rem; } }
+.cc-read .cc-list > div { grid-template-columns: 7rem minmax(0, 1fr); }
