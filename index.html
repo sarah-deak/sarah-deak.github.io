@@ -95,9 +95,9 @@
             </div>
             <button type="button" class="rot r" id="rotR" aria-label="Turn character right">&#8635;</button>
             <span class="shadow" aria-hidden="true"></span>
-            <span class="equip g" id="eqGear" aria-hidden="true"></span>
-            <span class="equip p" id="eqPet" aria-hidden="true"></span>
-            <span class="equip m" id="eqGame" aria-hidden="true"></span>
+            <button type="button" class="equip g" id="eqGear" aria-label="See the gear sticker up close"></button>
+            <button type="button" class="equip p" id="eqPet" aria-label="See the companion sticker up close"></button>
+            <button type="button" class="equip m" id="eqGame" aria-label="See the favorite game sticker up close"></button>
           </div>
           <p class="nm"><b>Sarah Deak</b>UX designer</p>
           <a class="play px" href="#contact">Recruit Sarah</a>
@@ -162,7 +162,13 @@
     let outfit = 'yarn';
     const VIEWS = [['front',1],['q',1],['back',1],['side',1]];
     let f = 0, spinT; const mImg = document.getElementById('modelImg');
-    const equip = (el, key, pop) => { el.style.setProperty('--tilt', (Math.random() * 10 - 5).toFixed(1) + 'deg'); el.innerHTML = `<img src="assets/stickers/${key}.png" alt=""${pop ? ' class="slap"' : ''}>`; };
+    const lbx = document.getElementById('lightbox');
+    const closer = (src, alt) => { if (!lbx || !lbx.showModal) return; const li = lbx.querySelector('img'); li.src = src; li.alt = alt; lbx.classList.add('sticker'); lbx.showModal(); };
+    document.querySelectorAll('.equip').forEach(b => b.addEventListener('click', () => { const im = b.querySelector('img'); if (im) closer(im.src, (b.getAttribute('aria-label') || '').replace(/^See the | up close$/g, '')); }));
+    mImg.setAttribute('tabindex', '0'); mImg.setAttribute('role', 'button');
+    const openMe = () => closer(mImg.src, mImg.alt);
+    mImg.addEventListener('click', openMe); mImg.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openMe(); } });
+    const equip = (el, key, pop) => { const nm = Object.values(O).flat().find(it => it[2] === key); el.setAttribute('aria-label', 'See the ' + (nm ? nm[0] : 'sticker') + ' sticker up close'); el.style.setProperty('--tilt', (Math.random() * 10 - 5).toFixed(1) + 'deg'); el.innerHTML = `<img src="assets/stickers/${key}.png" alt=""${pop ? ' class="slap"' : ''}>`; };
     document.querySelectorAll('.opt').forEach(row => {
       const k = row.dataset.opt, list = O[k]; let i = 0; const out = row.querySelector('.val'), desc = row.querySelector('.od');
       const set = (d, say) => { i = (i + d + list.length) % list.length; const it = list[i]; out.textContent = it[0]; desc.textContent = it[1]; if (k === 'class') { outfit = it[2]; draw(); } else equip(eq[k], it[2], say); };
