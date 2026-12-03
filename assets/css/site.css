@@ -1246,3 +1246,23 @@ a, button, input, label, summary, select { touch-action: manipulation; }
   .cc-opts, .cc-read { grid-column: 2; grid-row: 2; padding-left: clamp(2rem, 7vw, 7rem); padding-top: 1.25rem; }
 }
 @media (min-width: 861px) { .cc-bar .readtog { position: static; margin-left: 0; } }
+
+/* v38: per-sticker sizes, joined turn control, more room */
+.equip.g[data-k="figma"] { width: 17%; }
+.equip.g[data-k="figma-make"] { width: 19%; }
+.equip.g[data-k="books"] { width: 28%; }
+.equip.m[data-k="needle"] { width: 16%; }
+.equip.m[data-k="sprout"] { width: 18%; }
+.stage .rot { top: auto; bottom: .9rem; translate: none; width: 2.6rem; height: 2.2rem; font-size: 1.05rem; line-height: 1;
+  display: grid; place-items: center; padding: 0; border: 2px solid #2a1020; background: #fff7ef; color: #2a1020;
+  box-shadow: 0 3px 0 #2a1020; transition: background-color .15s ease, translate .1s ease, box-shadow .1s ease; }
+.stage .rot.l { left: auto; right: calc(.9rem + 2.6rem - 2px); border-radius: 999px 0 0 999px; }
+.stage .rot.r { left: auto; right: .9rem; border-radius: 0 999px 999px 0; }
+.stage .rot:hover { background: #f6dfe7; }
+.stage .rot:active { translate: 0 2px; box-shadow: 0 1px 0 #2a1020; }
+.stage .rot:focus-visible { outline: 3px solid #2a1020; outline-offset: 2px; z-index: 4; }
+@media (min-width: 861px) {
+  .cc-side { padding: clamp(1.75rem, 3.5vw, 3rem) clamp(2rem, 4vw, 3.5rem); }
+  .cc-bar { padding-left: clamp(2.5rem, 12vw, 12rem); padding-right: 2rem; }
+  .cc-opts, .cc-read { padding-left: clamp(2.5rem, 12vw, 12rem); padding-right: 2rem; }
+}
