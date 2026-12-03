@@ -1106,3 +1106,16 @@ a, button, input, label, summary, select { touch-action: manipulation; }
   .equip img.slap { animation: none; }
   .equip:hover img, .model:hover img { translate: none; scale: none; }
 }
+
+/* v32: bigger stickers you can open up close */
+.equip { padding: 0; margin: 0; cursor: zoom-in; font: inherit; color: inherit; }
+.equip:focus-visible { outline: 3px solid var(--ember); outline-offset: 4px; border-radius: 12px; }
+.equip.p { width: 38%; left: 0; bottom: 6%; }
+.equip.g { width: 27%; right: 1%; bottom: 40%; }
+.equip.m { width: 23%; left: 3%; top: 4%; }
+#modelImg { cursor: zoom-in; }
+#modelImg:focus-visible { outline: 3px solid var(--ember); outline-offset: 4px; border-radius: 16px; }
+.lightbox.sticker { background: transparent; border: 0; overflow: visible; }
+.lightbox.sticker img { width: min(70vw, 520px); max-height: 80vh; object-fit: contain; filter: drop-shadow(0 16px 18px rgba(0,0,0,.45)); }
+.lightbox.sticker .lb-close { top: -1rem; right: -1rem; }
+.equip:not(:empty) { animation: none; }
