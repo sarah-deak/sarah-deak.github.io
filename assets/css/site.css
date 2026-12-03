@@ -1305,3 +1305,25 @@ a, button, input, label, summary, select { touch-action: manipulation; }
   .cc-bar { grid-row: 2; background: transparent; padding: 1.4rem clamp(1.25rem, 3vw, 2.25rem) 0; }
   .cc-opts, .cc-read { grid-row: 3; padding-top: 1.25rem; }
 }
+
+/* v43: a fixed header row for name + toggle; controls in the middle with the notebook beside them */
+.cc-bar { display: block; }
+.bar-in { display: flex; align-items: flex-end; gap: 1.25rem; flex-wrap: wrap; }
+.cc-bar .p1row .ol { font-size: 1.05rem; }
+.cc-bar .namefield { font-size: 1.35rem; padding: .25rem .9rem; }
+.cc-bar .readtog { font-size: .95rem; padding: .35rem 1rem; margin-bottom: .25rem; }
+@media (min-width: 861px) {
+  .creator { grid-template-columns: minmax(420px, 1fr) minmax(0, 38rem) minmax(0, .9fr); grid-template-rows: auto auto; }
+  .cc-bar { grid-column: 1 / -1; grid-row: 1; justify-self: stretch; width: auto; display: grid; grid-template-columns: subgrid;
+    background: #1c0716; padding: 1.3rem 0 1.2rem; }
+  .bar-in { grid-column: 2; padding-left: 3rem; }
+  .cc-side { grid-column: 1; grid-row: 2; justify-items: end; padding-right: clamp(1.5rem, 3vw, 2.5rem); }
+  .cc-side > * { width: 100%; max-width: 512px; }
+  .cc-opts, .cc-read { grid-column: 2; grid-row: 2; justify-self: stretch; width: auto; padding: 2.25rem 0 2.25rem 3rem; }
+  .cc-opts { align-self: center; }
+  .cc-read { align-self: start; }
+}
+@media (min-width: 861px) { .creator { grid-template-columns: minmax(480px, 1fr) minmax(0, 38rem) minmax(0, .7fr); } .cc-side .stage { justify-self: end; } }
+@media (min-width: 861px) { .creator { grid-template-columns: minmax(520px, 1fr) minmax(0, 38rem) minmax(0, .7fr); } .cc-bar { padding-left: 0; padding-right: 0; } .cc-side { justify-content: end; } }
+@media (min-width: 861px) { .creator { grid-template-columns: minmax(520px, 1.4fr) minmax(0, 38rem) minmax(0, 1fr); } .cc-opts, .cc-read, .cc-side, .cc-bar { min-width: 0; } }
+@media (min-width: 861px) and (max-width: 1240px) { .cc-opts, .cc-read { padding-right: 2rem; } .creator { grid-template-columns: minmax(440px, 1.2fr) minmax(0, 38rem) minmax(0, 1fr); } }
