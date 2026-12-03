@@ -1075,3 +1075,24 @@ a, button, input, label, summary, select { touch-action: manipulation; }
 .used > span { font-size: .85rem; font-weight: 700; color: #5a4a52; }
 .used .tagrow { margin: 0; }
 .princ { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+
+/* v30: quest card colors by type; quieter description; needs spacing */
+.card .what { font-size: .92rem; line-height: 1.4; color: var(--grey); margin: .3rem 0 0; }
+.card.main a { background: var(--wine); }
+.card.main h3, .card.main .hi { color: #fff; }
+.card.main .what { color: var(--blush); }
+.card.main .qs, .card.main .hi b { color: var(--ember); }
+.card.main .qs .st { color: #ffd27a; } .card.main .qs .st.done { color: #b6e3bf; }
+.card.main a:hover h3 { color: #fff; }
+.card.side a { background: #f6ecf0; }
+.card.side h3 { color: #2a1020; }
+.card.side .what { color: #6a4f5c; }
+.card.side .qs, .card.side .hi b { color: var(--wine); }
+.card.bonus a { background: #7a2a18; }
+.card.bonus h3 { color: #fff; }
+.card.bonus .what { color: #f6d9c8; }
+.card.bonus .qs, .card.bonus .qs span:first-child { color: #ffc89a; }
+.card.bonus a:hover h3 { color: #fff; }
+.needs .tagrow { padding-left: 0; margin: .65rem 0 0; }
+.needs h3 { margin: 0; line-height: 1.2; }
+.needs + .quotes { margin-top: 1.75rem; }
