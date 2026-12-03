@@ -1340,3 +1340,14 @@ a, button, input, label, summary, select { touch-action: manipulation; }
     padding: 1.75rem 2.5rem 2.5rem 3rem; }
 }
 @media (min-width: 861px) and (max-width: 1240px) { .cc-opts { padding-right: 2rem; } }
+
+/* v45: notebook centered in its half; text view spreads out on big screens */
+@media (min-width: 861px) {
+  .cc-side { justify-content: center; justify-items: center; padding-inline: clamp(1.5rem, 3vw, 2.5rem); }
+  .cc-read { max-width: 78rem; }
+  .cc-read p { max-width: 48em; }
+}
+@media (min-width: 1300px) {
+  .cc-read .cc-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 3rem; align-items: start; }
+  .cc-read > dl:not(.cc-list) { max-width: 52rem; }
+}
