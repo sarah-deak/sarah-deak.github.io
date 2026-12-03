@@ -1135,3 +1135,30 @@ a, button, input, label, summary, select { touch-action: manipulation; }
 }
 @media (max-width: 860px) { .cc-side .stage { max-width: 320px; } }
 .equip.p, .equip.g, .equip.m { height: auto; line-height: 0; }
+
+/* v34: real peel. The face loses its bottom-right corner; a mirrored flap (the sticker's back) folds over it */
+@property --a { syntax: '<length>'; inherits: true; initial-value: 0px; }
+.equip img, .equip:hover img, .equip:focus-visible img { transform: none; filter: none; translate: none; scale: none; rotate: none; transition: none; }
+.equip .stk { position: relative; display: block; rotate: var(--tilt, 0deg); --a: 0px; transition: --a .3s ease; filter: drop-shadow(0 2px 0 rgba(0,0,0,.25)); }
+.equip:hover .stk, .equip:focus-visible .stk { --a: var(--peel, 0px); }
+.equip .stk > img { clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--a)), calc(100% - var(--a)) 100%, 0 100%); }
+.equip .flap { position: absolute; left: 0; top: 0; width: var(--W, 100%); height: var(--H, 100%); pointer-events: none;
+  background: linear-gradient(315deg, #d9c3cc 0%, #fbf4f6 45%, #ffffff 100%);
+  -webkit-mask-size: 100% 100%; mask-size: 100% 100%; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat;
+  clip-path: polygon(100% calc(100% - var(--a)), 100% 100%, calc(100% - var(--a)) 100%);
+  transform-origin: 0 0;
+  transform: translate(calc(var(--W, 0px) + var(--H, 0px) - var(--a)), calc(var(--W, 0px) + var(--H, 0px) - var(--a))) matrix(0, -1, -1, 0, 0, 0); }
+.equip:hover .stk, .equip:focus-visible .stk { filter: drop-shadow(0 2px 0 rgba(0,0,0,.25)) drop-shadow(-2px -2px 3px rgba(0,0,0,.18)); }
+.equip .stk.slap { animation: slap .5s cubic-bezier(.2, .9, .3, 1.25); }
+.model img, .model:hover img { transform: none; translate: none; filter: drop-shadow(0 6px 0 rgba(0,0,0,.25)); transition: none; }
+@media (prefers-reduced-motion: reduce) { .equip .stk { transition: none; } .equip .stk.slap { animation: none; } }
+
+/* sizes and spacing */
+.equip.p { width: 38%; left: 0; bottom: 4%; }
+.cc-side .model { translate: 0 -9%; }
+/* fold line sits at x + y = --s, measured from the sticker's real bottom-right tip */
+.equip .stk { --s: calc(var(--smax, 9999px) - var(--a)); }
+.equip .stk > img { clip-path: polygon(0 0, 100% 0, 100% calc(var(--s) - var(--W, 0px)), calc(var(--s) - var(--H, 0px)) 100%, 0 100%); }
+.equip .flap { clip-path: polygon(100% calc(var(--s) - var(--W, 0px)), 100% 100%, calc(var(--s) - var(--H, 0px)) 100%);
+  transform: translate(var(--s), var(--s)) matrix(0, -1, -1, 0, 0, 0); }
+.cc-side .stage .shadow { bottom: 15%; }
