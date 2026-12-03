@@ -1162,3 +1162,7 @@ a, button, input, label, summary, select { touch-action: manipulation; }
 .equip .flap { clip-path: polygon(100% calc(var(--s) - var(--W, 0px)), 100% 100%, calc(var(--s) - var(--H, 0px)) 100%);
   transform: translate(var(--s), var(--s)) matrix(0, -1, -1, 0, 0, 0); }
 .cc-side .stage .shadow { bottom: 15%; }
+/* the character lifts like a sticker being picked up */
+.model img { transition: translate .2s ease, filter .2s ease; }
+.model:hover img { translate: 0 -8px; filter: drop-shadow(0 14px 10px rgba(0,0,0,.35)); }
+@media (prefers-reduced-motion: reduce) { .model img { transition: none; } .model:hover img { translate: none; } }
