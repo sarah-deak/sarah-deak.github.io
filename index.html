@@ -91,7 +91,7 @@
           <div class="stage">
             <button type="button" class="rot l" id="rotL" aria-label="Turn character left">&#8634;</button>
             <div class="model" id="model">
-              <img id="modelImg" src="assets/chibi/yarn-front.png" alt="Sarah as a little game character, holding a tangled ball of yarn" width="420" height="620">
+              <img id="modelImg" src="assets/chars/yarn-front.png" alt="Sarah as a little game character, holding a tangled ball of yarn" width="420" height="620">
             </div>
             <button type="button" class="rot r" id="rotR" aria-label="Turn character right">&#8635;</button>
             <span class="shadow" aria-hidden="true"></span>
@@ -156,11 +156,11 @@
   {
     const reduceCC = matchMedia('(prefers-reduced-motion: reduce)').matches;
     const O = {"class": [["The untangler", "I take complicated tools and make them simple, so people stop fighting the system.", "yarn"], ["The translator", "I turn what users, developers, and leadership each need into one plan everyone agrees on.", "headset"], ["The builder", "I build the systems, patterns, and practices that make good design repeatable.", "hat"]], "gear": [["Figma", "Where my work happens: wireframes to hi-fi.", "figma"], ["Figma Make", "My quick prototypes, so teams react to something working.", "figma-make"], ["Sketchbook", "My storyboards, doodles, and the occasional dragon.", "sketchbook"], ["Books", "Fantasy and horror. I'm usually reading more than one.", "books"], ["Coffee", "Espresso. Not optional for me.", "coffee"]], "game": [["Zelda", "My favorite, and the reason this site has a quest log.", "sword"], ["Hollow Knight", "Beautiful, brutal, and I finished it anyway.", "needle"], ["Stardew Valley", "My cozy game.", "sprout"]], "pet": [["Pepperoni", "My studious dog. Sits in on every design review.", "pepperoni"], ["Rayla", "My playful dog. Thinks every meeting is playtime.", "rayla"], ["Mipha", "My troublesome cat. Walks across my keyboard on purpose.", "mipha"]]};
-    Object.values(O).flat().forEach(it => { const im = new Image(); im.src = it[2] && O.class.some(c => c[2] === it[2]) ? `assets/chibi/${it[2]}-front.png` : `assets/items/${it[2]}.png`; });
-    ['yarn','headset','hat'].forEach(c => ['q','side','back'].forEach(v => { const im = new Image(); im.src = `assets/chibi/${c}-${v}.png`; }));
+    Object.values(O).flat().forEach(it => { const im = new Image(); im.src = it[2] && O.class.some(c => c[2] === it[2]) ? `assets/chars/${it[2]}-front.png` : `assets/items/${it[2]}.png`; });
+    ['yarn','headset','hat'].forEach(c => ['q','side','back'].forEach(v => { const im = new Image(); im.src = `assets/chars/${c}-${v}.png`; }));
     const eq = { gear: document.getElementById('eqGear'), pet: document.getElementById('eqPet'), game: document.getElementById('eqGame') };
     let outfit = 'yarn';
-    const VIEWS = [['front',1],['q',1],['side',1],['back',1],['side',-1],['q',-1]];
+    const VIEWS = [['front',1],['q',1],['back',1],['side',1]];
     let f = 0, spinT; const mImg = document.getElementById('modelImg');
     const equip = (el, key, pop) => { el.innerHTML = `<img src="assets/items/${key}.png" alt="">`; if (pop) { el.classList.remove('pop'); void el.offsetWidth; el.classList.add('pop'); } };
     document.querySelectorAll('.opt').forEach(row => {
@@ -173,7 +173,7 @@
     const tog = document.getElementById('readTog'), play = document.getElementById('ccPlay'), read = document.getElementById('ccRead'), cr = document.querySelector('.creator');
     tog.addEventListener('click', () => { const on = tog.getAttribute('aria-pressed') !== 'true'; tog.setAttribute('aria-pressed', on); tog.textContent = on ? 'Back to the game' : 'View as text'; play.hidden = on; read.hidden = !on; cr.classList.toggle('reading', on); });
     // Spin through the views; the mirrored ones finish the turn
-    function draw() { const [v, d] = VIEWS[f]; mImg.src = `assets/chibi/${outfit}-${v}.png`; mImg.style.transform = d < 0 ? 'scaleX(-1)' : ''; }
+    function draw() { const [v, d] = VIEWS[f]; mImg.src = `assets/chars/${outfit}-${v}.png`; mImg.style.transform = d < 0 ? 'scaleX(-1)' : ''; }
     const turn = d => { f = (f + d + VIEWS.length) % VIEWS.length; draw(); };
     document.getElementById('rotL').addEventListener('click', () => turn(-1));
     document.getElementById('rotR').addEventListener('click', () => turn(1));
