@@ -1390,3 +1390,11 @@ a, button, input, label, summary, select { touch-action: manipulation; }
 @media (max-width: 960px) { .vd { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 560px) { .vd { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) { .vd a { transition: none; } }
+
+/* v50: quieter visual design row */
+.vd { grid-template-columns: repeat(4, minmax(0, 220px)); gap: .9rem; margin-bottom: clamp(2rem, 4vw, 2.75rem); }
+.vd a { border-width: 2px; box-shadow: 2px 2px 0 #2a1020; }
+.vd p { font-size: .82rem; margin-top: .45rem; color: var(--blush); }
+.art .sub { font-size: 1.1rem; }
+.art .sub-p { font-size: .92rem; margin-bottom: .9rem; }
+@media (max-width: 860px) { .vd { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
